@@ -12,7 +12,7 @@ Replace every placeholder. `grep -rn "CONFIRM" index.html` should return nothing
 | --- | --- |
 | `[CONFIRM BRAND]` | Business name (page, title and schema) |
 | `[CONFIRM PHONE]` and `tel:CONFIRM-PHONE` | Phone number as shown, and in `tel:+1…` form |
-| `[CONFIRM HOURS]` | Hours. "24/7" is also in the title and top bar, so remove it if untrue |
+| `[CONFIRM HOURS]` | Hours. "24/7" is also in the title, top bar, hero and emergency strip, so remove it if untrue |
 | `[CONFIRM LICENSE]` | Arizona license number and insurance status |
 | `[CONFIRM ADDRESS]` | Street address, or "service area business" |
 | `[CONFIRM MINUTES]` | Typical arrival time |
@@ -22,13 +22,15 @@ Replace every placeholder. `grep -rn "CONFIRM" index.html` should return nothing
 
 Anything that is not true should be deleted, not filled in.
 
+"Direct insurance billing" is also in the hero text and the insurance heading, and "Get Free Inspection" is the hero button. Remove those too if untrue.
+
 The request forms do not send yet. Set `FORM_ENDPOINT` in `assets/js/main.js`.
 
 The FAQ answers appear in both the page and the JSON-LD block in `<head>`. Change both together.
 
 ## Later pages
 
-Service cards link to the request form and the area names are plain text until those pages exist.
+The homepage already links to the service, cause, area, cost and main pages in the site structure. Those pages do not exist yet, so the links return 404 until they are built. Build each page at the URL used in `index.html`. The header menu scrolls to homepage sections until the hub pages exist.
 
 ## Fonts
 

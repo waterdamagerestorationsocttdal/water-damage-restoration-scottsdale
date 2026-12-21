@@ -13,12 +13,6 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
 });
 
-// Service links carry their service into the request form.
-const requestForm = document.getElementById('request-form');
-document.querySelectorAll('[data-service]').forEach((link) => {
-  link.addEventListener('click', () => { requestForm.elements.service.value = link.dataset.service; });
-});
-
 // Pointing at a cause highlights its number on the house.
 document.querySelectorAll('[data-cause]').forEach((row) => {
   const pin = document.querySelector(`[data-pin="${row.dataset.cause}"]`);
@@ -37,7 +31,7 @@ document.querySelectorAll('.js-form').forEach((form) => {
     fields.forEach((el) => el.setAttribute('aria-invalid', String(!el.checkValidity())));
     const firstBad = fields.find((el) => !el.checkValidity());
     if (firstBad) {
-      say('Please add your name, phone, 5-digit ZIP and the service you need.');
+      say('Please add your name, phone and 5-digit ZIP.');
       firstBad.focus();
       return;
     }
