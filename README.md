@@ -6,8 +6,6 @@ Preview: `python3 -m http.server 8000`, then open http://localhost:8000
 
 ## Before it goes live
 
-The phone number (480) 555-0136 is in the range reserved for fictional use, so it cannot receive calls. Replace it with the real number.
-
 Replace every placeholder. `grep -rn "CONFIRM" index.html` should return nothing.
 
 | Placeholder | What is needed |
@@ -29,7 +27,7 @@ Anything that is not true should be deleted, not filled in.
 This updates the visible number, the call links and the schema (GNU sed):
 
 ```
-sed -i 's/(480) 555-0136/(480) NEW-NUMBER/g; s/+14805550136/+1480NEWNUMBER/g; s/+1-480-555-0136/+1-480-NEW-NUMBER/g' index.html
+sed -i 's/(877) 492-3974/(NPA) NXX-XXXX/g; s/+18774923974/+1NPANXXXXXX/g; s/+1-877-492-3974/+1-NPA-NXX-XXXX/g' index.html
 ```
 
 ## Request forms
