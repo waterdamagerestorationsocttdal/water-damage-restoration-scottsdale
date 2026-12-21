@@ -9,9 +9,53 @@ function setMenu(open) {
   menuBtn.setAttribute('aria-expanded', String(open));
 }
 menuBtn.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
-nav.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+
+const drops = [...nav.querySelectorAll('.drop')];
+const wideNav = window.matchMedia('(min-width:961px)');
+function setDrop(drop, open) {
+  drop.classList.toggle('open', open);
+  drop.querySelector('button').setAttribute('aria-expanded', String(open));
+}
+function closeDrops(except) {
+  drops.forEach((drop) => { if (drop !== except) setDrop(drop, false); });
+}
+drops.forEach((drop) => {
+  let hovering = false;
+  drop.addEventListener('pointerenter', (e) => {
+    if (e.pointerType !== 'mouse' || !wideNav.matches) return;
+    hovering = true;
+    closeDrops(drop);
+    setDrop(drop, true);
+  });
+  drop.addEventListener('pointerleave', () => {
+    if (hovering) setDrop(drop, false);
+    hovering = false;
+  });
+  drop.querySelector('button').addEventListener('click', (e) => {
+    // A mouse click on a menu that hovering already opened must not close it.
+    const open = (hovering && e.detail > 0) || !drop.classList.contains('open');
+    closeDrops(drop);
+    setDrop(drop, open);
+  });
+  drop.addEventListener('focusout', (e) => {
+    if (wideNav.matches && e.relatedTarget && !drop.contains(e.relatedTarget)) setDrop(drop, false);
+  });
+});
+
+nav.addEventListener('click', (e) => {
+  if (e.target.closest('a')) { closeDrops(); setMenu(false); }
+});
+document.addEventListener('click', (e) => { if (!e.target.closest('.drop')) closeDrops(); });
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
+  if (e.key !== 'Escape') return;
+  const openDrop = drops.find((drop) => drop.classList.contains('open'));
+  if (openDrop) {
+    if (openDrop.contains(document.activeElement)) openDrop.querySelector('button').focus();
+    closeDrops();
+  } else if (nav.classList.contains('open')) {
+    setMenu(false);
+    menuBtn.focus();
+  }
 });
 
 // Pointing at a cause highlights its number on the house.
