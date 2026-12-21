@@ -242,6 +242,7 @@ summary::after{content:"";flex:none;width:12px;height:12px;border:solid var(--ru
 .two{columns:2;column-gap:24px}
 .two li{break-inside:avoid}
 .foot-brand{margin-bottom:18px}
+.foot-brand a{display:inline-block}
 .foot-brand img{width:252px;padding:12px 14px;border-radius:4px;background:var(--white)}
 .foot-call{display:inline-block;margin-top:14px;font:800 1.3rem/1.3 var(--head);color:var(--orange)}
 .callbar{display:none}
