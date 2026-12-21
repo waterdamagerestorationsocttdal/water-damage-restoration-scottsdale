@@ -271,5 +271,5 @@ summary::after{content:"";flex:none;width:12px;height:12px;border:solid var(--ru
   .callbar{position:fixed;inset:auto 0 0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--navy)}
   .callbar .btn{min-height:50px;padding:8px}
 }
-@media (max-width:400px){td{white-space:normal}.fields{grid-template-columns:1fr}.footer .wrap{grid-template-columns:1fr}}
+@media (max-width:400px){td{white-space:normal}.zips li{padding-inline:4px}.fields{grid-template-columns:1fr}.footer .wrap{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
