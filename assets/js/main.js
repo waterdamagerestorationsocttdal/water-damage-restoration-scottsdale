@@ -1,5 +1,6 @@
-// Set this to the form handler URL once the business confirms where leads go.
-const FORM_ENDPOINT = '';
+// Requests are emailed through formsubmit.co. The first request triggers an
+// activation email to this address, and nothing is delivered until it is confirmed.
+const FORM_ENDPOINT = 'https://formsubmit.co/ajax/waterdamagerestorationsocttdal@gmail.com';
 
 const menuBtn = document.querySelector('.menu-btn');
 const nav = document.getElementById('nav');
@@ -35,15 +36,17 @@ document.querySelectorAll('.js-form').forEach((form) => {
       firstBad.focus();
       return;
     }
-    if (!FORM_ENDPOINT) {
-      say('This form is not connected yet, so nothing was sent. Please call instead.');
-      return;
-    }
     button.disabled = true;
     say('Sending…', true);
     try {
-      const res = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
-      if (!res.ok) throw new Error(res.status);
+      const res = await fetch(FORM_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ _subject: 'New website request', _template: 'table', ...Object.fromEntries(new FormData(form)) }),
+      });
+      // The service can answer 200 and still report a failure in the body.
+      const result = await res.json();
+      if (!res.ok || String(result.success) !== 'true') throw new Error(result.message || res.status);
       form.reset();
       say('Request sent. If water is still running, please call as well.', true);
     } catch {

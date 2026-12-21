@@ -32,7 +32,7 @@ ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 .skip:focus{left:8px}
 
 /* Values still to be supplied by the business. Remove with the placeholders. */
-.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.vh,input.vh{position:absolute;width:1px;height:1px;min-height:0;margin:0;padding:0;border:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .tbc{font-weight:600;border-bottom:2px dotted currentColor}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 24px;border:2px solid var(--orange);border-radius:4px;background:var(--orange);color:var(--navy);font:800 1rem/1.2 var(--head);text-decoration:none;text-align:center;cursor:pointer;transition:background-color .15s,border-color .15s}
@@ -214,6 +214,7 @@ summary::after{content:"";flex:none;width:12px;height:12px;border:solid var(--ru
 .request h2+p{margin-top:16px;color:var(--muted)}
 .contact{margin-top:28px;display:grid;gap:18px}
 .contact dt{font-size:.95rem;color:var(--muted)}
+.mail{overflow-wrap:anywhere}
 .contact dd{display:inline-block;font:700 1.15rem/1.4 var(--head);color:var(--navy)}
 .footer{background:var(--navy);color:var(--pale);padding-block:64px}
 .footer .wrap{display:grid;grid-template-columns:1.3fr 1.2fr 1.5fr .7fr;gap:40px}
