@@ -247,6 +247,13 @@ summary::after{content:"";flex:none;width:12px;height:12px;border:solid var(--ru
 .foot-call{display:inline-block;margin-top:14px;font:800 1.3rem/1.3 var(--head);color:var(--orange)}
 .callbar{display:none}
 
+/* Floating call button. Phones use the full-width .callbar instead. */
+.call-float{position:fixed;right:24px;bottom:24px;z-index:15;display:flex;align-items:center;gap:12px;min-height:60px;padding:8px 24px 8px 20px;border:2px solid var(--white);border-radius:999px;background:var(--orange);color:var(--navy);box-shadow:0 8px 24px rgba(5,16,32,.35);font:800 1.1rem/1.2 var(--head);text-decoration:none;white-space:nowrap;transition:background-color .15s}
+.call-float:hover{background:var(--orange-hover)}
+.call-float:focus-visible{outline-color:var(--navy)}
+.call-float small{display:block;font:600 .85rem/1.2 var(--body)}
+.footer{padding-bottom:116px}
+
 @media (max-width:1080px){
   :root{--pad:84px}
   .nav{gap:16px}
@@ -289,7 +296,8 @@ summary::after{content:"";flex:none;width:12px;height:12px;border:solid var(--ru
   .wrap{width:calc(100% - 36px)}
   .intro{margin-bottom:34px}
   .topbar{font-size:.875rem}
-  .topbar-more,.header-call{display:none}
+  .topbar-more,.header-call,.call-float{display:none}
+  .footer{padding-bottom:64px}
   .hero-grid{padding-block:36px 48px;gap:36px}
   .lead{font-size:1.1rem;margin-top:16px}
   .cta-row{margin-top:24px}
