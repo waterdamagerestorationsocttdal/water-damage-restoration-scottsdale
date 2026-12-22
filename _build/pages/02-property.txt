@@ -163,6 +163,7 @@ desc: Sewage cleanup in Scottsdale for toilet overflows, drain backups and sewer
 eyebrow: Contaminated water, handled safely
 lead: Keep people and pets out and stop using the drains. We remove the sewage, take out what it soaked, wash and disinfect what stays, then dry the area so it is safe to use again.
 hero: photo
+heroalt: Two workers in orange safety gear lower a suction hose into an open sewer manhole
 card: Contaminated material out, hard surfaces sanitized.
 -- about: Why sewage is never just a mess
 Sewage cleanup is the removal of waste water and everything porous it touched, followed by washing, disinfecting and drying. The restoration trade calls it Category 3, or black water: the most contaminated class. It can carry bacteria, viruses and parasites, and it keeps being a hazard after it dries.
