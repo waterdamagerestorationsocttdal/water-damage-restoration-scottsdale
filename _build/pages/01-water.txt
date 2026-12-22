@@ -110,6 +110,7 @@ desc: Structural drying in Scottsdale for wet framing, drywall, hardwood and con
 eyebrow: Dry on the meter, not just to the touch
 lead: A floor can feel dry while the framing under it is still wet. We dry walls, wood and slab to a measured target and show you the readings before anything is closed up.
 hero: photo
+heroalt: Structural drying in a carpeted hallway: low-profile air movers dry the carpet and the base of the walls
 card: Air movers and dehumidifiers dry framing, drywall and slab.
 -- about: Drying the building, not the air
 Structural drying is the controlled drying of the parts that hold a building together: studs, sill plates, subfloor, drywall and concrete. Air movers sweep damp air off wet surfaces, dehumidifiers take that moisture out of the room, and daily readings show whether the wood and concrete are actually giving up water.
