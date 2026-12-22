@@ -162,7 +162,8 @@ related: removal fire drying dehu residential rebuild
 desc: Reconstruction after water damage in Scottsdale: drywall, flooring, cabinets and paint, done once the structure is dry. Order of work, permits and costs.
 eyebrow: Putting the rooms back
 lead: The equipment is gone and you are left with bare studs and half a kitchen. We rebuild walls, floors, cabinets and finishes in the right order, and only after the readings show it is dry.
-hero: studs wood | ladder@60*1.6 drywall@78*1.4 tech@90*1.2 :: Rebuilding a wall with new drywall after water damage
+hero: photo
+heroalt: Living room before reconstruction: water pours through a collapsed ceiling onto leather sofas and a wood floor
 card: Drywall, flooring, cabinets and paint, put back once dry.
 -- about: The last stage of water damage
 Reconstruction after water damage is the repair of everything removed or ruined during drying: insulation, drywall, texture, flooring, cabinets, trim, doors and paint. It can be one patched wall or a full kitchen.
