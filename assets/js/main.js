@@ -62,13 +62,6 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
-// Pointing at a cause highlights its number on the house.
-document.querySelectorAll('[data-cause]').forEach((row) => {
-  const pin = document.querySelector(`[data-pin="${row.dataset.cause}"]`);
-  row.addEventListener('mouseenter', () => pin.classList.add('on'));
-  row.addEventListener('mouseleave', () => pin.classList.remove('on'));
-});
-
 // Service pages: the card on the process photo follows the open step.
 const stepCard = document.querySelector('.step-card');
 if (stepCard) {
@@ -132,7 +125,7 @@ if (!calm) {
   document.querySelectorAll('.services, .links, .why, .cards4, .cover, .proof, .rel, .places, .zips, .causes, .steps, .asks, .probs ol, .facts dl').forEach((group) => {
     [...group.children].forEach((el, i) => { el.style.setProperty('--i', i % 4); reveal(el); });
   });
-  document.querySelectorAll('.eyebrow, .intro > p, .split > div:not(.shot) > :not(h2, .eyebrow, .first), .callband .say, .callband .btn, .callband .contact, .callband .card-form, .cutaway, .table-wrap, .source, .own-price, .proc-media, .review-slot, .qa, .steps-list, .case > div:not(.shot), .faq > div > p, .faq .btn, .pick').forEach((el) => {
+  document.querySelectorAll('.eyebrow, .intro > p, .split > div:not(.shot) > :not(h2, .eyebrow, .first), .callband .say, .callband .btn, .callband .contact, .callband .card-form, .causes-photo, .table-wrap, .source, .own-price, .proc-media, .review-slot, .qa, .steps-list, .case > div:not(.shot), .faq > div > p, .faq .btn, .pick').forEach((el) => {
     if (!el.closest('.page-hero, .wait')) reveal(el);
   });
   document.querySelectorAll('.shot').forEach((el) => reveal(el, '-mask'));
