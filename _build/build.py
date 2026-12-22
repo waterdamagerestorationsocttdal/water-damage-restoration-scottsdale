@@ -9,6 +9,7 @@ import html
 import json
 import pathlib
 import re
+import sys
 
 from scenes import scene
 
@@ -82,6 +83,18 @@ def parse(path):
 
 PAGES = [p for f in sorted((HERE / 'pages').glob('*.txt')) for p in parse(f)]
 BY_KEY = {p['key']: p for p in PAGES}
+# Published pages. Add keys here to release more. The services hub goes out once every page is listed.
+LIVE = {'extraction', 'mitigation'}
+if '--all' in sys.argv:  # local preview of everything, never commit the result
+    LIVE = set(BY_KEY)
+HUB = '/services/' if LIVE == set(BY_KEY) else '/#services'
+FILLERS = [
+    ('/', 'Water Damage Restoration', 'The full job, from first inspection to finished repairs.'),
+    ('/#cost', 'What It Costs', 'Published price ranges to help you judge a quote.'),
+    ('/#insurance', 'Insurance Help', 'What is often covered and what your adjuster needs.'),
+    ('/#process', 'Our Process', 'Four steps from soaked to restored.'),
+    ('/#areas', 'Areas We Serve', 'Neighborhoods and ZIP codes in and around Scottsdale.'),
+]
 
 
 def url(target):
@@ -97,6 +110,8 @@ def esc(text):
 def rich(text):
     """Escapes text and turns [label](target) into a link."""
     def link(m):
+        if m[2] in BY_KEY and m[2] not in LIVE:
+            return m[1]
         href = url(m[2])
         if not re.match(r'https?:|tel:|/', href):
             raise SystemExit(f'Unknown link target: {m[2]}')
@@ -244,7 +259,10 @@ def cards(items, cls=''):
 
 
 def related(keys):
-    return '<ul class="rel">' + ''.join(f'<li><a href="{url(k)}"><h3>{esc(BY_KEY[k]["name"])}</h3><p>{esc(BY_KEY[k]["card"])}</p></a></li>' for k in keys) + '</ul>'
+    items = [(url(k), BY_KEY[k]['name'], BY_KEY[k]['card']) for k in keys if k in LIVE]
+    if len(items) < 3 and LIVE != set(BY_KEY):
+        items += FILLERS[:6 - len(items)]
+    return '<ul class="rel">' + ''.join(f'<li><a href="{u}"><h3>{esc(n)}</h3><p>{esc(x)}</p></a></li>' for u, n, x in items) + '</ul>'
 
 
 def service_page(p):
@@ -259,11 +277,11 @@ def service_page(p):
     probs = ''
     for t, x in prob['items']:
         x, _, to = x.rpartition(' > ')
-        probs += f'<li><h3>{esc(t)}</h3><p>{rich(x)}</p><a href="{url(to)}">{esc(BY_KEY[to]["name"])}</a></li>'
+        probs += f'<li><h3>{esc(t)}</h3><p>{rich(x)}</p>' + (f'<a href="{url(to)}">{esc(BY_KEY[to]["name"])}</a>' if to in LIVE else '') + '</li>'
     proofs = ''.join(f'<li><h3>{esc(t)}</h3><p>{rich(x)}</p></li>' for t, x in proof['items'])
     qa = ''.join(f'<details{" open" if i == 0 else ""}><summary>{esc(q)}</summary><p>{rich(x)}</p></details>' for i, (q, x) in enumerate(faq['items']))
     get = pro['items'][0]
-    main = f'''{hero(hero_image(p), f'<li><a href="/">Home</a></li><li><a href="/services/">Services</a></li><li aria-current="page">{esc(name)}</li>', p['eyebrow'], f'{name} in Scottsdale, AZ', p['lead'])}
+    main = f'''{hero(hero_image(p), f'<li><a href="/">Home</a></li><li><a href="{HUB}">Services</a></li><li aria-current="page">{esc(name)}</li>', p['eyebrow'], f'{name} in Scottsdale, AZ', p['lead'])}
 
 <section class="section">
   <div class="wrap split">
@@ -347,7 +365,7 @@ def service_page(p):
 
 <section class="section">
   <div class="wrap">
-    <div class="intro mid"><p class="eyebrow">More services</p><h2>Related services in Scottsdale</h2><p>Part of our <a href="/">water damage restoration in Scottsdale</a>. See <a href="/services/">all services</a>.</p></div>
+    <div class="intro mid"><p class="eyebrow">More services</p><h2>Related services in Scottsdale</h2><p>Part of our <a href="/">water damage restoration in Scottsdale</a>. See <a href="{HUB}">all services</a>.</p></div>
     {related(p['related'])}
   </div>
 </section>
@@ -364,7 +382,7 @@ def service_page(p):
         {'@type': 'Service', '@id': f'{SITE}/{slug}/#service', 'name': f'{name} in Scottsdale, AZ', 'serviceType': name, 'description': p['desc'], 'url': f'{SITE}/{slug}/',
          'areaServed': {'@type': 'City', 'name': 'Scottsdale', 'containedInPlace': {'@type': 'State', 'name': 'Arizona'}},
          'provider': {'@type': 'LocalBusiness', '@id': f'{SITE}/#business', 'name': BRAND, 'url': f'{SITE}/', 'telephone': '+1-877-492-3974', 'image': f'{SITE}/assets/img/og-water-damage-restoration-scottsdale.jpg'}},
-        crumbs_schema(slug, [('Home', '/'), ('Services', '/services/'), (name, f'/{slug}/')]),
+        crumbs_schema(slug, [('Home', '/'), ('Services', HUB), (name, f'/{slug}/')]),
         {'@type': 'FAQPage', '@id': f'{SITE}/{slug}/#faq', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': plain(x)}} for q, x in faq['items']]},
     ]
     document(slug, f'{name} Scottsdale, AZ | 24/7 | {BRAND}', p['desc'], graph, main)
@@ -410,11 +428,13 @@ def hub():
 
 
 if __name__ == '__main__':
-    for page in PAGES:
+    live = [p for p in PAGES if p['key'] in LIVE]
+    for page in live:
         service_page(page)
-    hub()
+    if HUB == '/services/':
+        hub()
     today = datetime.date.today().isoformat()
-    urls = ['/', '/services/'] + [f"/{p['slug']}/" for p in PAGES]
+    urls = ['/'] + (['/services/'] if HUB == '/services/' else []) + [f"/{p['slug']}/" for p in live]
     (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod></url>\n' for u in urls) + '</urlset>\n')
     (ROOT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
-    print(f'{len(PAGES)} service pages, hub, sitemap')
+    print(f'{len(live)} of {len(PAGES)} service pages built')

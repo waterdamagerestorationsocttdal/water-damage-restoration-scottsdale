@@ -1,6 +1,6 @@
 # Water Damage Restoration Scottsdale
 
-Website for waterdamagerestorationinscottsdaleaz.com. Plain HTML, CSS and JavaScript. The homepage is edited by hand. The 17 service pages, `/services/` and `sitemap.xml` are generated.
+Website for waterdamagerestorationinscottsdaleaz.com. Plain HTML, CSS and JavaScript. The homepage is edited by hand. The service pages and `sitemap.xml` are generated.
 
 Preview: `python3 -m http.server 8000`, then open http://localhost:8000
 
@@ -43,6 +43,8 @@ Text lives in `_build/pages/*.txt`. Edit it, then run `python3 _build/build.py` 
 
 Header, footer, call bar and the CSS version come from the homepage, so run the build after changing any of those. Rows with a `[CONFIRM]` value are left out of the service pages until the homepage has the real value.
 
+All 17 pages are written, but only the keys in `LIVE` in `_build/build.py` are built and published. Links to the others are left out of page content until then. To release more, add their keys and run the build. `/services/` is built once all 17 are live. After that, point the homepage "Services overview" menu link to it. `python3 _build/build.py --all` builds everything for a local preview; do not commit that result.
+
 In the text files, `[label](mold)` links to another service by its key, `> mold` at the end of a problem row sets its link, and ` :: ` separates title and text.
 
 ### Adding real photos
@@ -64,7 +66,7 @@ The "Common situations" rows describe typical jobs. They are not past customers.
 
 ## Later pages
 
-The site already links to the cause, area, cost and main pages in the site structure. Those pages do not exist yet, so the links in the header, footer and homepage return 404 until they are built. Build each page at the URL used in `index.html`.
+The site already links to the unpublished service pages and the cause, area, cost and main pages in the site structure. Those pages do not exist yet, so the links in the header, footer and homepage return 404 until they are built. Build each page at the URL used in `index.html`.
 
 ## Fonts
 
