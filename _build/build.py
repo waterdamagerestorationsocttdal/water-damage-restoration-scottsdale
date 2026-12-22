@@ -179,7 +179,7 @@ def form(selected):
       <dl class="contact">
         <div><dt>Phone</dt><dd><a href="tel:+18774923974">(877) 492-3974</a></dd></div>
         <div><dt>Email</dt><dd class="mail"><a href="mailto:waterdamagerestorationsocttdal@gmail.com">waterdamagerestorationsocttdal<wbr>@gmail.com</a></dd></div>
-        <div><dt>Service area</dt><dd>Scottsdale and nearby cities</dd></div>
+        <div><dt>Service area</dt><dd>Serving Scottsdale, AZ and nearby areas</dd></div>
       </dl>
     </div>
     <form class="card-form js-form" method="post" aria-label="Request help" novalidate>
@@ -384,7 +384,8 @@ def service_page(p):
     graph = [
         {'@type': 'Service', '@id': f'{SITE}/{slug}/#service', 'name': f'{name} in Scottsdale, AZ', 'serviceType': name, 'description': p['desc'], 'url': f'{SITE}/{slug}/',
          'areaServed': {'@type': 'City', 'name': 'Scottsdale', 'containedInPlace': {'@type': 'State', 'name': 'Arizona'}},
-         'provider': {'@type': 'LocalBusiness', '@id': f'{SITE}/#business', 'name': BRAND, 'url': f'{SITE}/', 'telephone': '+1-877-492-3974', 'image': f'{SITE}/assets/img/og-water-damage-restoration-scottsdale.jpg'}},
+         'provider': {'@type': 'LocalBusiness', '@id': f'{SITE}/#business', 'name': BRAND, 'url': f'{SITE}/', 'telephone': '+1-877-492-3974', 'image': f'{SITE}/assets/img/og-water-damage-restoration-scottsdale.jpg',
+                      'address': {'@type': 'PostalAddress', 'addressLocality': 'Scottsdale', 'addressRegion': 'AZ', 'addressCountry': 'US'}}},
         crumbs_schema(slug, [('Home', '/'), ('Services', HUB), (name, f'/{slug}/')]),
         {'@type': 'FAQPage', '@id': f'{SITE}/{slug}/#faq', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': plain(x)}} for q, x in faq['items']]},
     ]
