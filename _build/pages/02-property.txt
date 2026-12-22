@@ -109,7 +109,8 @@ related: extraction drying contents rebuild moldinsp commercial
 desc: Commercial water damage restoration in Scottsdale for offices, shops, restaurants, hotels and HOA buildings. Work planned around your opening hours.
 eyebrow: Offices, shops, restaurants and HOAs
 lead: For a business, the building is only half the loss. Every closed day costs you too. We plan extraction and drying around your hours, keep safe areas open and give each party the records they need.
-hero: moist carpet+water | desk@58*1.3 extractor@82*1.1 readings@74*.8 :: Water extraction in an office with desks and carpet
+hero: photo
+heroalt: Commercial water damage restoration in an office lobby: one technician sets up a dehumidifier and air mover while another extracts water beside a damaged reception desk
 card: Drying for offices, shops, restaurants and HOA buildings.
 -- about: What makes a commercial loss different
 Commercial water damage restoration covers extraction, drying, cleaning and repair in buildings where people work, shop, eat or stay. The physics are the same as at home, but there are more people to answer to: tenants, landlord, property manager, insurer, sometimes the health department.
