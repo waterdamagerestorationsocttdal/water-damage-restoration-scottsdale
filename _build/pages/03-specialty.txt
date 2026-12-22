@@ -87,7 +87,7 @@ img: sky desert | house@50*1.05 clipboard@88*.7 :: Dark mold in the corner of a 
 Stain that keeps coming back :: You have painted the same ceiling spot twice. :: Timing is the clue. If it grows in July it may be the AC drain. If it grows after rain, look to the roof.
 img: plain wood | stain@50*1.5 camera@50*1 :: Brown streaks from a water leak where a white ceiling meets the wall
 After another company’s cleanup :: The job is finished but you are not convinced. :: An independent look at the dried or treated area, with readings, before the wall is closed for good.
-img: studs concrete | meter@34*1.4 clipboard@74*1.2 :: Moisture meter checking opened framing after a cleanup
+img: studs concrete | meter@34*1.4 clipboard@74*1.2 :: Person in a white protective suit, goggles and respirator checking a moldy ceiling and wall
 -- problems: Clues worth taking seriously | One alone may be nothing. Two together deserve a look.
 Earthy smell in one room :: Often strongest in the morning or when the air first comes on. > dehu
 Soft or dark baseboards :: Press with a thumb. Healthy trim does not give. > removal
