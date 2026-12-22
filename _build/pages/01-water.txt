@@ -31,7 +31,7 @@ Moisture meter :: Shows how far water went under finishes that look dry, so equi
 Supply line lets go overnight :: A braided hose under a bathroom sink fails while everyone is asleep. By morning, water has crossed the hall and reached two bedrooms. :: Clean water, large area. Carpet is extracted and may be saved, pad is usually replaced, and the vanity base is opened to dry the wall behind it.
 img: moistl tile+water | opencabinet@50*1.15 puddle@52*1.2 :: Water-damaged bedroom with the carpet removed, drying with air movers and a dehumidifier
 Water heater empties into the garage :: The tank gives out in a garage or utility closet and forty or fifty gallons run toward the lowest wall. :: Quick extraction on concrete, then attention to the wall it shares with the house, where the bottom of the drywall drinks water up.
-img: moistr concrete+water | heater@34*1.15 boxes@74 :: Two air movers drying the floor of a hallway after a water loss
+img: moistr concrete+water | heater@34*1.15 boxes@74 :: Tankless water heater on a wall with copper and insulated pipes beside a storage tank
 Storm runoff under the back door :: Hard summer rain sheets across the patio and in under a slider. It carries soil and whatever the yard had on it. :: Treated as contaminated from the start. The water is removed, soaked porous material goes with it, and the floor is cleaned before drying begins.
 img: plain tile+sewage | stormwindow@50*1.25 pump@32 sandbags@78 :: Air movers drying a dark wood floor beside a staircase after a flood
 -- problems: What gets worse while water stands | Each hour costs something specific.
