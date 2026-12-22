@@ -9,7 +9,7 @@ card: Pumps and wet vacuums pull out standing water fast.
 Emergency water extraction is the removal of standing and soaked-in water with pumps, vacuums and weighted tools, done in the first hours after a leak or flood. It comes before drying, because a machine that lifts water as a liquid is far quicker than one that has to evaporate it.
 Most Scottsdale homes sit on a concrete slab, so there is no crawl space for water to fall into. It spreads sideways instead: under tile, along baseboards and into the next room. That is why the puddle you can see is usually smaller than the wet area you have. Extraction is the first part of a full [water damage restoration](home) job.
 checks: Standing water out first | Carpet, pad and tile checked | Water source identified | Drying set up the same visit
-img: moist tile+water | window@24 extractor@34*1.5 sofa@82*.8 :: Extraction machine pulling standing water off a tile floor in a living room
+img: moist tile+water | window@24 extractor@34*1.5 sofa@82*.8 :: Blue air movers and yellow hoses on the concrete floor of an empty room
 -- included: What an extraction visit covers | From making the room safe to leaving it ready to dry.
 Safety check first :: We look at outlets, appliances, ceilings and the panel before anyone steps into water. If a circuit is at risk, it goes off before a pump goes on.
 Source confirmed :: Extraction is wasted if a line is still feeding the room. We confirm the water is off, and tell you when a plumber has to come before the next step.
@@ -21,7 +21,7 @@ Make it safe :: Water off, power checked, and a clear path in. Rugs, chairs and 
 Remove the depth :: Submersible or truck-fed pumps lower the water, then extractors work the floor in overlapping passes until little more comes out. :: No standing water
 Open what traps water :: Soaked pad, loose baseboards or the panel under a cabinet may come off so water behind them can leave. You see it and agree before it is removed. :: No sealed-in pockets
 Hand over to drying :: Air movers and dehumidifiers go in, and the first moisture readings are written down as the starting line. :: A baseline to measure drying against
-img: plain tile+water | tech@30*1.35 pump@66*1.4 :: Technician running a pump to lower standing water
+img: plain tile+water | tech@30*1.35 pump@66*1.4 :: Group of air movers drying the bare subfloor of a home after a water loss
 -- tools: Equipment that does the lifting
 Submersible pump :: For water you could measure with a ruler. It sits in the lowest spot and moves water to a safe drain point.
 Weighted extractor :: The operator’s weight presses water up out of carpet and pad, which can often save a carpet that a shop vacuum would leave wet.
@@ -29,11 +29,11 @@ Hard-floor wand :: Seals against tile, stone or concrete and pulls water out of 
 Moisture meter :: Shows how far water went under finishes that look dry, so equipment is placed where it is needed.
 -- cases: Three extraction calls, three different plans | Typical situations in Scottsdale homes, so you can see which one is closest to yours.
 Supply line lets go overnight :: A braided hose under a bathroom sink fails while everyone is asleep. By morning, water has crossed the hall and reached two bedrooms. :: Clean water, large area. Carpet is extracted and may be saved, pad is usually replaced, and the vanity base is opened to dry the wall behind it.
-img: moistl tile+water | opencabinet@50*1.15 puddle@52*1.2 :: Open bathroom vanity with a failed supply line and water across the floor
+img: moistl tile+water | opencabinet@50*1.15 puddle@52*1.2 :: Water-damaged bedroom with the carpet removed, drying with air movers and a dehumidifier
 Water heater empties into the garage :: The tank gives out in a garage or utility closet and forty or fifty gallons run toward the lowest wall. :: Quick extraction on concrete, then attention to the wall it shares with the house, where the bottom of the drywall drinks water up.
 img: moistr concrete+water | heater@34*1.15 boxes@74 :: Leaking water heater in a garage with water running toward stored boxes
 Storm runoff under the back door :: Hard summer rain sheets across the patio and in under a slider. It carries soil and whatever the yard had on it. :: Treated as contaminated from the start. The water is removed, soaked porous material goes with it, and the floor is cleaned before drying begins.
-img: plain tile+sewage | stormwindow@50*1.25 pump@32 sandbags@78 :: Muddy storm water inside a room with sandbags at the door
+img: plain tile+sewage | stormwindow@50*1.25 pump@32 sandbags@78 :: Air movers drying a dark wood floor beside a staircase after a flood
 -- problems: What gets worse while water stands | Each hour costs something specific.
 Wet drywall climbs :: Drywall pulls water upward like a paper towel. A shallow puddle can become a wet band well above the baseboard. > drying
 Clean water turns dirty :: Water from a supply line does not stay clean once it has sat on floors and in wall cavities. Later cleanup means more removal. > removal
