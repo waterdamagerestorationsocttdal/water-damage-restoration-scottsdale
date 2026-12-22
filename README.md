@@ -35,6 +35,12 @@ Both forms email waterdamagerestorationsocttdal@gmail.com through formsubmit.co.
 
 The FAQ answers appear in both the page and the JSON-LD block in `<head>`. Change both together.
 
+## Design
+
+Colors, spacing, corner sizes and fonts are variables at the top of `assets/css/style.css`. `--accent` is the button color. Scroll effects are in `assets/js/main.js`. They are switched off for visitors who ask for reduced motion, and without JavaScript everything is simply visible. After changing the CSS or JS, raise the `?v=` number in `index.html` and run the build.
+
+The before and after slider in the process section uses two of our illustrations. Swap in a real photo pair from the same job when there is one.
+
 ## Service pages
 
 Text lives in `_build/pages/*.txt`. Edit it, then run `python3 _build/build.py` (Python 3, no packages) and commit the result. Do not edit the generated `index.html` files. GitHub Pages does not publish folders that start with an underscore.
@@ -68,4 +74,4 @@ The site already links to the unpublished service pages and the cause, area, cos
 
 ## Fonts
 
-Manrope and DM Sans, self-hosted under the SIL Open Font License (`assets/fonts`).
+Outfit (headings), Geist (text) and Geist Mono (small labels), self-hosted under the SIL Open Font License (`assets/fonts`).

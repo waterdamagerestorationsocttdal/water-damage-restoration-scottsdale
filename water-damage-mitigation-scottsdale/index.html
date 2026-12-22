@@ -17,8 +17,9 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/img/favicon-96.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-<link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/style.css?v=9">
+<link rel="preload" href="/assets/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/style.css?v=10">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -144,6 +145,7 @@
 <body class="inner">
 <a class="skip" href="#main">Skip to content</a>
 
+<header class="header">
 <div class="topbar">
   <div class="wrap">
     <span>24/7 Emergency Service</span>
@@ -151,8 +153,7 @@
     <span class="topbar-more">Scottsdale and nearby cities</span>
   </div>
 </div>
-
-<header class="header">
+<div class="head-row">
   <div class="wrap">
     <a class="brand" href="/" aria-label="Water Damage Restoration Scottsdale, home">
       <img src="/assets/img/logo.webp" width="800" height="139" alt="Water Damage Restoration Scottsdale">
@@ -211,22 +212,24 @@
     </nav>
     <a class="header-call" href="tel:+18774923974"><small>Call now</small>(877) 492-3974</a>
   </div>
+  <div class="progress" aria-hidden="true"><i></i></div>
+</div>
 </header>
 
 <main id="main">
 
 <section class="page-hero">
-  <img class="ph-art own" src="/assets/img/services/water-damage-mitigation-scottsdale-hero.webp" srcset="/assets/img/services/water-damage-mitigation-scottsdale-hero-900.webp 900w, /assets/img/services/water-damage-mitigation-scottsdale-hero.webp 1400w" sizes="100vw" width="1400" height="781" alt="Water damage mitigation in a wet hallway: a technician checks a damp wall with a moisture meter while air movers and a dehumidifier run" fetchpriority="high">
+  <img class="hero-art own" src="/assets/img/services/water-damage-mitigation-scottsdale-hero.webp" srcset="/assets/img/services/water-damage-mitigation-scottsdale-hero-900.webp 900w, /assets/img/services/water-damage-mitigation-scottsdale-hero.webp 1400w" sizes="100vw" width="1400" height="781" alt="Water damage mitigation in a wet hallway: a technician checks a damp wall with a moisture meter while air movers and a dehumidifier run" fetchpriority="high">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/#services">Services</a></li><li aria-current="page">Water Damage Mitigation</li></ol></nav>
     <p class="eyebrow">Stop it getting worse</p>
-    <h1>Water Damage Mitigation in Scottsdale, AZ</h1>
+    <h1><span class="w"><span style="--i:0">Water</span></span> <span class="w"><span style="--i:1">Damage</span></span> <span class="w"><span style="--i:2">Mitigation</span></span> <span class="w"><span style="--i:3">in</span></span> <span class="w"><span style="--i:4">Scottsdale,</span></span> <span class="w"><span style="--i:5">AZ</span></span></h1>
     <p class="lead">Mitigation is the work that cannot wait: water off, wet material out, drying started and everything recorded. It protects the building today and your insurance claim next week.</p>
-    <div class="cta-row"><a class="btn" href="tel:+18774923974">Call (877) 492-3974</a><a class="btn btn-line" href="#request">Request help</a></div>
+    <div class="cta-row"><a class="btn btn-lg" href="tel:+18774923974">Call (877) 492-3974</a><a class="btn btn-lg btn-line" href="#request">Request help</a></div>
   </div>
 </section>
 
-<section class="section">
+<section class="section paper">
   <div class="wrap split">
     <div class="shot"><img src="/assets/img/services/water-damage-mitigation-scottsdale-about.svg" width="640" height="800" alt="Illustration: technician documenting a wet wall during mitigation" loading="lazy"></div>
     <div>
@@ -240,37 +243,37 @@
   </div>
 </section>
 
-<section class="section tint">
+<section class="section ice">
   <div class="wrap">
-    <div class="intro mid"><p class="eyebrow">What’s included</p><h2>What mitigation covers</h2><p>Everything that prevents a bigger loss, and nothing that can wait.</p></div>
+    <div class="intro"><p class="eyebrow">What’s included</p><h2>What mitigation covers</h2><p>Everything that prevents a bigger loss, and nothing that can wait.</p></div>
     <ol class="cards4 tick"><li><h3>Source control</h3><p>Valves closed, a roof opening covered, or a plumber brought in. Nothing else holds until this does.</p></li><li><h3>Water and wet material out</h3><p>Standing water is extracted. Insulation, pad and drywall that cannot be saved are removed in straight, repairable lines.</p></li><li><h3>Protection</h3><p>Furniture is blocked up, clean rooms are sealed off, and floors on the work path are covered.</p></li><li><h3>Drying and records</h3><p>Equipment runs until readings meet the target, and each day is written down.</p></li></ol>
   </div>
 </section>
 
-<section class="section">
+<section class="section frost">
   <div class="wrap proc">
+    <div class="proc-media"><div class="shot">
+      <img src="/assets/img/services/water-damage-mitigation-scottsdale-process.svg" width="640" height="760" alt="Illustration: opened wall drying with an air mover beside a scope clipboard" loading="lazy">
+      <div class="step-card" aria-hidden="true"><small>Step 1 of 5: you get</small><strong>No new damage</strong><i style="width:20%"></i></div>
+    </div></div>
     <div>
       <p class="eyebrow">How it works</p>
       <h2>The first days, in order</h2>
       <div class="qa steps-list"><details name="steps" data-get="No new damage" open><summary>Stabilize</summary><p>Make the place safe, stop the water, and prevent anything loose or sagging from falling.</p></details><details name="steps" data-get="Evidence your adjuster can use"><summary>Record it all</summary><p>Wide photos, close-ups, water lines on walls and the failed part, before anything is moved.</p></details><details name="steps" data-get="A signed scope with no gaps"><summary>Agree the scope</summary><p>You see an itemized list of what will be removed, dried and protected, and how equipment is charged.</p></details><details name="steps" data-get="A building that is no longer getting worse"><summary>Mitigate</summary><p>Extraction, removal, cleaning where needed, then drying with daily readings.</p></details><details name="steps" data-get="A clean handover to repairs"><summary>Close out</summary><p>Final readings, photo set and a list of what the repair stage has to replace.</p></details></div>
     </div>
-    <div class="proc-art">
-      <img src="/assets/img/services/water-damage-mitigation-scottsdale-process.svg" width="640" height="760" alt="Illustration: opened wall drying with an air mover beside a scope clipboard" loading="lazy">
-      <div class="step-card" aria-hidden="true"><small>Step 1 of 5: you get</small><strong>No new damage</strong><i style="width:20%"></i></div>
-    </div>
   </div>
 </section>
 
-<section class="section tint">
+<section class="section paper">
   <div class="wrap">
-    <div class="intro mid"><p class="eyebrow">Tools and methods</p><h2>Tools that limit the loss</h2></div>
+    <div class="intro"><p class="eyebrow">Tools and methods</p><h2>Tools that limit the loss</h2></div>
     <ol class="cards4"><li><h3>Temporary covers</h3><p>Tarps, shrink film and boards keep weather and dust out until permanent repairs.</p></li><li><h3>Floor blocks and film</h3><p>Keep furniture legs off wet carpet, which prevents stains and rust marks.</p></li><li><h3>Containment</h3><p>Plastic barriers with a zipper door separate the work area from rooms you are living in.</p></li><li><h3>Moisture map</h3><p>A sketch of each room with readings marked on it. It shows the damage and the progress at a glance.</p></li></ol>
   </div>
 </section>
 
-<section class="section">
+<section class="section ice">
   <div class="wrap">
-    <div class="intro mid"><p class="eyebrow">Common situations</p><h2>Where fast mitigation changes the outcome</h2><p>Typical examples, not past customer jobs.</p></div>
+    <div class="intro"><p class="eyebrow">Common situations</p><h2>Where fast mitigation changes the outcome</h2><p>Typical examples, not past customer jobs.</p></div>
     <article class="case">
       <div class="shot"><img src="/assets/img/services/water-damage-mitigation-scottsdale-case-1.svg" width="720" height="640" alt="Illustration: extraction starting beside kitchen cabinets on the first night" loading="lazy"></div>
       <div><h3>Leak found on a Friday night</h3><p>A kitchen line breaks and the adjuster will not visit until next week.</p><p><strong>What it takes:</strong> Do not wait to stop the damage. Photograph everything, keep samples of what is removed, and start drying. Tell your insurer what you are doing and why.</p><a class="more" href="#request">Ask about this<span class="vh">: Leak found on a Friday night</span></a></div>
@@ -296,14 +299,14 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section frost">
   <div class="wrap">
-    <div class="intro mid"><p class="eyebrow">Proof you can check</p><h2>Paperwork that protects you</h2><p>Mitigation is where most claims are won or lost.</p></div>
+    <div class="intro"><p class="eyebrow">Proof you can check</p><h2>Paperwork that protects you</h2><p>Mitigation is where most claims are won or lost.</p></div>
     <ul class="proof"><li><h3>Read the authorization</h3><p>Know whether you are approving emergency work only or the whole job, and who pays if the insurer does not.</p></li><li><h3>Keep samples</h3><p>For flood claims, <a href="https://www.floodsmart.gov/document-damage-and-start-clean">FloodSmart</a> advises keeping small pieces of damaged carpet, drywall or insulation for the adjuster, and saving every receipt.</p></li><li><h3>Check the license</h3><p>Arizona <a href="https://roc.az.gov/license-classifications-page">generally requires a contractor license</a> when labor and materials pass $1,000 or a permit is needed. Ask for the number and look it up.</p></li></ul>
   </div>
 </section>
 
-<section class="section tint">
+<section class="section paper">
   <div class="wrap faq">
     <div>
       <p class="eyebrow">Good questions</p>
@@ -315,26 +318,20 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section ice">
   <div class="wrap">
-    <div class="intro mid"><p class="eyebrow">More services</p><h2>Related services in Scottsdale</h2><p>Part of our <a href="/">water damage restoration in Scottsdale</a>. See <a href="/#services">all services</a>.</p></div>
+    <div class="intro"><p class="eyebrow">More services</p><h2>Related services in Scottsdale</h2><p>Part of our <a href="/">water damage restoration in Scottsdale</a>. See <a href="/#services">all services</a>.</p></div>
     <ul class="rel"><li><a href="/emergency-water-extraction-scottsdale/"><h3>Emergency Water Extraction</h3><p>Pumps and wet vacuums pull out standing water fast.</p></a></li><li><a href="/residential-water-damage-restoration-scottsdale/"><h3>Residential Water Damage Restoration</h3><p>Whole-home help for houses, condos and second homes.</p></a></li><li><a href="/"><h3>Water Damage Restoration</h3><p>The full job, from first inspection to finished repairs.</p></a></li><li><a href="/#cost"><h3>What It Costs</h3><p>Published price ranges to help you judge a quote.</p></a></li><li><a href="/#insurance"><h3>Insurance Help</h3><p>What is often covered and what your adjuster needs.</p></a></li><li><a href="/#process"><h3>Our Process</h3><p>Four steps from soaked to restored.</p></a></li></ul>
   </div>
 </section>
 
-<section class="band" aria-label="Call now">
+<section class="navy callband" id="request">
   <div class="wrap">
-    <h2>Need the damage stopped today?</h2>
-    <a class="btn btn-navy" href="tel:+18774923974">Call (877) 492-3974</a>
-  </div>
-</section>
-
-<section class="section" id="request">
-  <div class="wrap request">
     <div>
-      <p class="eyebrow">Request help</p>
-      <h2>Tell us what happened</h2>
-      <p>If water is still moving, call. It is faster. For anything else, send the details and we will get back to you.</p>
+      <h2>Need the damage stopped today?</h2>
+      <a class="btn btn-lg" href="tel:+18774923974">Call (877) 492-3974</a>
+      <h2 class="sub">Tell us what happened</h2>
+      <p class="say">If water is still moving, call. It is faster. For anything else, send the details and we will get back to you.</p>
       <dl class="contact">
         <div><dt>Phone</dt><dd><a href="tel:+18774923974">(877) 492-3974</a></dd></div>
         <div><dt>Email</dt><dd class="mail"><a href="mailto:waterdamagerestorationsocttdal@gmail.com">waterdamagerestorationsocttdal<wbr>@gmail.com</a></dd></div>
@@ -386,6 +383,6 @@
   <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02Z"/></svg>
   <span><small>Call now</small>(877) 492-3974</span>
 </a>
-<script src="/assets/js/main.js?v=5" defer></script>
+<script src="/assets/js/main.js?v=6" defer></script>
 </body>
 </html>

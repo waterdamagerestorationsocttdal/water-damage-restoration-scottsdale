@@ -16,8 +16,9 @@
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="assets/img/favicon-96.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=9">
+<link rel="preload" href="assets/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css?v=10">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -282,6 +283,7 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
+<header class="header">
 <div class="topbar">
   <div class="wrap">
     <span>24/7 Emergency Service</span>
@@ -289,8 +291,7 @@
     <span class="topbar-more">Licensed &amp; Insured <span class="tbc">[CONFIRM LICENSE]</span></span>
   </div>
 </div>
-
-<header class="header">
+<div class="head-row">
   <div class="wrap">
     <a class="brand" href="/" aria-label="Water Damage Restoration Scottsdale, home">
       <img src="assets/img/logo.webp" width="800" height="139" alt="Water Damage Restoration Scottsdale">
@@ -349,21 +350,33 @@
     </nav>
     <a class="header-call" href="tel:+18774923974"><small>Call now</small>(877) 492-3974</a>
   </div>
+  <div class="progress" aria-hidden="true"><i></i></div>
+</div>
 </header>
 
 <main id="main">
 
 <section class="hero" id="top">
   <img class="hero-art" src="assets/img/hero-water-damage-restoration-scottsdale-1600.webp" srcset="assets/img/hero-water-damage-restoration-scottsdale-900.webp 900w, assets/img/hero-water-damage-restoration-scottsdale-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="Water damage cleanup in a flooded kitchen: a worker in yellow gloves mops standing water off the floor" fetchpriority="high">
-  <div class="wrap hero-grid">
+  <div class="wrap">
     <div class="hero-copy">
-      <h1>Water Damage Restoration in Scottsdale, AZ</h1>
+      <h1><span class="w"><span style="--i:0">Water</span></span> <span class="w"><span style="--i:1">Damage</span></span> <span class="w"><span style="--i:2">Restoration</span></span> <span class="w"><span style="--i:3">in</span></span> <span class="w"><span style="--i:4">Scottsdale,</span></span> <span class="w"><span style="--i:5">AZ</span></span></h1>
       <p class="lead">24/7 emergency water extraction, structural drying and full restoration, with fast response and direct insurance billing.</p>
       <div class="cta-row">
-        <a class="btn" href="tel:+18774923974">Call Now (877) 492-3974</a>
-        <a class="btn btn-line" href="#request">Get Free Inspection</a>
+        <a class="btn btn-lg" href="tel:+18774923974">Call Now (877) 492-3974</a>
+        <a class="btn btn-lg btn-line" href="#request">Get Free Inspection</a>
       </div>
       <p class="hero-note"><strong>Water still running?</strong> Shut off the main valve first, then call.</p>
+    </div>
+  </div>
+</section>
+
+<section class="navy callband" id="help" aria-label="Emergency help">
+  <div class="wrap">
+    <div>
+      <h2>Water damage emergency in Scottsdale?</h2>
+      <p class="say">We respond fast, 24/7. On site in <span class="tbc">[CONFIRM MINUTES]</span></p>
+      <a class="btn btn-lg" href="tel:+18774923974">Call (877) 492-3974</a>
     </div>
     <form class="card-form js-form" method="post" aria-labelledby="hero-form-title" novalidate>
       <h2 id="hero-form-title">Tell us what happened</h2>
@@ -381,23 +394,18 @@
 </section>
 
 <section class="facts" aria-label="Business credentials">
-  <dl class="wrap">
+  <div class="wrap">
+  <dl>
     <div><dt>IICRC Certified</dt><dd class="tbc">[CONFIRM]</dd></div>
     <div><dt>Licensed &amp; Insured</dt><dd class="tbc">[CONFIRM LICENSE]</dd></div>
     <div><dt>Years Experience</dt><dd class="tbc">[CONFIRM]</dd></div>
     <div><dt>Projects</dt><dd class="tbc">[CONFIRM]</dd></div>
     <div><dt>Star Reviews</dt><dd class="tbc">[CONFIRM]</dd></div>
   </dl>
-</section>
-
-<section class="strip" aria-label="Emergency help">
-  <div class="wrap">
-    <p><strong>Water damage emergency in Scottsdale?</strong> We respond fast, 24/7. On site in <span class="tbc">[CONFIRM MINUTES]</span></p>
-    <a href="tel:+18774923974">Call (877) 492-3974</a>
   </div>
 </section>
 
-<section class="section" id="about">
+<section class="section paper" id="about">
   <div class="wrap split">
     <div class="shot">
       <img src="assets/img/about-water-damage-restoration-scottsdale.webp" width="880" height="1100" loading="lazy" alt="Technician checking a water-stained wall with a moisture meter beside an air mover and a dehumidifier">
@@ -418,92 +426,76 @@
   </div>
 </section>
 
-<section class="section" id="services">
+<section class="section ice" id="services">
   <div class="wrap">
     <div class="intro">
       <h2>Water damage services for Scottsdale homes and businesses</h2>
       <p>Most jobs start with extraction and drying. Some also need contaminated material removed or a room rebuilt.</p>
     </div>
     <ul class="services">
-      <li>
-        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5q14 16 14 24a14 13 0 0 1-28 0Q10 21 24 5Z"/><path class="o" d="M17 30v-6l7-5 7 5v6Z"/></svg>
-        <h3>Water Damage Restoration</h3>
-        <p>Inspection, drying, cleaning and repair, handled as one job.</p>
-        <a href="/services/">Learn More<span class="vh"> about Water Damage Restoration</span></a>
-      </li>
-      <li>
-        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40h32M6 34q6-5 12 0t12 0 12 0"/><path class="o" d="M24 27V7M16 15l8-8 8 8"/></svg>
-        <h3>Emergency Water Extraction</h3>
-        <p>Pumps and wet vacuums pull out standing water fast.</p>
-        <a href="/emergency-water-extraction-scottsdale/">Learn More<span class="vh"> about Emergency Water Extraction</span></a>
-      </li>
-      <li>
-        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path class="o" d="M24 24q-2-10 5-12 5 6-5 12ZM24 24q10-2 12 5-6 5-12-5ZM24 24q2 10-5 12-5-6 5-12ZM24 24q-10 2-12-5 6-5 12 5Z"/></svg>
-        <h3>Structural Drying</h3>
-        <p>Air movers and dehumidifiers dry framing, drywall and slab.</p>
-        <a href="/structural-drying-scottsdale/">Learn More<span class="vh"> about Structural Drying</span></a>
-      </li>
-      <li>
-        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l16 6v12q0 14-16 20Q8 37 8 23V11Z"/><g class="f"><circle cx="19" cy="20" r="3"/><circle cx="28" cy="17" r="2"/><circle cx="27" cy="27" r="4"/><circle cx="18" cy="29" r="2"/></g></svg>
-        <h3>Mold Remediation</h3>
-        <p>Contain it, remove it, then fix the moisture behind it.</p>
-        <a href="/mold-remediation-scottsdale/">Learn More<span class="vh"> about Mold Remediation</span></a>
-      </li>
-      <li>
-        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 16h20q12 0 12 12v4M6 26h18q4 0 4 4v2M24 32h18M6 11v20"/><path class="o" d="M33 37q4 5 0 7-4-2 0-7Z"/></svg>
-        <h3>Sewage Cleanup</h3>
-        <p>Contaminated material out, hard surfaces sanitized.</p>
-        <a href="/sewage-cleanup-scottsdale/">Learn More<span class="vh"> about Sewage Cleanup</span></a>
-      </li>
-      <li>
-        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 28V19L24 7l16 12v9M19 28v-9h10v9"/><path class="o" d="M5 34q6-5 13 0t13 0 12 0M5 41q6-5 13 0t13 0 12 0"/></svg>
-        <h3>Flood Damage Repair</h3>
-        <p>Cleanup and repair after monsoon runoff or wash water.</p>
-        <a href="/flood-damage-repair-scottsdale/">Learn More<span class="vh"> about Flood Damage Repair</span></a>
-      </li>
-      <li>
-        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 42V8h20v34M28 18h12v24M4 42h40"/><path class="o" d="M14 15h3M20 15h3M14 22h3M20 22h3M14 29h3M20 29h3M33 25h3M33 32h3"/></svg>
-        <h3>Commercial Water Damage</h3>
-        <p>Drying for offices, shops, restaurants and HOA buildings.</p>
-        <a href="/commercial-water-damage-restoration-scottsdale/">Learn More<span class="vh"> about Commercial Water Damage</span></a>
-      </li>
-      <li>
-        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 8h24v11H8ZM32 13h8v11H22v6"/><path class="o" d="M18 30h8v13h-8Z"/></svg>
-        <h3>Reconstruction</h3>
-        <p>Drywall, flooring, cabinets and paint, put back once dry.</p>
-        <a href="/reconstruction-after-water-damage-scottsdale/">Learn More<span class="vh"> about Reconstruction</span></a>
-      </li>
+      <li><a class="svc" href="/services/">
+        <img src="assets/img/services/residential-water-damage-restoration-scottsdale-hero-900.webp" width="900" height="502" loading="lazy" alt=""><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5q14 16 14 24a14 13 0 0 1-28 0Q10 21 24 5Z"/><path d="M17 30v-6l7-5 7 5v6Z"/></svg></span>
+        <div class="txt"><h3>Water Damage Restoration</h3><p>Inspection, drying, cleaning and repair, handled as one job.</p><span class="more">Learn More</span></div>
+      </a></li>
+      <li><a class="svc" href="/emergency-water-extraction-scottsdale/">
+        <img src="assets/img/services/emergency-water-extraction-scottsdale-hero-900.webp" width="900" height="502" loading="lazy" alt=""><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40h32M6 34q6-5 12 0t12 0 12 0"/><path d="M24 27V7M16 15l8-8 8 8"/></svg></span>
+        <div class="txt"><h3>Emergency Water Extraction</h3><p>Pumps and wet vacuums pull out standing water fast.</p><span class="more">Learn More</span></div>
+      </a></li>
+      <li><a class="svc" href="/structural-drying-scottsdale/">
+        <img src="assets/img/services/water-damage-mitigation-scottsdale-hero-900.webp" width="900" height="502" loading="lazy" alt=""><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path d="M24 24q-2-10 5-12 5 6-5 12ZM24 24q10-2 12 5-6 5-12-5ZM24 24q2 10-5 12-5-6 5-12ZM24 24q-10 2-12-5 6-5 12 5Z"/></svg></span>
+        <div class="txt"><h3>Structural Drying</h3><p>Air movers and dehumidifiers dry framing, drywall and slab.</p><span class="more">Learn More</span></div>
+      </a></li>
+      <li><a class="svc" href="/mold-remediation-scottsdale/">
+        <span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l16 6v12q0 14-16 20Q8 37 8 23V11Z"/><g class="f"><circle cx="19" cy="20" r="3"/><circle cx="28" cy="17" r="2"/><circle cx="27" cy="27" r="4"/><circle cx="18" cy="29" r="2"/></g></svg></span>
+        <div class="txt"><h3>Mold Remediation</h3><p>Contain it, remove it, then fix the moisture behind it.</p><span class="more">Learn More</span></div>
+      </a></li>
+      <li><a class="svc" href="/sewage-cleanup-scottsdale/">
+        <span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 16h20q12 0 12 12v4M6 26h18q4 0 4 4v2M24 32h18M6 11v20"/><path d="M33 37q4 5 0 7-4-2 0-7Z"/></svg></span>
+        <div class="txt"><h3>Sewage Cleanup</h3><p>Contaminated material out, hard surfaces sanitized.</p><span class="more">Learn More</span></div>
+      </a></li>
+      <li><a class="svc" href="/flood-damage-repair-scottsdale/">
+        <span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 28V19L24 7l16 12v9M19 28v-9h10v9"/><path d="M5 34q6-5 13 0t13 0 12 0M5 41q6-5 13 0t13 0 12 0"/></svg></span>
+        <div class="txt"><h3>Flood Damage Repair</h3><p>Cleanup and repair after monsoon runoff or wash water.</p><span class="more">Learn More</span></div>
+      </a></li>
+      <li><a class="svc" href="/commercial-water-damage-restoration-scottsdale/">
+        <span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 42V8h20v34M28 18h12v24M4 42h40"/><path d="M14 15h3M20 15h3M14 22h3M20 22h3M14 29h3M20 29h3M33 25h3M33 32h3"/></svg></span>
+        <div class="txt"><h3>Commercial Water Damage</h3><p>Drying for offices, shops, restaurants and HOA buildings.</p><span class="more">Learn More</span></div>
+      </a></li>
+      <li><a class="svc" href="/reconstruction-after-water-damage-scottsdale/">
+        <span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 8h24v11H8ZM32 13h8v11H22v6"/><path d="M18 30h8v13h-8Z"/></svg></span>
+        <div class="txt"><h3>Reconstruction</h3><p>Drywall, flooring, cabinets and paint, put back once dry.</p><span class="more">Learn More</span></div>
+      </a></li>
     </ul>
     <h3 class="more-title">More services</h3>
     <ul class="links"><li><a href="/water-removal-scottsdale/">Water Removal</a></li><li><a href="/dehumidification-services-scottsdale/">Dehumidification Services</a></li><li><a href="/mold-inspection-scottsdale/">Mold Inspection</a></li><li><a href="/basement-water-damage-repair-scottsdale/">Basement Water Damage Repair</a></li><li><a href="/content-cleaning-and-restoration-scottsdale/">Content Cleaning and Restoration</a></li><li><a href="/water-damage-mitigation-scottsdale/">Water Damage Mitigation</a></li><li><a href="/residential-water-damage-restoration-scottsdale/">Residential Water Damage Restoration</a></li><li><a href="/fire-and-smoke-damage-restoration-scottsdale/">Fire and Smoke Damage Restoration</a></li><li><a href="/storm-damage-restoration-scottsdale/">Storm Damage Restoration</a></li><li><a href="/biohazard-cleanup-scottsdale/">Biohazard Cleanup</a></li><li><a href="/services/">All services</a></li></ul>
   </div>
 </section>
 
-<section class="section tint" id="why">
+<section class="section frost" id="why">
   <div class="wrap">
     <div class="intro">
       <h2>Why choose us for water damage restoration</h2>
       <p>Homeowners complain most about walls closed while still wet, bills that grew, and nobody explaining the plan. You should never have to take “it’s dry” on trust.</p>
     </div>
     <div class="why">
-      <article><h3>IICRC certified technicians</h3><p>Trained in the industry’s water damage and drying standards. <span class="tbc">[CONFIRM]</span></p></article>
-      <article><h3>Licensed &amp; insured</h3><p>License number and proof of insurance, ready for you to check. <span class="tbc">[CONFIRM LICENSE]</span></p></article>
-      <article><h3>Direct insurance billing</h3><p>Billing to your insurer, plus dated photos, moisture readings and claim paperwork. <span class="tbc">[CONFIRM]</span></p></article>
-      <article><h3>Free inspection</h3><p>We find where the water went before you commit to any work. <span class="tbc">[CONFIRM]</span></p></article>
-      <article><h3>Same-day service</h3><p>Extraction and drying start the day you call. <span class="tbc">[CONFIRM]</span></p></article>
-      <article><h3>Transparent pricing</h3><p>An itemized scope shows what is removed, what is dried, how equipment is charged and what is not included.</p></article>
+      <article><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="18" r="11"/><path d="M17 27l-4 15 11-6 11 6-4-15M19 18l4 4 7-7"/></svg></span><h3>IICRC certified technicians</h3><p>Trained in the industry’s water damage and drying standards. <span class="tbc">[CONFIRM]</span></p></article>
+      <article><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l16 6v12q0 14-16 20Q8 37 8 23V11ZM17 24l5 5 10-11"/></svg></span><h3>Licensed &amp; insured</h3><p>License number and proof of insurance, ready for you to check. <span class="tbc">[CONFIRM LICENSE]</span></p></article>
+      <article><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M11 5h20l7 7v31H11ZM18 20h13M18 28h13M18 36h7"/></svg></span><h3>Direct insurance billing</h3><p>Billing to your insurer, plus dated photos, moisture readings and claim paperwork. <span class="tbc">[CONFIRM]</span></p></article>
+      <article><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="13"/><path d="M31 31l11 11"/></svg></span><h3>Free inspection</h3><p>We find where the water went before you commit to any work. <span class="tbc">[CONFIRM]</span></p></article>
+      <article><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path d="M24 13v11l8 5"/></svg></span><h3>Same-day service</h3><p>Extraction and drying start the day you call. <span class="tbc">[CONFIRM]</span></p></article>
+      <article><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 6h28v37l-7-5-7 5-7-5-7 5ZM18 17h12M18 26h12"/></svg></span><h3>Transparent pricing</h3><p>An itemized scope shows what is removed, what is dried, how equipment is charged and what is not included.</p></article>
     </div>
   </div>
 </section>
 
-<section class="section navy" id="problems">
+<section class="section paper" id="problems">
   <div class="wrap">
     <div class="intro">
       <h2>Where water damage starts in a Scottsdale home</h2>
       <p>Hard water, slab foundations, rooftop air conditioning and monsoon storms each leave their own kind of leak.</p>
     </div>
     <div class="problems">
-      <div class="cutaway">
+      <div class="cutaway"><div class="house">
         <img src="assets/img/scottsdale-home-leak-points.svg" width="900" height="700" loading="lazy" alt="Cutaway illustration of a Scottsdale slab home showing six leak points: slab pipe, sink supply line, rooftop AC drain, flat roof, water heater and wall cavity">
         <span class="pin" data-pin="1" style="left:24.5%;top:94%">1</span>
         <span class="pin" data-pin="2" style="left:63%;top:67%">2</span>
@@ -511,7 +503,7 @@
         <span class="pin" data-pin="4" style="left:78%;top:18%">4</span>
         <span class="pin" data-pin="5" style="left:80%;top:57%">5</span>
         <span class="pin" data-pin="6" style="left:42%;top:56%">6</span>
-      </div>
+      </div></div>
       <ol class="causes">
         <li data-cause="1"><h3>Slab leaks under tile</h3><p>A pipe leaks beneath the concrete. Watch for a warm spot on the floor, the sound of running water, or a water bill that jumps for no reason.</p><p class="go"><a href="/slab-leak-water-damage-scottsdale/">Slab Leak Water Damage</a></p></li>
         <li data-cause="2"><h3>Burst supply lines and hard water</h3><p><a href="https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Water/Water+Quality/hard-water-fact-sheet.pdf">City figures</a> put water south of Indian School Road at 22 to 25 grains per gallon, and 16 to 18 north of Chaparral. That scale is hard on valves, fittings and hoses.</p><p class="go"><a href="/burst-supply-line-cleanup-scottsdale/">Burst Supply Line Cleanup</a></p></li>
@@ -525,30 +517,39 @@
   </div>
 </section>
 
-<section class="section" id="process">
-  <div class="wrap">
-    <div class="intro">
+<section class="section frost" id="process">
+  <div class="wrap proc">
+    <div class="proc-media">
+      <div class="ba">
+        <img src="assets/img/restored-room.svg" width="480" height="340" loading="lazy" alt="Illustration of the room after drying and repair">
+        <img class="over" src="assets/img/assess-moisture-map.svg" width="480" height="340" loading="lazy" alt="Illustration of the same room while the wall and floor are wet">
+        <b>Before</b><b>After</b><i></i>
+        <input type="range" min="0" max="100" value="50" aria-label="Compare the wet room with the restored room">
+      </div>
+      <p class="hint">Illustration: drag the line</p>
+    </div>
+    <div>
+      <div class="intro">
       <h2>Our process: four steps from soaked to restored</h2>
       <p>The same wall, from first reading to finished room. Larger dots mean wetter material.</p>
-    </div>
-    <ol class="steps">
-      <li><img src="assets/img/assess-moisture-map.svg" width="480" height="340" loading="lazy" alt="Illustration of a wall moisture map with a meter showing the wettest area near the floor"><h3>Assess</h3><p>Stop the source, make the area safe, then find how far water travelled with thermal imaging and moisture mapping.</p></li>
-      <li><img src="assets/img/water-extraction.svg" width="480" height="340" loading="lazy" alt="Illustration of an extraction wand and pump removing standing water"><h3>Extract</h3><p>Emergency water extraction clears standing water. Then we take out soaked material that cannot be saved, such as wet insulation and carpet pad.</p></li>
-      <li><img src="assets/img/structural-drying.svg" width="480" height="340" loading="lazy" alt="Illustration of an air mover and dehumidifier drying a wall"><h3>Dry &amp; Clean</h3><p>Structural drying and dehumidification until readings reach the dry target, then cleaning and sanitizing.</p></li>
-      <li><img src="assets/img/restored-room.svg" width="480" height="340" loading="lazy" alt="Illustration of the same room dry and refurnished"><h3>Restore</h3><p>Repair and reconstruction of drywall, flooring, cabinets and paint, so the room returns to its pre-loss condition.</p></li>
+      </div>
+      <ol class="steps">
+      <li><h3>Assess</h3><p>Stop the source, make the area safe, then find how far water travelled with thermal imaging and moisture mapping.</p><img src="assets/img/assess-moisture-map.svg" width="480" height="340" loading="lazy" alt="Illustration of a wall moisture map with a meter showing the wettest area near the floor"></li>
+      <li><h3>Extract</h3><p>Emergency water extraction clears standing water. Then we take out soaked material that cannot be saved, such as wet insulation and carpet pad.</p><img src="assets/img/water-extraction.svg" width="480" height="340" loading="lazy" alt="Illustration of an extraction wand and pump removing standing water"></li>
+      <li><h3>Dry &amp; Clean</h3><p>Structural drying and dehumidification until readings reach the dry target, then cleaning and sanitizing.</p><img src="assets/img/structural-drying.svg" width="480" height="340" loading="lazy" alt="Illustration of an air mover and dehumidifier drying a wall"></li>
+      <li><h3>Restore</h3><p>Repair and reconstruction of drywall, flooring, cabinets and paint, so the room returns to its pre-loss condition.</p><img src="assets/img/restored-room.svg" width="480" height="340" loading="lazy" alt="Illustration of the same room dry and refurnished"></li>
     </ol>
+    </div>
   </div>
 </section>
 
-<section class="section tint" id="cost">
-  <div class="wrap cost">
-    <div>
+<section class="section paper" id="cost">
+  <div class="wrap">
+    <div class="intro">
       <h2>Water Damage Restoration Cost in Scottsdale</h2>
       <p>Price depends on how much got wet, how dirty the water is and what has to be rebuilt. The table shows published national ranges to help you judge a quote.</p>
-      <p><strong>These are not our prices.</strong> Our starting prices: <span class="tbc">[CONFIRM PRICES]</span></p>
-      <a class="btn" href="/water-damage-restoration-cost-scottsdale/">See the full cost guide</a>
     </div>
-    <div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Cost table">
       <table>
         <caption>National market ranges, 2026</caption>
         <thead><tr><th scope="col">Work</th><th scope="col">Typical range</th></tr></thead>
@@ -560,12 +561,14 @@
           <tr><th scope="row">Mold remediation</th><td>$15 to $30 / sq ft</td></tr>
         </tbody>
       </table>
-      <p class="source">Sources: <a href="https://homeadvisor.com/cost/disaster-recovery/repair-water-damage" rel="nofollow">HomeAdvisor</a> (project range, June 2026) and <a href="https://www.homeguide.com/costs/water-damage-restoration-cost" rel="nofollow">HomeGuide</a> (per square foot, February 2026). Scottsdale quotes can differ.</p>
     </div>
+    <p class="source">Sources: <a href="https://homeadvisor.com/cost/disaster-recovery/repair-water-damage" rel="nofollow">HomeAdvisor</a> (project range, June 2026) and <a href="https://www.homeguide.com/costs/water-damage-restoration-cost" rel="nofollow">HomeGuide</a> (per square foot, February 2026). Scottsdale quotes can differ.</p>
+    <p class="own-price"><strong>These are not our prices.</strong> Our starting prices: <span class="tbc">[CONFIRM PRICES]</span></p>
+    <div class="cta-row"><a class="btn" href="/water-damage-restoration-cost-scottsdale/">See the full cost guide</a></div>
   </div>
 </section>
 
-<section class="section" id="insurance">
+<section class="section ice" id="insurance">
   <div class="wrap">
     <div class="intro">
       <h2>Insurance claim help and direct billing</h2>
@@ -574,15 +577,15 @@
     <div class="cover">
       <div>
         <h3>Often covered</h3>
-        <ul><li>A pipe or supply line that bursts suddenly</li><li>A water heater that fails without warning</li><li>An appliance hose that lets go</li></ul>
+        <ul class="dash"><li>A pipe or supply line that bursts suddenly</li><li>A water heater that fails without warning</li><li>An appliance hose that lets go</li></ul>
       </div>
       <div>
         <h3>Often not covered</h3>
-        <ul><li>Slow leaks left unrepaired over time</li><li>Storm water entering at ground level, which Arizona’s insurance department says standard home policies exclude</li><li>The worn-out part that caused the leak</li></ul>
+        <ul class="dash"><li>Slow leaks left unrepaired over time</li><li>Storm water entering at ground level, which Arizona’s insurance department says standard home policies exclude</li><li>The worn-out part that caused the leak</li></ul>
       </div>
       <div class="give">
         <h3>What your adjuster needs</h3>
-        <ul><li>Dated photos before anything is moved</li><li>Moisture readings and a map of affected areas</li><li>A written, itemized scope of work</li><li>The failed part, kept in a bag</li></ul>
+        <ul class="dash"><li>Dated photos before anything is moved</li><li>Moisture readings and a map of affected areas</li><li>A written, itemized scope of work</li><li>The failed part, kept in a bag</li></ul>
         <p>Direct insurance billing <span class="tbc">[CONFIRM]</span></p>
       </div>
     </div>
@@ -590,7 +593,7 @@
   </div>
 </section>
 
-<section class="section tint" id="reviews">
+<section class="section paper" id="reviews">
   <div class="wrap reviews">
     <div>
       <h2>Reviews from Scottsdale customers</h2>
@@ -608,25 +611,21 @@
   </div>
 </section>
 
-<section class="section" id="areas">
-  <div class="wrap areas">
-    <div>
+<section class="section navy grain areas-sec" id="areas">
+  <div class="marquee" aria-hidden="true"><p><span>Old Town Scottsdale</span><span>McCormick Ranch</span><span>DC Ranch</span><span>Grayhawk</span><span>Troon North</span><span>Gainey Ranch</span><span>North Scottsdale</span><span>Paradise Valley</span><span>Phoenix</span><span>Mesa</span><span>Tempe</span><span>Fountain Hills</span></p><p><span>Old Town Scottsdale</span><span>McCormick Ranch</span><span>DC Ranch</span><span>Grayhawk</span><span>Troon North</span><span>Gainey Ranch</span><span>North Scottsdale</span><span>Paradise Valley</span><span>Phoenix</span><span>Mesa</span><span>Tempe</span><span>Fountain Hills</span></p></div>
+  <div class="wrap">
+    <button class="pause" type="button" aria-pressed="false" aria-label="Pause the moving place names"></button>
+    <div class="intro">
       <h2>Areas we serve in and around Scottsdale</h2>
       <p>From the older homes near Old Town to second homes below Pinnacle Peak that can sit empty through monsoon season.</p>
-      <h3>Scottsdale</h3>
-      <ul class="places"><li><a href="/water-damage-restoration-old-town-scottsdale/">Old Town Scottsdale</a></li><li><a href="/water-damage-restoration-mccormick-ranch/">McCormick Ranch</a></li><li><a href="/water-damage-restoration-dc-ranch/">DC Ranch</a></li><li><a href="/water-damage-restoration-grayhawk/">Grayhawk</a></li><li><a href="/water-damage-restoration-troon-north/">Troon North</a></li><li><a href="/water-damage-restoration-gainey-ranch/">Gainey Ranch</a></li><li><a href="/water-damage-restoration-north-scottsdale/">North Scottsdale</a></li></ul>
-      <h3>Nearby cities</h3>
-      <ul class="places"><li><a href="/water-damage-restoration-paradise-valley-az/">Paradise Valley</a></li><li><a href="/water-damage-restoration-phoenix-az/">Phoenix</a></li><li><a href="/water-damage-restoration-mesa-az/">Mesa</a></li><li><a href="/water-damage-restoration-tempe-az/">Tempe</a></li><li><a href="/water-damage-restoration-fountain-hills-az/">Fountain Hills</a></li></ul>
-      <h3>ZIP codes</h3>
-      <ul class="zips"><li>85251</li><li>85254</li><li>85255</li><li>85258</li><li>85259</li><li>85260</li><li>85262</li><li>85266</li></ul>
-      <p class="unsure"><a href="/areas-we-serve/">See all areas we serve</a>. Not on the list? <a href="tel:+18774923974">Call (877) 492-3974</a> and give us your ZIP.</p>
     </div>
+    <div class="areas">
     <svg class="map" viewBox="0 0 460 620" role="img" aria-label="Simplified map of the service area, from Troon North in the north to Tempe and Mesa in the south">
-      <rect width="460" height="620" rx="6" fill="#E6EEF6"/>
+      <rect width="460" height="620" rx="0" fill="#E6EEF6"/>
       <path fill="#fff" d="M176 30H352V250L320 300V420L286 500H186V360H168V210H176Z"/>
       <path fill="#CDDBE8" d="M352 120l30 44 22-18 40 60v70l-60 24-36-50-16-40Z"/>
-      <path class="road" d="M0 206H262Q310 206 310 254V620"/><path class="road thin" d="M200 30V600"/>
-      <path fill="none" stroke="#4FA3E3" stroke-width="5" stroke-linecap="round" d="M262 252Q236 300 256 350T238 440 252 520"/>
+      <path pathLength="1" class="road" d="M0 206H262Q310 206 310 254V620"/><path pathLength="1" class="road thin" d="M200 30V600"/>
+      <path pathLength="1" class="wash" fill="none" stroke="#4FA3E3" stroke-width="5" stroke-linecap="round" d="M262 252Q236 300 256 350T238 440 252 520"/>
       <text class="r" x="12" y="198">Loop 101</text><text class="r" x="208" y="590">Scottsdale Rd</text><text class="r" x="268" y="372" >Indian</text><text class="r" x="268" y="386">Bend</text><text class="r" x="268" y="400">Wash</text><text class="r" x="372" y="176">McDowell</text><text class="r" x="372" y="190">Mountains</text>
       <g><circle cx="282" cy="72" r="7"/><text x="272" y="54" text-anchor="middle">Troon North</text>
       <circle cx="232" cy="122" r="7"/><text x="246" y="127">N. Scottsdale</text>
@@ -642,10 +641,20 @@
       <circle cx="400" cy="318" r="6"/><text x="400" y="342" text-anchor="middle">Fountain Hills</text></g>
       <text class="r" x="448" y="608" text-anchor="end">Not to scale</text>
     </svg>
+    <div>
+      <h3>Scottsdale</h3>
+      <ul class="places"><li><a href="/water-damage-restoration-old-town-scottsdale/">Old Town Scottsdale</a></li><li><a href="/water-damage-restoration-mccormick-ranch/">McCormick Ranch</a></li><li><a href="/water-damage-restoration-dc-ranch/">DC Ranch</a></li><li><a href="/water-damage-restoration-grayhawk/">Grayhawk</a></li><li><a href="/water-damage-restoration-troon-north/">Troon North</a></li><li><a href="/water-damage-restoration-gainey-ranch/">Gainey Ranch</a></li><li><a href="/water-damage-restoration-north-scottsdale/">North Scottsdale</a></li></ul>
+      <h3>Nearby cities</h3>
+      <ul class="places"><li><a href="/water-damage-restoration-paradise-valley-az/">Paradise Valley</a></li><li><a href="/water-damage-restoration-phoenix-az/">Phoenix</a></li><li><a href="/water-damage-restoration-mesa-az/">Mesa</a></li><li><a href="/water-damage-restoration-tempe-az/">Tempe</a></li><li><a href="/water-damage-restoration-fountain-hills-az/">Fountain Hills</a></li></ul>
+      <h3>ZIP codes</h3>
+      <ul class="zips"><li>85251</li><li>85254</li><li>85255</li><li>85258</li><li>85259</li><li>85260</li><li>85262</li><li>85266</li></ul>
+      <p class="unsure"><a href="/areas-we-serve/">See all areas we serve</a>. Not on the list? <a href="tel:+18774923974">Call (877) 492-3974</a> and give us your ZIP.</p>
+    </div>
+    </div>
   </div>
 </section>
 
-<section class="section tint" id="faq">
+<section class="section paper" id="faq">
   <div class="wrap faq">
     <div>
       <h2>Questions people ask first</h2>
@@ -663,18 +672,13 @@
   </div>
 </section>
 
-<section class="band" aria-label="Call now">
+<section class="navy callband" id="request">
   <div class="wrap">
-    <h2>Water on the floor right now?</h2>
-    <a class="btn btn-navy" href="tel:+18774923974">Call (877) 492-3974</a>
-  </div>
-</section>
-
-<section class="section" id="request">
-  <div class="wrap request">
     <div>
-      <h2>Request water damage help in Scottsdale</h2>
-      <p>For an active leak, calling is faster. For anything else, send the details and we will get back to you.</p>
+      <h2>Water on the floor right now?</h2>
+      <a class="btn btn-lg" href="tel:+18774923974">Call (877) 492-3974</a>
+      <h2 class="sub">Request water damage help in Scottsdale</h2>
+      <p class="say">For an active leak, calling is faster. For anything else, send the details and we will get back to you.</p>
       <dl class="contact">
         <div><dt>Phone</dt><dd><a href="tel:+18774923974">(877) 492-3974</a></dd></div>
         <div><dt>Email</dt><dd class="mail"><a href="mailto:waterdamagerestorationsocttdal@gmail.com">waterdamagerestorationsocttdal@gmail.com</a></dd></div>
@@ -694,6 +698,7 @@
       <p class="form-status" role="status"></p>
     </form>
   </div>
+  <div class="band-photo" aria-hidden="true"><img data-parallax src="assets/img/hero-water-damage-restoration-scottsdale-1600.webp" width="1600" height="1067" loading="lazy" alt=""></div>
 </section>
 
 </main>
@@ -725,6 +730,6 @@
   <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02Z"/></svg>
   <span><small>Call now</small>(877) 492-3974</span>
 </a>
-<script src="assets/js/main.js?v=5" defer></script>
+<script src="assets/js/main.js?v=6" defer></script>
 </body>
 </html>
