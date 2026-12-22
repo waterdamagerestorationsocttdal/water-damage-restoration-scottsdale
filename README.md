@@ -10,7 +10,6 @@ Replace every placeholder. `grep -rn "CONFIRM" index.html` should return nothing
 
 | Placeholder | What is needed |
 | --- | --- |
-| `[CONFIRM HOURS]` | Hours. "24/7" is also in the title, top bar, hero and emergency strip, so remove it if untrue |
 | `[CONFIRM LICENSE]` | Arizona license number and insurance status |
 | `[CONFIRM MINUTES]` | Typical arrival time |
 | `[CONFIRM PRICES]` | Own starting prices |
