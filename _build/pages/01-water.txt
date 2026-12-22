@@ -83,7 +83,7 @@ Wall-cavity air :: Small openings behind the baseboard feed air into a wall that
 Floor suction mats :: Sealed panels draw moisture up through hardwood so boards may be saved.
 -- cases: Leaks people find late | Slow leaks need removal more than speed. These are typical, not past customer jobs.
 The dishwasher that dripped for a month :: The floor in front of the sink feels slightly soft and one cabinet door no longer closes. :: The toe-kick comes off, the wet base is checked for mold, and the floor is tested outward until readings return to normal.
-img: moist wood | opencabinet@54*1.2 camera@16*.9 :: Person mopping standing water off a kitchen floor
+img: moist wood | opencabinet@54*1.2 camera@16*.9 :: Technician extracting water from a wet wood floor between a kitchen and a living room
 Slab leak under tile :: A warm patch on the floor and a higher water bill. A plumber repairs the pipe, and the slab around it is still wet. :: Loose tile is lifted, baseboards come off nearby walls, and drying targets the concrete, which gives up water slowly.
 img: moist tile | floordrain@70 readings@50 airmover@30*1.2 :: Two air movers drying a hallway floor after a water loss
 Washer overflow upstairs :: The machine overfills on the second floor and a stain appears on the ceiling below. :: Both floors are treated as one job. The ceiling is opened if water is pooled above it, because wet drywall overhead can fall.
@@ -245,7 +245,7 @@ Containment :: Plastic barriers with a zipper door separate the work area from r
 Moisture map :: A sketch of each room with readings marked on it. It shows the damage and the progress at a glance.
 -- cases: Where fast mitigation changes the outcome | Typical examples, not past customer jobs.
 Leak found on a Friday night :: A kitchen line breaks and the adjuster will not visit until next week. :: Do not wait to stop the damage. Photograph everything, keep samples of what is removed, and start drying. Tell your insurer what you are doing and why.
-img: moistl tile+water | cabinets@60 window@24 extractor@22*1.2 :: Person mopping standing water off a kitchen floor
+img: moistl tile+water | cabinets@60 window@24 extractor@22*1.2 :: Technician extracting water from a wet wood floor between a kitchen and a living room
 Vacant house, unknown start date :: A seasonal owner’s neighbor sees water at the door. Nobody knows how long it has run. :: Records matter most here. Water bills, photos and material condition all help show what happened and when.
 img: sky desert | house@50*1.05 saguaro@90*.8 puddle@42^92 :: Empty room with a bare concrete floor and the bottom of the drywall cut away
 Condo above, condo below :: A bathroom leak on the third floor reaches two units beneath it. :: Each unit gets its own photos and readings, because several insurers and an HOA may all need to see them.
