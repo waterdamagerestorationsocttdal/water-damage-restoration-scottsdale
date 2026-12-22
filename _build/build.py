@@ -20,7 +20,7 @@ BRAND = 'Water Damage Restoration Scottsdale'
 PHONE = '<a class="btn" href="tel:+18774923974">Call (877) 492-3974</a>'
 PHONE_LG = PHONE.replace('"btn"', '"btn btn-lg"')
 SIZES = {'about': (640, 800), 'process': (640, 760), 'case-1': (720, 640), 'case-2': (720, 640), 'case-3': (720, 640), 'hero': (1600, 900)}
-HERO_PHOTO = '/assets/img/hero-water-damage-restoration-scottsdale-az'
+HERO_PHOTO = '/assets/img/hero-water-damage-restoration-scottsdale-full'
 HERO_ALT = 'Water damage restoration in a kitchen and living room: a technician extracts water from a wet wood floor beside an air mover'
 GROUPS = [
     ('Water that needs to go now', 'Start here if there is standing water, a fresh leak or a soaked room.', 'extraction removal mitigation'),
@@ -146,7 +146,7 @@ def hero_image(page):
         small = f' srcset="{base}-900.webp 900w, {base}.webp 1400w" sizes="100vw"' if (ROOT / f'{base[1:]}-900.webp').exists() else ''
         return f'<img class="hero-art own" src="{base}.webp"{small} width="1400" height="781" alt="{html.escape(page["heroalt"])}" fetchpriority="high">'
     if page['hero'] == 'photo':
-        return f'<img class="hero-art" src="{HERO_PHOTO}-1400.webp" srcset="{HERO_PHOTO}-900.webp 900w, {HERO_PHOTO}-1400.webp 1400w" sizes="100vw" width="1400" height="933" alt="{HERO_ALT}" fetchpriority="high">'
+        return f'<img class="hero-art whole" src="{HERO_PHOTO}-1553.webp" srcset="{HERO_PHOTO}-900.webp 900w, {HERO_PHOTO}-1553.webp 1553w" sizes="100vw" width="1553" height="1013" alt="{HERO_ALT}" fetchpriority="high">'
     page['imgs']['hero'] = tuple(page['hero'].split(' :: ')) if ' :: ' in page['hero'] else ('plain tile', page['name'])
     return image(page, 'hero', ' class="hero-art"', lazy=False)
 
@@ -241,7 +241,7 @@ def crumbs_schema(path, trail):
 
 
 def hero(img, crumbs, eyebrow, h1, lead):
-    return f'''<section class="page-hero">
+    return f'''<section class="page-hero{' hero-whole' if 'hero-art whole' in img else ''}">
   {img}
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><ol>{crumbs}</ol></nav>
@@ -393,7 +393,7 @@ def service_page(p):
 
 
 def hub():
-    photo = f'<img class="hero-art" src="{HERO_PHOTO}-1400.webp" srcset="{HERO_PHOTO}-900.webp 900w, {HERO_PHOTO}-1400.webp 1400w" sizes="100vw" width="1400" height="933" alt="{HERO_ALT}" fetchpriority="high">'
+    photo = f'<img class="hero-art whole" src="{HERO_PHOTO}-1553.webp" srcset="{HERO_PHOTO}-900.webp 900w, {HERO_PHOTO}-1553.webp 1553w" sizes="100vw" width="1553" height="1013" alt="{HERO_ALT}" fetchpriority="high">'
     groups = ''.join(f'<div class="group"><div><h2>{t}</h2><p>{s}</p></div>{related(k.split())}</div>' for t, s, k in GROUPS)
     assert sorted(k for g in GROUPS for k in g[2].split()) == sorted(BY_KEY)
     rows = ''.join(f'<tr><th scope="row">{esc(s)}</th><td><a href="{url(k)}">{esc(BY_KEY[k]["name"])}</a></td></tr>' for s, k in SYMPTOMS)
