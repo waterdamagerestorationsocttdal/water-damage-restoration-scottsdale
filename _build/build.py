@@ -158,11 +158,9 @@ def shell():
     head_links = '\n'.join(re.findall(r'<link rel="(?:icon|apple-touch-icon|preload|stylesheet)".*?>', src))
     top = src[src.index('<a class="skip"'):src.index('<main')]
     end = src[src.index('<footer'):]
-    # Unconfirmed business details stay off inner pages until they are filled in on the homepage.
-    top = re.sub(r'\s*<span class="topbar-more">[^\n]*\[CONFIRM[^\n]*', '\n    <span class="topbar-more">Scottsdale and nearby cities</span>', top)
-    end = re.sub(r'<li>[^<]*<span class="tbc">.*?</span></li>', '', end)
+    # Inner pages show the service area in the top bar instead of the homepage credentials.
+    top = re.sub(r'\s*<span class="topbar-more">[^\n]*', '\n    <span class="topbar-more">Scottsdale and nearby cities</span>', top)
     local = lambda s: re.sub(r'href="#(?!main|request)', 'href="/#', s)
-    assert '[CONFIRM' not in top + end
     return head_links, local(top), local(end)
 
 

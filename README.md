@@ -4,18 +4,9 @@ Website for waterdamagerestorationinscottsdaleaz.com. Plain HTML, CSS and JavaSc
 
 Preview: `python3 -m http.server 8000`, then open http://localhost:8000
 
-## Before it goes live
+## Business claims
 
-Replace every placeholder. `grep -rn "CONFIRM" index.html` should return nothing.
-
-| Placeholder | What is needed |
-| --- | --- |
-| `[CONFIRM LICENSE]` | Arizona license number and insurance status |
-| `[CONFIRM]` | IICRC certification, free inspection, same-day service, direct billing |
-
-Anything that is not true should be deleted, not filled in.
-
-"Direct insurance billing" is also in the hero text and the insurance heading, and "Get Free Inspection" is the hero button. Remove those too if untrue.
+Haris confirmed these on 2026-12-22: licensed and insured, IICRC certified, direct insurance billing, free inspection, same-day service. Years of experience, project count, rating, own prices, reviews and a license number were never supplied, so the site does not state them.
 
 ## Changing the phone number
 
@@ -42,7 +33,7 @@ The before and after slider in the process section uses `assets/img/water-damage
 
 Text lives in `_build/pages/*.txt`. Edit it, then run `python3 _build/build.py` (Python 3, no packages) and commit the result. Do not edit the generated `index.html` files. GitHub Pages does not publish folders that start with an underscore.
 
-Header, footer, call bar and the CSS version come from the homepage, so run the build after changing any of those. Rows with a `[CONFIRM]` value are left out of the service pages until the homepage has the real value.
+Header, footer, call bar and the CSS version come from the homepage, so run the build after changing any of those.
 
 All 17 pages are written, but only the keys in `LIVE` in `_build/build.py` are built and published. Links to the others are left out of page content until then. To release more, add their keys and run the build. `/services/` is built once all 17 are live. After that, point the homepage "Services overview" menu link to it. `python3 _build/build.py --all` builds everything for a local preview; do not commit that result.
 
