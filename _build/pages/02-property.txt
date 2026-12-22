@@ -1,0 +1,211 @@
+=== basement | basement-water-damage-repair-scottsdale | Basement Water Damage Repair
+desc: Basement water damage repair in Scottsdale homes: window wells, wall seepage, sump failures and finished rooms. Causes, drying and what insurance covers.
+eyebrow: For the homes that have one
+lead: Basements are uncommon here, and that is part of the problem: few people know what a wet one needs. We remove the water, find how it got in, dry the walls and repair the finished space.
+hero: photo
+card: Window wells, sump failures and wet finished basements.
+-- about: Why basement water is different in Scottsdale
+Basement water damage repair means pumping out water, drying below-grade walls and floor, and rebuilding what was finished. Water below ground has nowhere to drain, humid air sinks and stays, and concrete walls hold moisture for a long time.
+Most Arizona homes have no basement. Footings here can be shallow, and [caliche, a cement-like soil layer](https://www.kjzz.org/qaz/2018-10-08/qaz-why-dont-homes-arizona-have-basements), makes digging slow and costly. The ones we do have are often in newer custom homes and are finished as theaters, gyms, guest suites or wine rooms. The same hard soil that made the hole difficult to dig also drains poorly, so storm water can collect against the walls.
+checks: Pump-out and drying | Window wells and drains checked | Finished walls and floors | Concrete dried before rebuild
+img: plain concrete+water | stairs@66*1.1 pump@24*1.2 :: Pump removing water from a basement beside the stairs
+-- included: What basement repair includes | Four parts, whichever way the water came in.
+Pump-out :: Water is lowered steadily and sent well away from the foundation, so it does not simply come back.
+Entry point :: Window well, wall crack, door at the bottom of outside steps, sump, or a pipe upstairs. Each one leaves a different trail.
+Drying below grade :: Closed-off, cool spaces dry slowly. Dehumidifiers do most of the work because there is little natural airflow.
+Rebuild for next time :: Where it makes sense, we suggest materials at floor level that can get wet and recover.
+-- process: Getting a basement back
+Cut the power safely :: Basement outlets, theater equipment and panels sit low. The circuit goes off from a dry spot before anyone steps down. :: No live power near water
+Lower the water :: Pumps run in the deepest area. If the ground outside is saturated, the pace is controlled and the walls are watched. :: A floor you can see
+Open finished walls :: Drywall over furring strips hides wet concrete. We open the bottom section where readings are high. :: Air behind the finish
+Dry walls and slab :: Dehumidifiers run on a continuous drain while concrete is measured over several days. :: Steady readings, not one good day
+Fix, then finish :: The way in is repaired or handed to the right trade first. Then come drywall, flooring and trim. :: A finish that lasts
+img: studs concrete | dehu@30*1.6 stairs@80*.8 :: Dehumidifier drying opened basement walls
+-- tools: Below-grade equipment
+Submersible pump with long hose :: Lifts water up a full story and out to a safe point in the yard or street drain where allowed.
+Desiccant dehumidifier :: Keeps working in cool basements where ordinary units ice up or slow down.
+Concrete moisture test :: A covered patch test or probe shows moisture inside the slab, not just on its skin.
+Battery-backed sump pump :: Worth considering, since storms that fill the sump are the same ones that cut the power.
+-- cases: How Scottsdale basements get wet | Typical causes, and what each one calls for.
+A window well fills up :: Hard rain pours into an egress window well with a clogged drain and pushes past the frame. :: The carpet and the wall under the window take the damage. The well drain is cleared before drying, or the next storm repeats it.
+img: plain carpet+water | stormwindow@36*1.4 sofa@72 :: Rainwater entering a finished basement through a window well
+A pipe above breaks :: A supply line on the main floor runs into the ceiling of the theater room. :: Clean water, wet from the top down. Ceiling, insulation and seating are first, and the water collects under the raised platform where nobody looks.
+img: plain carpet+water | stain@50*1.4 sofa@34 readings@84*.7 :: Water from the floor above dripping into a basement theater room
+Seepage along the wall :: A damp line and white, powdery deposits appear at the base of a wall after irrigation or rain. :: Drying alone will not hold. Outside grading, irrigation and wall drainage need attention first.
+img: moist concrete | meter@30*1.2 outlet@72 :: Moisture meter at a basement wall with seepage along the base
+-- problems: What a wet basement can turn into | Below ground, small problems have more time to grow.
+Mold with no one to notice :: Guest suites and storage rooms can go weeks without a visitor. > moldinsp
+Ruined media and gym equipment :: Electronics at floor level rarely survive standing water, but nearby items may. > contents
+Damp air moving upstairs :: Moist basement air rises through stairs and ducts to the rest of the house. > dehu
+Finished floors on wet slab :: Carpet and planks trap moisture coming up through concrete. > drying
+-- proof: Know your cover before you rebuild | Basements have their own insurance limits.
+Flood policies limit basements :: A federal flood policy [covers pumping and foundation cleanup but not finished walls, finished floors or most belongings](https://agents.floodsmart.gov/sites/default/files/media/document/2025-07/fema-nfip-basement-flooding-fact-sheet-01-2022.pdf) below ground level.
+Sump and drain cover :: Water backing up through a sump or drain often needs an added endorsement on a home policy. Check whether you have it.
+Cause in writing :: Pipe, seepage or flood: the word on the report decides which policy answers. Ask how the cause was confirmed.
+-- faq: Basement water damage questions
+Do houses in Scottsdale have basements? :: Some do, mainly larger custom homes and some older ones. Most sit on a slab. If yours has a level with floor below ground on all sides, flood insurers count it as a basement, even if it is only a sunken room.
+Is it safe to walk into a flooded basement? :: Not until the power is off and someone has confirmed it. If the panel is in the basement, call your power company. Watch for gas smells too.
+Why does my basement smell after rain? :: Usually moisture coming through walls, a window well or a floor drain. The smell means material is damp now, even if the floor looks dry. Finding the entry point comes before any cleaning.
+How long does it take to dry a basement? :: Longer than the same leak upstairs, because concrete holds water and there is little airflow. Several days is common and a soaked slab can take much longer.
+Can I just repaint the wall with waterproof paint? :: Not over damp concrete. The coating traps moisture and tends to peel. Fix the water outside, let the wall dry, then decide on a coating.
+band: Water at the bottom of the stairs?
+related: flood dehu drying extraction moldinsp rebuild
+
+=== residential | residential-water-damage-restoration-scottsdale | Residential Water Damage Restoration
+desc: Residential water damage restoration for Scottsdale houses, condos and second homes. What to expect with family, pets, HOAs and insurance.
+eyebrow: Houses, condos and second homes
+lead: This is your home, not a job site. We dry and repair it while keeping your family, pets and routine in mind, and we explain each step in plain words before it happens.
+hero: photo
+card: Whole-home help for houses, condos and second homes.
+-- about: Water damage in the place you live
+Residential water damage restoration takes a home from the first leak to finished rooms: inspection, extraction, drying, cleaning and repair. The technical steps are the same as in any building. What changes is everything around them, such as where the dog goes, whether the children can sleep in their rooms and which bathroom still works.
+Scottsdale homes vary a lot. Ranch houses from the 1960s and 70s near Old Town have older pipes and decades of past repairs. Tile-roofed homes in the north have long plumbing runs under large slabs. Condos share walls and water. And many homes stand empty for part of the year, when a small leak has months to work.
+checks: One plan for the whole home | Clean rooms sealed from work areas | Condo and HOA situations | Help with claim documents
+img: plain wood | window@28 sofa@32*1.1 airmover@80*1.2 :: Living room kept usable while an air mover dries one wall
+-- included: What homeowners get | Four things that make a hard week easier.
+A plan in plain words :: What is wet, what we will do, how long it is likely to take and how loud it will be.
+Rooms you can still use :: Work areas are sealed with plastic and a zipper door. Walkways are covered.
+Belongings looked after :: Furniture is moved, lifted or packed, with a list, before work begins around it.
+One scope from leak to paint :: Drying and repairs are laid out together so you know who does what, and what is not included.
+-- process: Living through it, stage by stage
+First visit :: We look at the source, trace the wet area and talk about who lives here, including anyone with asthma, small children or pets. :: A plan that fits your household
+Quick relief :: Water comes out, ruined material goes, and dangerous spots are closed off. :: The spread is stopped
+Drying days :: Equipment hums around the clock. Someone checks readings daily and tells you the numbers. :: No guessing about progress
+Decisions :: Flooring, paint and cabinets: match the old or change it. Your insurer covers like for like, and upgrades are your cost. :: Clear choices, no pressure
+Finish and walk through :: Repairs are done, dust is cleaned up, and you check each room with a list before the job closes. :: A home, not a project
+img: plain wood | frames@28 paint@62*1.3 plant@86 :: Finished room with fresh paint and family photos back on the wall
+-- tools: Used with your home in mind
+Zipper barriers :: Keep dust and noise on one side and your family on the other.
+Air scrubbers :: Filter fine dust during tear-out, which helps in homes with allergies.
+Floor and corner protection :: Runners and guards along the route from the door to the work.
+Smart leak sensors :: Inexpensive alarms for under sinks and behind the washer. A good habit after your first leak.
+-- cases: Homes like yours | Typical situations by type of home.
+Older ranch house :: Copper pipes in a slab from decades ago, and a warm spot in the hallway. :: After the plumber reroutes the line, the hall floor and two walls are dried. If walls must be cut in a home this age, older materials are tested for asbestos first.
+img: moist tile | camera@30*1.1 plant@78 outlet@60 :: Thermal camera finding a warm slab leak in an older hallway
+Condo with shared walls :: Water from the unit above shows up on your ceiling. :: Tell the HOA and the neighbor the same day. Who pays depends on the condo documents and the cause, so photos and readings from both units help.
+img: plain carpet | stain@50*1.3 bedframe@54 :: Water stain on a condo bedroom ceiling from the unit above
+Second home, found late :: You land in October and the kitchen floor is soft. :: Mold is likely, so the area is contained before anything is opened. If you live elsewhere, updates come by photo and phone.
+img: plain wood | opencabinet@44*1.1 moldpatch@80 boxes@84*.6 :: Mold and a rotted cabinet base in a home left empty over summer
+-- problems: Where Scottsdale homes leak | The usual suspects, and what to look for.
+Hard-water wear on valves and hoses :: [City figures](https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Water/Water+Quality/hard-water-fact-sheet.pdf) list 16 to 25 grains per gallon depending on area. Scale stiffens valves and wears out seals. > extraction
+Slab leaks :: Warm tile, running-water sounds and a jump in the bill. > drying
+AC condensate lines :: A clogged drain in July shows up as a ceiling ring. > removal
+Roof and window leaks :: Monsoon rain finds old flashing and tired sealant. > storm
+-- proof: Questions worth asking any company | Good answers are short and specific.
+Who does the rebuild? :: If it is another company, get that name and price before demolition starts.
+What will I get in writing? :: Itemized scope, daily readings, photos, and a final dry report.
+What is your license number? :: In Arizona, contractor work [over $1,000 or needing a permit](https://roc.az.gov/license-classifications-page) generally requires one. You can check it with the [Registrar of Contractors](https://azroc.gov/before-hire).
+-- faq: Questions from homeowners
+Can my family stay in the house during drying? :: Often yes when the water was clean and the wet area can be closed off. Plan on noise and warm air for several days. Sewage, heavy mold or a lost bathroom may change the answer, and some policies help with hotel costs.
+How do I check for a hidden leak myself? :: Turn off all water, read the meter, wait at least 30 minutes and read it again. [Scottsdale Water](https://www.scottsdaleaz.gov/water/water-service/maintenance-prevention-troubleshooting) says movement means you most likely have a leak.
+Does homeowners insurance cover water damage? :: Sudden, accidental leaks often are. Slow leaks, poor upkeep and ground-level flooding often are not. Your own policy is the only answer that counts.
+What should I do before leaving for the summer? :: Shut the main valve, drain the lines a little, leave the air conditioning on a high setting instead of off, and have someone walk through every couple of weeks.
+Will the repair match the rest of the house? :: Paint and drywall texture usually blend well. Discontinued tile and sun-aged wood floors are harder, and the options should be discussed before removal.
+band: Is your home taking on water?
+related: extraction drying contents rebuild moldinsp commercial
+
+=== commercial | commercial-water-damage-restoration-scottsdale | Commercial Water Damage Restoration
+desc: Commercial water damage restoration in Scottsdale for offices, shops, restaurants, hotels and HOA buildings. Work planned around your opening hours.
+eyebrow: Offices, shops, restaurants and HOAs
+lead: For a business, the building is only half the loss. Every closed day costs you too. We plan extraction and drying around your hours, keep safe areas open and give each party the records they need.
+hero: moist carpet+water | desk@58*1.3 extractor@82*1.1 readings@74*.8 :: Water extraction in an office with desks and carpet
+card: Drying for offices, shops, restaurants and HOA buildings.
+-- about: What makes a commercial loss different
+Commercial water damage restoration covers extraction, drying, cleaning and repair in buildings where people work, shop, eat or stay. The physics are the same as at home, but there are more people to answer to: tenants, landlord, property manager, insurer, sometimes the health department.
+Scottsdale adds its own calendar. Hotels, restaurants and galleries around Old Town earn much of their year between January and April, with spring training and the Phoenix Open drawing crowds. A leak in February is a different emergency from the same leak in August, and the plan should reflect that.
+checks: Night and weekend phases | Areas kept open where safe | Tenant and landlord records | Large open spaces and multi-floor leaks
+img: plain carpet | desk@50*1.25 airmover@16*1.1 dehu@88*1.1 :: Drying equipment around office desks after a leak
+-- included: Built around keeping you open | Same technical care, different priorities.
+A phased plan :: The rooms that earn money come first. Work moves through the building in stages, with clear dates.
+Separation from the public :: Barriers, signs and filtered air keep customers and staff away from the work.
+Stock and equipment :: Goods are moved, counted and photographed. Electronics and kitchen equipment go to the right specialist.
+One set of records :: Photos, readings and daily notes in a form that the owner, tenant and insurers can all use.
+-- process: From first call to normal trading
+Walk the building :: We meet whoever holds the keys, find shut-offs, and check electrical rooms, elevators and the floors below. :: Every affected area known
+Set the priorities :: Which areas must open tomorrow, and which can wait? You decide, and we plan crews and equipment around it. :: A schedule by zone
+Extract and protect :: Water comes out, stock is lifted, and clean areas are sealed off. :: Damage held where it is
+Dry in the background :: Equipment runs overnight where possible, and cords, hoses and noise are managed during hours. :: Trading alongside drying
+Hand back in stages :: Each zone is measured, cleaned and signed over as soon as it is ready. :: Rooms returned one by one
+img: plain tile | shelves@34*1.25 zip@76 :: Shop floor with a containment barrier beside stocked shelves
+-- tools: Scaled for bigger buildings
+Truck-mounted extraction :: Handles large carpeted floors in a single evening.
+Large desiccant dryers :: Feed dry air to whole floors through ducting from outside.
+Ride-on and wide extractors :: Cover open-plan offices and ballrooms far quicker than a wand.
+Remote monitoring :: Sensors report humidity and temperature between visits, useful in buildings that lock at night.
+-- cases: Typical commercial calls | By type of property.
+Restaurant kitchen drain backs up :: Water rises through a floor drain during prep. :: Drain water is contaminated. Food service stops in that area, food that was touched is thrown out, and the kitchen is cleaned and disinfected. Speak to Maricopa County’s environmental health staff about reopening.
+img: tiled tile+sewage | cabinets@44*1.15 floordrain@80^90 :: Floor drain backing up in a restaurant kitchen
+Office leak over a weekend :: A water cooler line splits on Friday. By Monday three suites are wet. :: Carpet tiles are lifted and often reused. Wall bases are checked in every suite, because water runs beneath partition walls.
+img: moistl carpet+water | desk@60*1.15 :: Flooded office floor discovered after a weekend
+HOA building, stacked units :: A riser leak runs down four floors of condos. :: The association handles shared structure and owners handle interiors, as the governing documents set out. Each unit is recorded separately.
+img: sky desert | building@50*1.25 saguaro@92*.6 :: Multi-story condo building in Scottsdale
+-- problems: What a slow response costs a business | Beyond wet carpet.
+Lost trading days :: Drying hidden areas properly once is quicker than closing twice. > drying
+Air-quality complaints :: Staff notice a musty smell before managers do. > moldinsp
+Damaged stock and files :: Paper and textiles have a short window for saving. > contents
+Tenant disputes :: Without dated records, nobody agrees on what was wet, or when. > mitigation
+-- proof: Records a manager can forward | Ask for these at the start, not at the end.
+Certificate of insurance :: Most landlords and associations need one on file before work starts.
+Asbestos before demolition :: [Maricopa County rules](https://www.maricopa.gov/1701/Asbestos) on notification can apply to commercial buildings and to residential buildings with five or more units. Allow time for a survey.
+Business interruption notes :: Keep a simple log of closed hours, moved bookings and extra costs from day one. Your policy may cover part of it.
+-- faq: Commercial water damage questions
+Can we stay open while you work? :: Often in part. It depends on where the water is, how clean it is and whether exits, power and restrooms are safe. We mark which zones can open and which cannot.
+Who is responsible, the landlord or the tenant? :: The lease decides. Commonly the owner handles structure and the tenant handles contents and improvements. Tell both insurers early and let them sort out the split.
+Can the work be done at night? :: Much of it can, including extraction, tear-out and equipment checks. Drying machines need to run all day either way.
+How is a large job priced? :: By scope: area, water type, equipment days and access. Ask for unit rates and daily totals so the figure can be followed as the job moves.
+Do you work with property managers and HOAs? :: Yes. It helps to have shut-off locations, unit contacts and insurance requirements ready. A one-page plan kept on file saves an hour when a pipe breaks.
+band: Water in your business?
+related: extraction drying mitigation contents sewage residential
+
+=== sewage | sewage-cleanup-scottsdale | Sewage Cleanup
+desc: Sewage cleanup in Scottsdale for toilet overflows, drain backups and sewer line failures. Safety steps, what must go and who pays for the line.
+eyebrow: Contaminated water, handled safely
+lead: Keep people and pets out and stop using the drains. We remove the sewage, take out what it soaked, wash and disinfect what stays, then dry the area so it is safe to use again.
+hero: photo
+card: Contaminated material out, hard surfaces sanitized.
+-- about: Why sewage is never just a mess
+Sewage cleanup is the removal of waste water and everything porous it touched, followed by washing, disinfecting and drying. The restoration trade calls it Category 3, or black water: the most contaminated class. It can carry bacteria, viruses and parasites, and it keeps being a hazard after it dries.
+That is why it is not a job for a mop and bleach. The [EPA](https://www.epa.gov/mold/mold-cleanup-your-home) advises calling a professional with experience in this type of damage when water is contaminated by sewage. Disinfectant also fails on dirty surfaces, so washing always has to come first.
+checks: Waste and water removed | Porous material taken out | Cleaned, then disinfected | Dried and measured
+img: tiled tile+sewage | toilet@66*1.6 suit@28*1.3 :: Worker in protective gear in a bathroom with a sewage overflow
+-- included: What sewage cleanup covers | Every step protects the next one.
+Containment :: The area is closed off, shoes and tools stay inside, and air is filtered so nothing spreads through the house.
+Removal :: Sewage is extracted. Carpet, pad, soaked drywall, insulation and vanity bases are bagged and removed.
+Wash and disinfect :: Hard surfaces are scrubbed clean, then treated with a disinfectant that stays wet for the time on its label.
+Drying and deodorizing :: Slab and framing are dried to target. Odor goes when the source goes, not when it is covered with scent.
+-- process: From backup to bathroom again
+Stop the flow :: No flushing, no laundry, no dishwasher. If water keeps rising, the blockage is downstream and a plumber is needed at once. :: Nothing new coming up
+Close it off :: Barriers go up and the air conditioner is kept from pulling air out of the area. :: Contamination in one place
+Remove and bag :: Liquids first, then porous materials cut out in small sections so nothing is dragged through clean rooms. :: Only cleanable surfaces left
+Clean twice :: A detergent wash lifts soil. A disinfectant follows. Corners, pipe gaps and the toilet flange get the most attention. :: Surfaces ready for skin contact
+Dry and check :: Readings and a close visual check come before new material goes in. :: A room safe to rebuild
+img: studs concrete | suit@36*1.35 bags@78*1.1 :: Protected worker removing contaminated drywall in bags
+-- tools: Protection before pumps
+Full protective gear :: Waterproof suit, boots, two layers of gloves, eye protection and a respirator.
+Dedicated extraction tools :: Used on contaminated water only and cleaned before they leave the site.
+EPA-registered disinfectant :: Chosen for the surface and the germs involved, and used as its label says.
+Negative air machine :: Pulls air through a filter and out, so odor and particles do not drift into bedrooms.
+-- cases: Three kinds of backup | What came up, and where from, shapes the job.
+Toilet overflow, caught fast :: A blocked toilet spills onto bathroom tile, and the door is shut quickly. :: If it stayed on tile and carried waste, the floor, baseboard and vanity toe-kick are cleaned or removed. The hallway carpet edge is always checked.
+img: tiled tile | toilet@50*1.7 dirtypuddle@46*1.3 :: Toilet overflow on a bathroom tile floor
+Main line blockage :: Every drain gurgles, then the lowest shower fills with dark water. :: Several rooms may be involved. A plumber clears or repairs the line, and cleanup starts at the lowest fixture and works outward.
+img: tiled tile+sewage | floordrain@50*1.5^88 pump@76*1.2 :: Dark water rising from a shower drain during a main line blockage
+Roots in an old lateral :: An older home has slow drains for months, then a backup on a holiday weekend. :: Cleanup solves today. A camera inspection of the line solves the next one, so ask for the video.
+img: sky desert | house@42 tree@84*.5 floordrain@72*1.3^90 :: Older home with tree roots near its sewer line
+-- problems: What sewage does if it is left | The risk grows quietly.
+Germs in porous material :: Carpet pad and drywall cannot be disinfected all the way through. > biohazard
+Odor that returns with heat :: Residue under a vanity or toilet flange smells again each summer. > dehu
+Fast mold growth :: Sewage is rich in nutrients, so wet walls grow mold quickly. > mold
+Spread through the house :: Shoes, pets and air returns carry it to clean rooms. > removal
+-- proof: Who pays for the pipe? | In Scottsdale the answer depends on where the blockage is.
+Your line, or the city’s :: [Scottsdale Water](https://www.scottsdaleaz.gov/water/water-service/maintenance-prevention-troubleshooting) looks after the main. The property owner is responsible for the lateral between the house and the main, including the tap.
+Ask the city to check :: Scottsdale Water can send a crew to help find the blockage. Customer service is [480-312-5650](tel:+14803125650). If the main caused it, claims go through the city’s Risk Management.
+Your insurance add-on :: Many home policies exclude sewer backup unless you bought an endorsement. Look for it on your declarations page.
+-- faq: Sewage cleanup questions
+Is it safe to clean up sewage myself? :: A tiny spill on tile can be handled with gloves, eye protection, detergent and then disinfectant. Anything that reached carpet, walls, cabinets or more than one room should be left to people with the right protection.
+What has to be thrown away? :: Carpet, pad, wet drywall, insulation, particleboard, mattresses and soft toys that sewage touched. Clothing and bedding can often be washed hot on their own.
+Can we stay in the house? :: Possibly, if the area is small, sealed off and you still have a working bathroom. Babies, older people and anyone with a weak immune system are better off elsewhere until it is clean.
+How much does sewage cleanup cost in Scottsdale? :: [HomeGuide’s 2026 range](https://www.homeguide.com/costs/water-damage-restoration-cost) for contaminated water is $9 to $12 per square foot for removal and drying. That is national, not our price, and repairs are extra.
+What is the difference between sewage and gray water? :: Gray water comes from washers, dishwashers and sinks and has some contamination. Sewage has waste in it. Gray water that sits long enough is treated as sewage.
+band: Sewage backing up right now?
+related: biohazard extraction mold drying rebuild commercial
