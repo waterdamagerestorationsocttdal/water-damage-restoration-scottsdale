@@ -38,7 +38,7 @@ The FAQ answers appear in both the page and the JSON-LD block in `<head>`. Chang
 
 Colors, spacing, corner sizes and fonts are variables at the top of `assets/css/style.css`. `--accent` is the button color. Scroll effects are in `assets/js/main.js`. They are switched off for visitors who ask for reduced motion, and without JavaScript everything is simply visible. After changing the CSS or JS, raise the `?v=` number in `index.html` and run the build.
 
-The before and after slider in the process section uses two of our illustrations. Swap in a real photo pair from the same job when there is one.
+The before and after slider in the process section uses `assets/img/water-damage-before-scottsdale.webp` and `water-damage-after-scottsdale.webp`, supplied by Haris. Both are cropped to the same frame so the room lines up. They are not confirmed as photos of a real job, so do not caption them as one.
 
 ## Service pages
 
