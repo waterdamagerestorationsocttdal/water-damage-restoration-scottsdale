@@ -271,6 +271,7 @@ desc: Flood damage repair in Scottsdale after monsoon runoff and wash flooding: 
 eyebrow: When water comes in from outside
 lead: Flood water is not clean water. It brings soil, fuel, waste and yard chemicals into the house. We remove it, take out what it ruined, clean what can stay, and rebuild once it is dry.
 hero: photo
+heroalt: Workers push standing water across a flooded concrete floor with a squeegee, with a suction hose in front
 card: Cleanup and repair after monsoon runoff or wash water.
 -- about: Flood damage in a desert city
 Flood damage repair covers everything after ground water enters a building: pumping, mud removal, tear-out, cleaning, drying and rebuilding. It differs from a pipe leak in one important way. Water that has crossed the ground is treated as contaminated, so porous material it soaked is normally removed, not dried.
