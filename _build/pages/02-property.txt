@@ -29,11 +29,11 @@ Concrete moisture test :: A covered patch test or probe shows moisture inside th
 Battery-backed sump pump :: Worth considering, since storms that fill the sump are the same ones that cut the power.
 -- cases: How Scottsdale basements get wet | Typical causes, and what each one calls for.
 A window well fills up :: Hard rain pours into an egress window well with a clogged drain and pushes past the frame. :: The carpet and the wall under the window take the damage. The well drain is cleared before drying, or the next storm repeats it.
-img: plain carpet+water | stormwindow@36*1.4 sofa@72 :: Rainwater entering a finished basement through a window well
+img: plain carpet+water | stormwindow@36*1.4 sofa@72 :: Muddy water across the floor of a furnished room with stained walls
 A pipe above breaks :: A supply line on the main floor runs into the ceiling of the theater room. :: Clean water, wet from the top down. Ceiling, insulation and seating are first, and the water collects under the raised platform where nobody looks.
-img: plain carpet+water | stain@50*1.4 sofa@34 readings@84*.7 :: Water from the floor above dripping into a basement theater room
+img: plain carpet+water | stain@50*1.4 sofa@34 readings@84*.7 :: Water pouring through a damaged ceiling onto sofas and a wood floor
 Seepage along the wall :: A damp line and white, powdery deposits appear at the base of a wall after irrigation or rain. :: Drying alone will not hold. Outside grading, irrigation and wall drainage need attention first.
-img: moist concrete | meter@30*1.2 outlet@72 :: Moisture meter at a basement wall with seepage along the base
+img: moist concrete | meter@30*1.2 outlet@72 :: Hand holding a testing meter against a moldy wall near the floor
 -- problems: What a wet basement can turn into | Below ground, small problems have more time to grow.
 Mold with no one to notice :: Guest suites and storage rooms can go weeks without a visitor. > moldinsp
 Ruined media and gym equipment :: Electronics at floor level rarely survive standing water, but nearby items may. > contents
@@ -83,11 +83,11 @@ Floor and corner protection :: Runners and guards along the route from the door 
 Smart leak sensors :: Inexpensive alarms for under sinks and behind the washer. A good habit after your first leak.
 -- cases: Homes like yours | Typical situations by type of home.
 Older ranch house :: Copper pipes in a slab from decades ago, and a warm spot in the hallway. :: After the plumber reroutes the line, the hall floor and two walls are dried. If walls must be cut in a home this age, older materials are tested for asbestos first.
-img: moist tile | camera@30*1.1 plant@78 outlet@60 :: Thermal camera finding a warm slab leak in an older hallway
+img: moist tile | camera@30*1.1 plant@78 outlet@60 :: Two air movers drying a hallway floor after a water loss
 Condo with shared walls :: Water from the unit above shows up on your ceiling. :: Tell the HOA and the neighbor the same day. Who pays depends on the condo documents and the cause, so photos and readings from both units help.
-img: plain carpet | stain@50*1.3 bedframe@54 :: Water stain on a condo bedroom ceiling from the unit above
+img: plain carpet | stain@50*1.3 bedframe@54 :: Rusty brown water stain along the corner of a white ceiling and wall
 Second home, found late :: You land in October and the kitchen floor is soft. :: Mold is likely, so the area is contained before anything is opened. If you live elsewhere, updates come by photo and phone.
-img: plain wood | opencabinet@44*1.1 moldpatch@80 boxes@84*.6 :: Mold and a rotted cabinet base in a home left empty over summer
+img: plain wood | opencabinet@44*1.1 moldpatch@80 boxes@84*.6 :: Mold spreading up both walls from the corner of a room above the baseboard
 -- problems: Where Scottsdale homes leak | The usual suspects, and what to look for.
 Hard-water wear on valves and hoses :: City figures list 16 to 25 grains per gallon depending on area. Scale stiffens valves and wears out seals. > extraction
 Slab leaks :: Warm tile, running-water sounds and a jump in the bill. > drying
@@ -129,7 +129,7 @@ Set the priorities :: Which areas must open tomorrow, and which can wait? You de
 Extract and protect :: Water comes out, stock is lifted, and clean areas are sealed off. :: Damage held where it is
 Dry in the background :: Equipment runs overnight where possible, and cords, hoses and noise are managed during hours. :: Trading alongside drying
 Hand back in stages :: Each zone is measured, cleaned and signed over as soon as it is ready. :: Rooms returned one by one
-img: plain tile | shelves@34*1.25 zip@76 :: Shop floor with a containment barrier beside stocked shelves
+img: plain tile | shelves@34*1.25 zip@76 :: Blue air movers and yellow hoses in an empty room with large windows
 -- tools: Scaled for bigger buildings
 Truck-mounted extraction :: Handles large carpeted floors in a single evening.
 Large desiccant dryers :: Feed dry air to whole floors through ducting from outside.
@@ -137,11 +137,11 @@ Ride-on and wide extractors :: Cover open-plan offices and ballrooms far quicker
 Remote monitoring :: Sensors report humidity and temperature between visits, useful in buildings that lock at night.
 -- cases: Typical commercial calls | By type of property.
 Restaurant kitchen drain backs up :: Water rises through a floor drain during prep. :: Drain water is contaminated. Food service stops in that area, food that was touched is thrown out, and the kitchen is cleaned and disinfected. Speak to Maricopa County’s environmental health staff about reopening.
-img: tiled tile+sewage | cabinets@44*1.15 floordrain@80^90 :: Floor drain backing up in a restaurant kitchen
+img: tiled tile+sewage | cabinets@44*1.15 floordrain@80^90 :: Workers in orange safety gear lowering a suction hose into a sewer manhole
 Office leak over a weekend :: A water cooler line splits on Friday. By Monday three suites are wet. :: Carpet tiles are lifted and often reused. Wall bases are checked in every suite, because water runs beneath partition walls.
-img: moistl carpet+water | desk@60*1.15 :: Flooded office floor discovered after a weekend
+img: moistl carpet+water | desk@60*1.15 :: Low-profile air movers drying a long carpeted hallway
 HOA building, stacked units :: A riser leak runs down four floors of condos. :: The association handles shared structure and owners handle interiors, as the governing documents set out. Each unit is recorded separately.
-img: sky desert | building@50*1.25 saguaro@92*.6 :: Multi-story condo building in Scottsdale
+img: sky desert | building@50*1.25 saguaro@92*.6 :: Water spraying from a burst fitting on a row of grey pipes
 -- problems: What a slow response costs a business | Beyond wet carpet.
 Lost trading days :: Drying hidden areas properly once is quicker than closing twice. > drying
 Air-quality complaints :: Staff notice a musty smell before managers do. > moldinsp
@@ -171,7 +171,7 @@ card: Contaminated material out, hard surfaces sanitized.
 Sewage cleanup is the removal of waste water and everything porous it touched, followed by washing, disinfecting and drying. The restoration trade calls it Category 3, or black water: the most contaminated class. It can carry bacteria, viruses and parasites, and it keeps being a hazard after it dries.
 That is why it is not a job for a mop and bleach. The EPA advises calling a professional with experience in this type of damage when water is contaminated by sewage. Disinfectant also fails on dirty surfaces, so washing always has to come first.
 checks: Waste and water removed | Porous material taken out | Cleaned, then disinfected | Dried and measured
-img: tiled tile+sewage | toilet@66*1.6 suit@28*1.3 :: Worker in protective gear in a bathroom with a sewage overflow
+img: tiled tile+sewage | toilet@66*1.6 suit@28*1.3 :: Person in a white protective suit, goggles and respirator checking a moldy ceiling
 -- included: What sewage cleanup covers | Every step protects the next one.
 Containment :: The area is closed off, shoes and tools stay inside, and air is filtered so nothing spreads through the house.
 Removal :: Sewage is extracted. Carpet, pad, soaked drywall, insulation and vanity bases are bagged and removed.
@@ -183,7 +183,7 @@ Close it off :: Barriers go up and the air conditioner is kept from pulling air 
 Remove and bag :: Liquids first, then porous materials cut out in small sections so nothing is dragged through clean rooms. :: Only cleanable surfaces left
 Clean twice :: A detergent wash lifts soil. A disinfectant follows. Corners, pipe gaps and the toilet flange get the most attention. :: Surfaces ready for skin contact
 Dry and check :: Readings and a close visual check come before new material goes in. :: A room safe to rebuild
-img: studs concrete | suit@36*1.35 bags@78*1.1 :: Protected worker removing contaminated drywall in bags
+img: studs concrete | suit@36*1.35 bags@78*1.1 :: Worker in a protective suit, mask and gloves cleaning a stained wall
 -- tools: Protection before pumps
 Full protective gear :: Waterproof suit, boots, two layers of gloves, eye protection and a respirator.
 Dedicated extraction tools :: Used on contaminated water only and cleaned before they leave the site.
@@ -191,9 +191,9 @@ EPA-registered disinfectant :: Chosen for the surface and the germs involved, an
 Negative air machine :: Pulls air through a filter and out, so odor and particles do not drift into bedrooms.
 -- cases: Three kinds of backup | What came up, and where from, shapes the job.
 Toilet overflow, caught fast :: A blocked toilet spills onto bathroom tile, and the door is shut quickly. :: If it stayed on tile and carried waste, the floor, baseboard and vanity toe-kick are cleaned or removed. The hallway carpet edge is always checked.
-img: tiled tile | toilet@50*1.7 dirtypuddle@46*1.3 :: Toilet overflow on a bathroom tile floor
+img: tiled tile | toilet@50*1.7 dirtypuddle@46*1.3 :: Person mopping standing water off a kitchen floor
 Main line blockage :: Every drain gurgles, then the lowest shower fills with dark water. :: Several rooms may be involved. A plumber clears or repairs the line, and cleanup starts at the lowest fixture and works outward.
-img: tiled tile+sewage | floordrain@50*1.5^88 pump@76*1.2 :: Dark water rising from a shower drain during a main line blockage
+img: tiled tile+sewage | floordrain@50*1.5^88 pump@76*1.2 :: Muddy water across the floor of a furnished room with stained walls
 Roots in an old lateral :: An older home has slow drains for months, then a backup on a holiday weekend. :: Cleanup solves today. A camera inspection of the line solves the next one, so ask for the video.
 img: sky desert | house@42 tree@84*.5 floordrain@72*1.3^90 :: Two people digging around a sewer pipe beside a brick wall
 -- problems: What sewage does if it is left | The risk grows quietly.

@@ -9,7 +9,7 @@ card: Contain it, remove it, then fix the moisture behind it.
 Mold remediation is the controlled removal of mold growth and the material it has grown into, inside a sealed area so spores do not spread. It is not the same as making a home mold-free, which nobody can do, because spores are in all air. The aim is to bring the inside of your home back to normal.
 Yes, it happens in the desert. Mold needs moisture, not a damp climate, and a slow leak inside a wall supplies plenty. If you smell something but have not found it yet, start with a [mold inspection](moldinsp).
 checks: Area sealed before removal | Filtered, controlled air | Moisture source corrected | Cleaned area checked before closing
-img: plain wood | zip@52*1.15 scrubber@52*1.1 :: Sealed containment doorway with an air scrubber
+img: plain wood | zip@52*1.15 scrubber@52*1.1 :: Mold spreading up both walls from the corner of a room above the baseboard
 -- included: What the job includes | Skipping any one of these is how mold comes back.
 Moisture source :: Pipe, roof, condensate line or window. It is found and fixed before, or alongside, removal.
 Containment :: Plastic walls, a zipper entry and lower air pressure inside keep disturbed spores in.
@@ -21,7 +21,7 @@ Seal and filter :: Barriers go up, vents are covered, and a machine pulls air ou
 Remove :: Affected material is cut a little beyond the visible growth and bagged inside the containment. :: No growth left in place
 Clean and dry :: Framing is cleaned and vacuumed, then dried until readings are normal. :: Clean, dry wood
 Check, then close :: The area is inspected before barriers come down. An independent check is a fair thing to ask for. :: Confidence to rebuild
-img: studs concrete | suit@32*1.4 scrubber@78*1.2 :: Protected worker cleaning wall framing after mold removal
+img: studs concrete | suit@32*1.4 scrubber@78*1.2 :: Person in a white protective suit, goggles and respirator checking a moldy ceiling
 -- tools: Tools that keep spores contained
 HEPA air scrubber :: Filters the air in the work area over and over while material is disturbed.
 Pressure gauge :: Shows that air is flowing into the containment, not out of it.
@@ -29,11 +29,11 @@ HEPA vacuum :: Traps fine particles that a household vacuum would blow back into
 Moisture meter :: Confirms the material left in place is dry enough that mold cannot restart.
 -- cases: Where mold turns up in Scottsdale homes | Typical locations and what each one takes.
 Behind the shower wall :: Grout and caulk fail, and the wall behind the tile stays wet for a year. :: Usually found from the closet on the other side. That wall is opened, the framing cleaned and the shower repaired before it is used again.
-img: tiled tile | moldpatch@36*1.5 vent@74 :: Mold growing along the base of a tiled shower wall
+img: tiled tile | moldpatch@36*1.5 vent@74 :: Hand holding a testing meter against a moldy wall near the floor
 Around the air handler :: A condensate pan overflows in a closet or attic all summer. :: Do not run the system if you suspect mold in it, as the EPA advises. The closet is remediated and the unit is checked by an HVAC company.
-img: plain concrete | dehu@50*1.6 moldpatch@24*1.2 vent@50 :: Mold on the wall beside an air handler closet
+img: plain concrete | dehu@50*1.6 moldpatch@24*1.2 vent@50 :: Dark mold in the corner of a room beside a window frame
 Under the kitchen sink :: A drip has fed the cabinet floor for months. :: Often small. The base panel and a strip of drywall come out, the leak is repaired and the cabinet can usually stay.
-img: plain tile | opencabinet@50*1.3 moldpatch@50*.6^70 :: Mold inside a kitchen cabinet below a leaking pipe
+img: plain tile | opencabinet@50*1.3 moldpatch@50*.6^70 :: Person in a safety vest shining a flashlight at a pipe below open ceiling joists
 -- problems: Shortcuts that fail | Each one looks like progress for a few weeks.
 Bleach on drywall :: The surface looks white again, but growth inside the paper survives. The EPA does not recommend it as a routine practice. > moldinsp
 Fogging with no removal :: Dead mold can still trigger allergies, so killing it is not enough. > removal
@@ -116,7 +116,7 @@ card: Furniture, clothing, photos and electronics sorted and cleaned.
 Content cleaning and restoration is the recovery of movable belongings: furniture, rugs, clothes, books, art, kitchenware and electronics. It covers sorting, inventory, cleaning, drying and storage until your rooms are ready.
 Belongings need quick decisions, because they do not all have the same clock. Wet paper and photos have about two days. Wood furniture has longer. A soaked mattress is usually finished on day one. Good sorting early saves more than any cleaning method later.
 checks: Room-by-room inventory | Photos and papers first | Safe packing and storage | Restore or replace, compared
-img: plain carpet | rack@38*1.5 hamper@82*1.4 :: Rescued books, photos and clothing being sorted
+img: plain carpet | rack@38*1.5 hamper@82*1.4 :: Technician extracting water from a rug on a wood floor in a living room full of belongings
 -- included: How belongings are handled | From the first photo to the last box returned.
 Sort into three groups :: Restore, replace, and decide with you. Sentimental items never go in the second group without asking.
 Inventory :: Each item is listed with a photo, its condition and its location in the house.
@@ -128,7 +128,7 @@ List and photograph :: Nothing leaves the room before it is on the list. You get
 Pack :: Fragile items are wrapped and boxed, and furniture legs and corners are protected. :: Clear rooms for drying
 Clean and dry :: Items are treated by material and checked for odor and moisture before storage. :: Clean, dry, ready to wait
 Bring it home :: Boxes return when repairs are finished, matched against the list with you. :: Every item accounted for
-img: plain concrete | boxes@34*1.6 clipboard@76*1.4 :: Labelled boxes with an inventory checklist
+img: plain concrete | boxes@34*1.6 clipboard@76*1.4 :: Clean, dry living room with a wood floor, sofa and framed picture
 -- tools: Methods by material
 Ultrasonic cleaning :: Tiny bubbles in a water bath lift soot and silt from kitchenware, metal and ornaments.
 Freezing for paper :: Stops mold and buys time for wet books and documents until they can be dried properly.
@@ -136,11 +136,11 @@ Controlled drying room :: Low, steady humidity dries wood furniture without crac
 Odor treatment :: Used after cleaning, not in place of it, for smoke and musty smells.
 -- cases: What saving things looks like | Typical examples by what was affected.
 Boxes on a garage floor :: A water heater leaks under twenty years of storage. :: Cardboard fails first. Contents are moved to dry bins, papers are separated or frozen, and the bottom layer of every stack gets checked.
-img: plain concrete+water | boxes@36*1.4 heater@80*.95 :: Storage boxes standing in water near a leaking heater
+img: plain concrete+water | boxes@36*1.4 heater@80*.95 :: Water across a concrete floor beside shelving and stacked boxes
 Area rugs and hardwood :: A handmade rug sits wet on a wood floor. :: The rug is lifted first, since dye can bleed into the boards. It is dried flat by a rug specialist, not hung.
-img: plain wood | sofa@50*1.1 puddle@52*1.1 plant@88 :: Wet rug area in front of a sofa on a hardwood floor
+img: plain wood | sofa@50*1.1 puddle@52*1.1 plant@88 :: Water pouring through a damaged ceiling onto sofas and a wood floor
 Smoke through a closet :: A kitchen fire is out, but every shirt smells of it. :: Textiles are cleaned with smoke-specific treatment. Ordinary washing and heat can set the odor for good.
-img: soot wood | hamper@32*1.3 rack@72*1.2 :: Smoke-affected clothing and shelves waiting for cleaning
+img: soot wood | hamper@32*1.3 rack@72*1.2 :: Dehumidifier and air movers in a bedroom with the carpet removed
 -- problems: Mistakes that ruin savable things | Made with good intentions, usually on day one.
 Rubbing soot :: It grinds oil into fabric and paint. Leave it alone. > fire
 Stacking wet photos to dry :: The surfaces glue together. > removal
@@ -170,7 +170,7 @@ card: Drywall, flooring, cabinets and paint, put back once dry.
 Reconstruction after water damage is the repair of everything removed or ruined during drying: insulation, drywall, texture, flooring, cabinets, trim, doors and paint. It can be one patched wall or a full kitchen.
 It is also where jobs get stuck. The drying company leaves, the repair estimate does not match what was removed, and the owner is in the middle. The way around it is simple but often skipped: compare the tear-out list, the drying report and the repair scope line by line before anyone buys materials. If your home is still wet, begin with [structural drying](drying).
 checks: Dry readings before we start | Drywall, texture and paint | Flooring, cabinets and trim | Scope matched to the tear-out
-img: studs wood | drywall@32*1.3 paint@76*1.3 :: New drywall and paint ready beside open wall framing
+img: studs wood | drywall@32*1.3 paint@76*1.3 :: Technician on a wet floor beside walls opened at the bottom, with drying equipment running
 -- included: What we rebuild | From inside the wall outward.
 Walls and ceilings :: Insulation, drywall, tape and texture. Matching a hand-troweled Southwest finish takes a sample panel first.
 Floors :: Tile, wood, laminate, vinyl or carpet, over a slab or subfloor that has been tested.
@@ -192,9 +192,9 @@ Raised materials :: Tile base, composite trim or a small gap under the drywall c
 Two feet of drywall, three rooms :: A flood cut runs through the hall and two bedrooms. :: The patch is quick. Blending texture and painting whole walls takes most of the time, and is what you will notice.
 img: studs carpet | drywall@28*1.2 ladder@74*1.3 :: Room with the bottom of the drywall cut away and wall framing showing, ready for new drywall
 Kitchen after a slab leak :: Half the base cabinets are gone and the tile is no longer made. :: Choices include replacing the lower run, using a contrasting island, or new tile throughout. Ask your insurer how it treats matching.
-img: plain tile | cabinets@36 planks@78*.9 readings@78*.8 :: Kitchen partly rebuilt after a slab leak
+img: plain tile | cabinets@36 planks@78*.9 readings@78*.8 :: Air mover drying the carpet beside cabinets in an office break room
 Bathroom after an upstairs leak :: Ceiling down below, vanity and floor out above. :: Both levels run as one schedule. The shower is water-tested before the ceiling beneath is closed.
-img: tiled tile | toilet@34*1.3 ladder@74*1.4 :: Bathroom under repair with a ladder and new tile
+img: tiled tile | toilet@34*1.3 ladder@74*1.4 :: Rusty brown water stain along the corner of a white ceiling and wall
 -- problems: Why repairs fail | Nearly all of it comes from rushing the start.
 Built over damp framing :: Everything looks fine until the smell arrives. > drying
 Mold closed inside :: Stained studs were covered, not cleaned. > mold
@@ -223,7 +223,7 @@ card: Soot, smoke odor and the water left by the hoses.
 Fire and smoke damage restoration means making the property safe, removing water and debris, cleaning soot, clearing odor and repairing the structure. The part people do not expect is the water. Hoses can put hundreds of gallons into a house, and drying has to start before anything else can be finished.
 Smoke goes further than flame. It is pushed by heat into closets, ducts, drawers and wall cavities in rooms the fire never entered. Its residue is acidic, so metal, glass and stone can be marked permanently if it sits.
 checks: Property secured | Hose water dried | Soot matched to the right cleaner | Odor treated at the source
-img: soot concrete | sootmark@50*1.4 sponge@24*1.1 ladder@80*1.3 :: Soot-stained wall being prepared for cleaning
+img: soot concrete | sootmark@50*1.4 sponge@24*1.1 ladder@80*1.3 :: Technician in rubber boots extracting water from a soaked floor with a wand
 -- included: What restoration covers | Four problems, handled in the right order.
 Securing the site :: Broken windows and roof openings are covered, and the property is made weather-tight and lockable.
 Water and debris :: Hose water is extracted, burned material is removed and drying starts early.
@@ -235,7 +235,7 @@ Secure and record :: Openings are covered and each room is photographed, includi
 Dry it out :: Water sits under floors and in insulation. Equipment starts while cleaning is planned. :: No mold on top of fire damage
 Clean from the top :: Ceilings, then walls, then contents and floors. Dry methods come before wet ones, or soot smears. :: Residue removed, not spread
 Clear odor, then repair :: Smell is dealt with at its source before primer, paint and new material go on. :: Rooms that smell like yours again
-img: plain wood | fogger@38*1.3 scrubber@80*1.1 :: Odor treatment and air filtration in a cleaned room
+img: plain wood | fogger@38*1.3 scrubber@80*1.1 :: Worker in a protective suit, mask and gloves cleaning a stained wall
 -- tools: Matched to the type of soot
 Dry chemical sponge :: Lifts loose, powdery soot from paint and wallpaper without water.
 HEPA vacuum and scrubber :: Capture fine particles during cleaning and while ceilings are taken down.
@@ -243,11 +243,11 @@ Alkaline cleaners :: Used on greasy residue from kitchen fires, which ordinary s
 Thermal fogging or hydroxyl units :: Reach places smoke reached. They follow cleaning and never replace it.
 -- cases: Different fires, different residue | Typical examples, and why the method changes.
 Kitchen grease fire :: Out in minutes, but a sticky yellow film covers the whole ground floor. :: Protein and grease residue is nearly invisible and smells strongly. Every surface is washed, including inside cabinets and the range hood duct.
-img: soot tile | cabinets@50*1.2 extinguisher@86*1.1 :: Kitchen after a grease fire with soot above the cabinets
+img: soot tile | cabinets@50*1.2 extinguisher@86*1.1 :: Ceiling under repair in a kitchen protected with plastic sheeting
 Garage or electrical fire :: Plastics and wiring burn and leave black, smeary soot. :: Do not wipe it. Oily soot is lifted with special sponges and solvents, and wiring is checked by an electrician before power returns.
-img: soot concrete | sootmark@36*1.3 outlet@70 boxes@78 :: Garage wall blackened by an electrical fire
+img: soot concrete | sootmark@36*1.3 outlet@70 boxes@78 :: Tankless water heater on a wall with copper and insulated pipes
 Wildfire smoke nearby :: The house did not burn, but ash and odor got in during a brush fire north of the city. :: Filters are changed, surfaces are HEPA vacuumed and wiped, and attic insulation is checked if the smell remains.
-img: sky desert | house@46 saguaro@84 :: Desert home near an area affected by brush-fire smoke
+img: sky desert | house@46 saguaro@84 :: Desert neighborhood with lakes and tile-roofed homes seen from the air
 -- problems: What delay does after a fire | The first days matter as much as with water.
 Etched glass and metal :: Acidic residue eats into fixtures, appliances and stone. > contents
 Soaked walls :: Hose water in insulation leads to mold behind soot. > mold
@@ -276,7 +276,7 @@ card: Trauma, bodily fluids and unsanitary scenes, handled discreetly.
 Biohazard cleanup is the removal of blood, bodily fluids and other biological material that can carry disease, followed by disinfection and safe disposal. It includes accidents, crime scenes, unattended deaths, hoarding with waste, and rodent or bird droppings.
 If you are reading this after losing someone, there is nothing you need to clean today. Close the door, keep the room cool if you can, and let someone else take the next step. If there is an active danger, or police have not released the scene, call 911 or the investigating officer first. Drain and toilet backups are covered under [sewage cleanup](sewage).
 checks: Discreet and confidential | Sealed work area | Approved waste handling | Room returned clean and safe
-img: plain wood | zip@50*1.25 plant@88*.9 :: Sealed doorway in a quiet, tidy home
+img: plain wood | zip@50*1.25 plant@88*.9 :: Worker in a protective suit, mask and gloves cleaning a stained wall
 -- included: What the work includes | What we do, so you do not have to.
 Assessment :: One person looks, explains what is needed and answers questions. No one else needs to enter.
 Containment and removal :: The area is sealed. Affected flooring, furniture or drywall is removed and packaged.
@@ -288,7 +288,7 @@ Seal the area :: Barriers, filtered air and a clean zone for changing gear keep 
 Remove what is unsafe :: Fluids travel under floors and into walls, so we follow them until material is clean. :: Nothing hidden left behind
 Clean and disinfect :: Cleaning first, then disinfectant for its full contact time. The steps are repeated where needed. :: Safe surfaces
 Walk through or hand over :: You can see the room, or a relative, manager or landlord can do it for you. :: A space you can enter again
-img: tiled tile | suit@38*1.45 bin@76*1.4 :: Protected worker with a sealed biohazard container
+img: tiled tile | suit@38*1.45 bin@76*1.4 :: Person in a white protective suit, goggles and respirator checking a moldy ceiling
 -- tools: Protection and disposal
 Full protective equipment :: Suit, respirator, gloves and boot covers, changed when leaving the sealed area.
 Sealed biohazard containers :: Lined, labelled and closed before they leave the room.
@@ -296,11 +296,11 @@ Hospital-grade disinfectant :: EPA-registered products used at the strength and 
 Air filtration :: Removes airborne particles and helps with odor while work is under way.
 -- cases: When families and businesses call | Handled the same way every time: privately.
 An unattended death :: A relative or tenant is found after some time. :: The room is sealed and odor is controlled first. Flooring and sometimes subfloor are removed. Belongings are sorted with the family’s wishes in mind.
-img: plain wood | window@50*1.2 plant@78 boxes@24*.9 :: Quiet room with belongings carefully boxed
+img: plain wood | window@50*1.2 plant@78 boxes@24*.9 :: Blue air movers and yellow hoses in an empty room with large windows
 An injury at work :: Blood on a shop or warehouse floor after an accident. :: Staff should not clean it without training. OSHA’s bloodborne pathogens standard sets rules for employers. The area is closed, cleaned and returned to use.
-img: plain concrete | shelves@30*1.1 suit@74*1.2 :: Protected worker cleaning a closed-off workplace area
+img: plain concrete | shelves@30*1.1 suit@74*1.2 :: Air mover drying the carpet beside cabinets in an office break room
 Hoarding with waste :: A home has years of belongings mixed with spoiled food or animal waste. :: Work goes at a pace the person can accept. Valuables and papers are looked for in every bag, and structure is checked once floors are clear.
-img: dark carpet | boxes@28*1.3 bags@68*1.3 rack@84*.8 :: Crowded room being cleared with boxes and bags
+img: dark carpet | boxes@28*1.3 bags@68*1.3 rack@84*.8 :: Dehumidifier and air movers running in a crowded, unfinished basement
 -- problems: Why ordinary cleaning is not enough | The visible part is rarely the whole problem.
 Fluids below the surface :: Carpet can look nearly clean while pad and slab are not. > removal
 Odor that stays :: Smell comes from material that has absorbed fluids, so it must be removed. > contents

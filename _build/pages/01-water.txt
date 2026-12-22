@@ -75,7 +75,7 @@ Judge the water :: Supply water, appliance water and sewage are handled differen
 Decide with you :: For each material you hear whether it can be dried, whether it is worth it, and what replacing it involves. :: A save-or-remove list
 Take the water out :: Extraction for floors, access holes for cavities, careful lifting for flooring that has trapped water. :: No water left in hidden spaces
 Leave it ready :: Cut edges are clean, debris is gone, and drying equipment is placed on what remains. :: A space that can actually dry
-img: studs concrete | bags@24 tech@58*1.35 :: Technician beside a wall opened at the bottom to release trapped water
+img: studs concrete | bags@24 tech@58*1.35 :: Technician in rubber boots extracting water from a soaked floor with a wand
 -- tools: Finding and reaching trapped water
 Thermal camera :: Shows cool patches where evaporating water may be hiding. It points to suspect spots, and a meter confirms them.
 Pin meter :: Two probes read moisture inside wood and drywall, not just on the surface.
@@ -83,11 +83,11 @@ Wall-cavity air :: Small openings behind the baseboard feed air into a wall that
 Floor suction mats :: Sealed panels draw moisture up through hardwood so boards may be saved.
 -- cases: Leaks people find late | Slow leaks need removal more than speed. These are typical, not past customer jobs.
 The dishwasher that dripped for a month :: The floor in front of the sink feels slightly soft and one cabinet door no longer closes. :: The toe-kick comes off, the wet base is checked for mold, and the floor is tested outward until readings return to normal.
-img: moist wood | opencabinet@54*1.2 camera@16*.9 :: Thermal camera checking an open kitchen cabinet for a slow leak
+img: moist wood | opencabinet@54*1.2 camera@16*.9 :: Person mopping standing water off a kitchen floor
 Slab leak under tile :: A warm patch on the floor and a higher water bill. A plumber repairs the pipe, and the slab around it is still wet. :: Loose tile is lifted, baseboards come off nearby walls, and drying targets the concrete, which gives up water slowly.
-img: moist tile | floordrain@70 readings@50 airmover@30*1.2 :: Air mover drying a tile floor above a repaired slab leak
+img: moist tile | floordrain@70 readings@50 airmover@30*1.2 :: Two air movers drying a hallway floor after a water loss
 Washer overflow upstairs :: The machine overfills on the second floor and a stain appears on the ceiling below. :: Both floors are treated as one job. The ceiling is opened if water is pooled above it, because wet drywall overhead can fall.
-img: plain wood+water | stain@34 washer@68*1.3 :: Overflowing washing machine and a stained ceiling
+img: plain wood+water | stain@34 washer@68*1.3 :: Rusty brown water stain along the corner of a white ceiling and wall
 -- problems: Signs that water was left behind | If you notice these after a cleanup, something is still wet.
 A musty smell that comes back :: Air freshener hides it for a day. The smell comes from damp material, so the material is what needs finding. > moldinsp
 Baseboards pulling away :: Wood trim swells and bows when the wall behind it stays wet. > drying
@@ -129,7 +129,7 @@ Clear the way :: Baseboards, wet pad or saturated insulation come out if they wo
 Balance the room :: Air movers and dehumidifiers are sized to each other, so moisture leaving the wall also leaves the house. :: A closed drying system
 Adjust daily :: We re-read the same points, move equipment to slow spots and take away what is no longer needed. :: A falling line on the log
 Prove it :: Final readings are compared with the dry target before anyone patches, paints or lays flooring. :: Written proof the structure is dry
-img: dry wood | readings@50 clipboard@28*1.35 meter@70*1.2 :: Drying log and moisture meter in front of a dry wall
+img: dry wood | readings@50 clipboard@28*1.35 meter@70*1.2 :: Technician checking a damp wall with a moisture meter in a wet hallway with air movers
 -- tools: What each machine is for
 Air mover :: Pushes a fast, low stream of air across a surface. It speeds evaporation but removes no water from the house by itself.
 Dehumidifier :: Pulls the evaporated water out of the air. Without it, moisture only moves to the next cool surface.
@@ -137,11 +137,11 @@ Floor mat system :: Suction panels pull moisture up through wood flooring and ca
 Pin and pinless meters :: One reads depth, the other scans quickly without marks. Used together they catch what either would miss.
 -- cases: How different materials dry | The same leak behaves differently in each of these.
 Cupped hardwood floor :: Board edges rise after a refrigerator line leaks under a kitchen floor. :: Slow and steady. Mats draw moisture up over days, and sanding waits until the boards are flat and stable, because sanding too early leaves a crowned floor.
-img: plain wood | opencabinet@24*.9 dehu@62*1.4 puddle@66*.8 :: Dehumidifier beside a hardwood floor that took on water
+img: plain wood | opencabinet@24*.9 dehu@62*1.4 puddle@66*.8 :: Air movers drying a dark wood floor beside a staircase
 Slab under tile :: Concrete near a slab leak reads wet for much longer than the walls around it. :: Walls may finish first and be released, while drying carries on at floor level. New flooring waits for the slab, not the calendar.
-img: dry concrete | airmover@30*1.5 meter@74*1.2 :: Air mover and meter on a bare concrete slab
+img: dry concrete | airmover@30*1.5 meter@74*1.2 :: Dehumidifier and air movers in a bedroom with the carpet removed
 Exterior stucco wall :: Wind-driven rain gets in around a window and wets the sheathing behind the stucco. :: Drying happens from the inside through a small opening, and the window flashing is flagged for repair so it does not repeat.
-img: studs wood | stormwindow@66 airmover@26*1.4 :: Air mover aimed at an opened wall below a leaking window
+img: studs wood | stormwindow@66 airmover@26*1.4 :: Technician checking a water-stained wall beside a window with a moisture meter
 -- problems: What incomplete drying causes | Most repeat problems trace back to equipment leaving too soon.
 Mold behind a new wall :: Fresh paint over damp framing gives mold a sealed, dark home. > mold
 Flooring that fails twice :: New planks laid on a wet slab can loosen, buckle or smell within months. > rebuild
@@ -171,7 +171,7 @@ card: Commercial units that pull water vapor out of the room.
 Dehumidification removes water vapor from indoor air. After a leak, everything wet starts evaporating, and the room’s humidity climbs. Once the air is loaded, evaporation slows to almost nothing, and moisture begins settling on cool, dry things nearby: the back of a wardrobe, a closet wall, the next room.
 Scottsdale has two seasons for this. For most of the year, dry air works in your favor. In monsoon season, roughly mid-June through September, outdoor humidity jumps and an open window may bring in more water than it lets out. The house needs to be closed up and the moisture removed by machine.
 checks: Sized to the room and the damage | Continuous drain, no buckets | Humidity logged with moisture | Monsoon-season drying
-img: plain carpet | stormwindow@70 dehu@36*1.9 plant@76*1.1 :: Commercial dehumidifier running in a closed room during a storm
+img: plain carpet | stormwindow@70 dehu@36*1.9 plant@76*1.1 :: Dehumidifier and air movers running in a crowded, unfinished basement
 -- included: What the service includes | Machine, setup, monitoring and removal.
 Room assessment :: We look at size, ceiling height, how much is wet and how tightly the space can be closed. Vaulted ceilings change the sums.
 The right type of unit :: Most jobs suit a refrigerant unit. Very dry targets, cool spaces or dense materials may call for a desiccant.
@@ -183,7 +183,7 @@ Place and drain :: The unit goes where air can circulate, with a hose to a sink,
 Pair with air movers :: Air movers lift moisture off surfaces, and the dehumidifier catches it. Either one alone is half a system. :: Moisture leaving, not moving
 Track the numbers :: Humidity should fall early and then hold. If it does not, there is a leak, an opening or not enough capacity. :: Early warning if something is off
 Step down :: Units come out in stages as materials reach the dry target. :: Equipment charges that stop on time
-img: moistl carpet | dehu@32*1.7 airmover@72*1.5 :: Dehumidifier and air mover working together on a damp wall
+img: moistl carpet | dehu@32*1.7 airmover@72*1.5 :: Dehumidifier and air movers in a bedroom with the carpet removed
 -- tools: Choosing the machine
 Low-grain refrigerant unit :: The everyday choice on water losses. It keeps pulling water when the air is already fairly dry, where a store-bought unit gives up.
 Desiccant unit :: Uses a drying material in place of cold coils. Suited to hardwood, plaster and unheated spaces.
@@ -191,11 +191,11 @@ Thermo-hygrometer :: Reads temperature and relative humidity together, inside an
 Containment film :: A taped wall of plastic can cut the space to be dried by half, and the equipment along with it.
 -- cases: When a dehumidifier earns its place | Typical Scottsdale situations.
 A second home closed for summer :: The owners return in October to a stale smell, tacky cabinet doors and spots on leather. Nothing flooded. :: Humidity is brought down in stages while the source is traced, often an air conditioner that failed or a slow leak nobody was there to see.
-img: plain wood | window@28 dehu@70*1.5 sofa@28*.9 :: Dehumidifier in the living room of a closed-up second home
+img: plain wood | window@28 dehu@70*1.5 sofa@28*.9 :: Dark mold in the corner of a room beside a window frame
 After a ceiling leak :: An AC drain line overflowed above a hallway. The wet drywall is out, and the framing still reads high. :: A small contained zone around the opening dries in place while the rest of the house stays livable.
-img: plain tile | stain@50 zip@50*.9 dehu@20*1.2 :: Contained hallway with a dehumidifier below a ceiling leak
+img: plain tile | stain@50 zip@50*.9 dehu@20*1.2 :: Ceiling under repair in a kitchen protected with plastic sheeting
 Garage or casita with no cooling :: Stored furniture and boxes got damp in a space that is not air conditioned. :: Boxes are lifted and spaced for airflow. The room is sealed as well as a garage allows, and the unit is chosen for the heat.
-img: dry concrete | rack@28*1.2 dehu@72*1.5 :: Dehumidifier next to a storage rack in a garage
+img: dry concrete | rack@28*1.2 dehu@72*1.5 :: Empty room with a bare concrete floor and the bottom of the drywall cut away
 -- problems: What damp air does to a house | Damage without a single puddle.
 Second-round moisture damage :: Doors swell and joints open in rooms the leak never reached. > drying
 Condensation on cold surfaces :: Vents and ducts sweat, and drips get mistaken for a new leak. > removal
@@ -225,7 +225,7 @@ card: Quick action that limits the damage and protects a claim.
 Water damage mitigation is the emergency stage of a job. Its only aim is to stop further loss: control the source, remove water, take out what is ruined, dry what is left and protect the rest. [Reconstruction](rebuild) comes afterwards and puts the rooms back.
 The difference matters because the two are often priced, approved and sometimes contracted separately. One of the most common complaints from homeowners is learning late that a quote covered the tear-out but not the rebuild. Ask which one you are signing for, every time.
 checks: Source controlled | Damage limited to what is already wet | Photos and readings kept | Scope separate from repairs
-img: moist tile | tech@36*1.45 clipboard@74*1.3 :: Technician documenting a wet wall during mitigation
+img: moist tile | tech@36*1.45 clipboard@74*1.3 :: Technician on a wet floor beside walls opened at the bottom, with drying equipment running
 -- included: What mitigation covers | Everything that prevents a bigger loss, and nothing that can wait.
 Source control :: Valves closed, a roof opening covered, or a plumber brought in. Nothing else holds until this does.
 Water and wet material out :: Standing water is extracted. Insulation, pad and drywall that cannot be saved are removed in straight, repairable lines.
@@ -237,7 +237,7 @@ Record it all :: Wide photos, close-ups, water lines on walls and the failed par
 Agree the scope :: You see an itemized list of what will be removed, dried and protected, and how equipment is charged. :: A signed scope with no gaps
 Mitigate :: Extraction, removal, cleaning where needed, then drying with daily readings. :: A building that is no longer getting worse
 Close out :: Final readings, photo set and a list of what the repair stage has to replace. :: A clean handover to repairs
-img: studs concrete | airmover@28*1.4 clipboard@72*1.25 :: Opened wall drying with an air mover beside a scope clipboard
+img: studs concrete | airmover@28*1.4 clipboard@72*1.25 :: Air movers drying the bare subfloor of a room with large windows
 -- tools: Tools that limit the loss
 Temporary covers :: Tarps, shrink film and boards keep weather and dust out until permanent repairs.
 Floor blocks and film :: Keep furniture legs off wet carpet, which prevents stains and rust marks.
@@ -245,11 +245,11 @@ Containment :: Plastic barriers with a zipper door separate the work area from r
 Moisture map :: A sketch of each room with readings marked on it. It shows the damage and the progress at a glance.
 -- cases: Where fast mitigation changes the outcome | Typical examples, not past customer jobs.
 Leak found on a Friday night :: A kitchen line breaks and the adjuster will not visit until next week. :: Do not wait to stop the damage. Photograph everything, keep samples of what is removed, and start drying. Tell your insurer what you are doing and why.
-img: moistl tile+water | cabinets@60 window@24 extractor@22*1.2 :: Extraction starting beside kitchen cabinets on the first night
+img: moistl tile+water | cabinets@60 window@24 extractor@22*1.2 :: Person mopping standing water off a kitchen floor
 Vacant house, unknown start date :: A seasonal owner’s neighbor sees water at the door. Nobody knows how long it has run. :: Records matter most here. Water bills, photos and material condition all help show what happened and when.
-img: sky desert | house@50*1.05 saguaro@90*.8 puddle@42^92 :: Empty Scottsdale house with water coming from the front door
+img: sky desert | house@50*1.05 saguaro@90*.8 puddle@42^92 :: Empty room with a bare concrete floor and the bottom of the drywall cut away
 Condo above, condo below :: A bathroom leak on the third floor reaches two units beneath it. :: Each unit gets its own photos and readings, because several insurers and an HOA may all need to see them.
-img: tiled tile+water | stain@28 toilet@62*1.4 :: Bathroom leak in a condo with a stain spreading above
+img: tiled tile+water | stain@28 toilet@62*1.4 :: Rusty brown water stain along the corner of a white ceiling and wall
 -- problems: What mitigation is meant to prevent | Losses that did not need to happen.
 A claim questioned for delay :: Most policies expect you to take reasonable steps to prevent more damage. Waiting can be used against you. > residential
 One room becoming three :: Water follows the slab and the framing until something stops it. > extraction
@@ -279,7 +279,7 @@ card: Cleanup and repair after monsoon runoff or wash water.
 Flood damage repair covers everything after ground water enters a building: pumping, mud removal, tear-out, cleaning, drying and rebuilding. It differs from a pipe leak in one important way. Water that has crossed the ground is treated as contaminated, so porous material it soaked is normally removed, not dried.
 Scottsdale floods quickly because hard desert soil sheds rain. Storms on October 30 and November 1, 2026 put water over Hayden and Chaparral roads and led to rescues near McCormick Parkway and Terravita. Homes near the Indian Bend Wash and the washes north of Pinnacle Peak know the pattern well. Damage from wind or a leaking roof is a separate job, covered under [storm damage restoration](storm).
 checks: Mud and silt removed | Contaminated material out | Cleaned, then dried | Repairs after dry readings
-img: storm desert+sewage | house@48*.95 sandbags@84*.8 :: Scottsdale home during a monsoon storm with runoff at the door
+img: storm desert+sewage | house@48*.95 sandbags@84*.8 :: Desert neighborhood with lakes and tile-roofed homes seen from the air
 -- included: What flood repair involves | The order matters as much as the work.
 Water and mud out :: Silt is removed while it is wet. Once it dries it turns to dust that spreads through the house and the air system.
 Flood-cut and tear-out :: Drywall and insulation are cut above the water line. Carpet, pad and soaked particleboard go with them.
@@ -291,7 +291,7 @@ Document for the claim :: Water lines on walls, each room, and serial numbers of
 Clear and cut :: Mud, ruined contents and soaked wall material leave the house. Samples are kept. :: Bare, reachable structure
 Wash, treat, dry :: Clean first, then disinfect, then dry. Framing and slab are read daily. :: Clean, dry framing
 Put it back :: Insulation, drywall, flooring, trim and paint, with better materials at floor level if you want them. :: A room you can use again
-img: studs concrete+sewage | bags@24*1.1 suit@62*1.35 :: Worker in protective gear clearing a flood-cut wall
+img: studs concrete+sewage | bags@24*1.1 suit@62*1.35 :: Technician on a wet floor beside walls opened at the bottom, with drying equipment running
 -- tools: Made for dirty water
 Trash pump :: Passes silt, leaves and small debris that would choke a normal pump.
 Pressure and hot-water washing :: Lifts mud off slab and framing where it can be controlled and collected.
@@ -299,11 +299,11 @@ Protective gear :: Boots, gloves, eye protection and respirators. Flood water is
 HEPA air scrubber :: Catches fine dust as dried silt is disturbed during tear-out.
 -- cases: Three ways a Scottsdale home floods | Typical patterns, with how the repair differs.
 Sheet flow across the lot :: Rain runs off the street or a neighbor’s hardscape and finds the lowest door. :: Often an inch or two across several rooms. Lower drywall and flooring are the main loss, and regrading or a drain belongs on the to-do list.
-img: plain tile+sewage | stormwindow@60*1.2 sofa@28 :: Muddy water covering a living room floor after a storm
+img: plain tile+sewage | stormwindow@60*1.2 sofa@28 :: Muddy water across the floor of a furnished room with stained walls
 A wash leaves its banks :: Water arrives fast, deeper and full of sand. :: Expect heavy silt, damaged doors and a longer dry-out. Air conditioning equipment and pool pumps at ground level need checking too.
-img: storm desert+water | saguaro@16 house@62*.8 :: Desert wash overflowing toward a house in heavy rain
+img: storm desert+water | saguaro@16 house@62*.8 :: Air movers drying a dark wood floor beside a staircase
 Pool or patio overflow :: The pool overflows with rain and drains toward a sliding door. :: Smaller area, but still outdoor water. Track hardware, sill plates and the wall beside the slider are where it hides.
-img: moistr tile+water | window@50*1.5 pump@26*1.1 :: Pump clearing water beside a patio door
+img: moistr tile+water | window@50*1.5 pump@26*1.1 :: Air movers drying the bare subfloor of a room with large windows
 -- problems: What flood water leaves behind | Problems that show up after the water has gone.
 Contaminated porous material :: Carpet, pad, mattresses and wet insulation hold what the water carried. Cleaning the surface does not reach it. > biohazard
 Silt in the air system :: Do not run an air conditioner that flood water reached. The EPA advises professional cleaning first. > dehu
@@ -332,7 +332,7 @@ card: Roof openings covered, rain dried out, interiors repaired.
 Storm damage restoration deals with what wind and rain do from above and from the side: lifted tiles, torn foam roofing, broken glass, a branch through a patio cover. The job has two halves. First the opening is closed so no more rain gets in. Then the wet interior is dried and repaired.
 Many Scottsdale roofs are flat or low-slope foam and coating, with drains and scuppers that fill with dust and leaves. When a drain blocks, rain ponds and looks for a way in. The stain may appear a room away from the hole. If water came in at ground level instead, see [flood damage repair](flood), since that is a different job and usually a different policy.
 checks: Openings covered | Ceiling and insulation checked | Interior dried and repaired | Photos of every opening
-img: storm desert | house@50 tree@34*.9 tarp@42*.7^56 :: Storm-damaged roof covered with a tarp during heavy rain
+img: storm desert | house@50 tree@34*.9 tarp@42*.7^56 :: Standing water on a tile floor below peeling wallpaper near a window
 -- included: What we take care of | Outside first, then in.
 Emergency cover :: Tarps, boards and temporary seals over roof openings, windows and doors, fixed so the next gust does not take them.
 Ceiling check :: Wet insulation is heavy. We look above stained drywall before it decides to come down.
@@ -344,7 +344,7 @@ Close the opening :: Roof, window or wall is covered so the inside stops getting
 Find the path :: Water runs along rafters and ducts before it drips. We trace it back with a camera and meter. :: The full wet area, not just the stain
 Dry and clear :: Soaked insulation and ruined ceiling board come out, and equipment goes in. :: Dry framing, on record
 Repair the inside :: Timed with your roofer or window installer, so new drywall is never hung under an open roof. :: Rooms finished once, not twice
-img: plain wood | stain@40 ladder@62*1.5 tech@28*1.2 :: Technician with a ladder checking a stained ceiling
+img: plain wood | stain@40 ladder@62*1.5 tech@28*1.2 :: Person in a safety vest shining a flashlight at a pipe below open ceiling joists
 -- tools: Storm work needs different kit
 Tarps and battens :: Wood strips hold a tarp down along its edges. Sandbags alone rarely survive a second storm.
 Board-up panels :: Cut to fit broken windows and sliders so the home is weather-tight and secure.
@@ -354,9 +354,9 @@ Extension meter :: Reads high ceilings and vaulted areas without cutting inspect
 Ponding on a flat roof :: A scupper clogs with dust and palm debris. Water stands and finds an old seam. :: The drain is cleared, the area covered and the ceiling below opened where insulation is soaked. The roof seam needs a roofer before repairs begin.
 img: plain tile | stain@46*1.4 vent@88 boxes@28 :: Rusty brown water stain along the corner of a white ceiling and wall
 A mesquite branch through the patio :: Wind drops a limb across the roof edge and a window. :: Tree removal, board-up and glass come first. Rain blown inside usually wets the wall below the window and the floor beside it.
-img: storm desert | house@60 tree@38*1.1 :: Fallen branch against a house after a windstorm
+img: storm desert | house@60 tree@38*1.1 :: Technician checking a water-stained wall beside a window with a moisture meter
 Dust storm, then rain :: Fine dust blows in under doors and vents, and rain follows. :: Dust is vacuumed with HEPA filtration before anything is wiped, because wet dust becomes mud in carpet and tile joints.
-img: plain carpet | stormwindow@40*1.4 scrubber@72*1.4 :: Air scrubber clearing dust in a room after a storm
+img: plain carpet | stormwindow@40*1.4 scrubber@72*1.4 :: Muddy water across the floor of a furnished room with stained walls
 -- problems: Storm damage that hides | Reasons to look even when nothing drips.
 Wet attic insulation :: It can hold water for weeks above a ceiling that looks fine. > drying
 Leaks that only show in the next storm :: A small opening may stay quiet until rain comes from the same direction. > moldinsp
