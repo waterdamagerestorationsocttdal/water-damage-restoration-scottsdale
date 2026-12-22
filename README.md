@@ -54,7 +54,7 @@ Every service page has six photo spots, in the same places as the reference desi
 | `process` | Portrait | 640 x 760 |
 | `case-1`, `case-2`, `case-3` | Landscape | 720 x 640 |
 
-Example: `assets/img/services/mold-remediation-scottsdale-about.webp`. Update the alt text in the matching `img:` line so it describes the photo. A hero photo needs a `heroalt:` line near the top of its page text, and can have a 900 px wide copy named `<page-folder>-hero-900.webp` for phones.
+Example: `assets/img/services/mold-remediation-scottsdale-about.webp`. Update the alt text in the matching `img:` line so it describes the photo. A hero photo needs a `heroalt:` line near the top of its page text, and can have a 900 px wide copy named `<page-folder>-hero-900.webp` for phones. If the service has a card in the homepage services section, use that 900 px copy on the card too.
 
 The "Common situations" rows describe typical jobs. They are not past customers. Replace them with real projects when there are some.
 
