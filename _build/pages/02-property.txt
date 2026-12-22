@@ -74,7 +74,7 @@ Quick relief :: Water comes out, ruined material goes, and dangerous spots are c
 Drying days :: Equipment hums around the clock. Someone checks readings daily and tells you the numbers. :: No guessing about progress
 Decisions :: Flooring, paint and cabinets: match the old or change it. Your insurer covers like for like, and upgrades are your cost. :: Clear choices, no pressure
 Finish and walk through :: Repairs are done, dust is cleaned up, and you check each room with a list before the job closes. :: A home, not a project
-img: plain wood | frames@28 paint@62*1.3 plant@86 :: Finished room with fresh paint and family photos back on the wall
+img: plain wood | frames@28 paint@62*1.3 plant@86 :: Technician checking a water-stained wall with a moisture meter, with a dehumidifier and an air mover in the room
 -- tools: Used with your home in mind
 Zipper barriers :: Keep dust and noise on one side and your family on the other.
 Air scrubbers :: Filter fine dust during tear-out, which helps in homes with allergies.
