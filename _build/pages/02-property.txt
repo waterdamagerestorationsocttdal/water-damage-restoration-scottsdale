@@ -191,7 +191,7 @@ EPA-registered disinfectant :: Chosen for the surface and the germs involved, an
 Negative air machine :: Pulls air through a filter and out, so odor and particles do not drift into bedrooms.
 -- cases: Three kinds of backup | What came up, and where from, shapes the job.
 Toilet overflow, caught fast :: A blocked toilet spills onto bathroom tile, and the door is shut quickly. :: If it stayed on tile and carried waste, the floor, baseboard and vanity toe-kick are cleaned or removed. The hallway carpet edge is always checked.
-img: tiled tile | toilet@50*1.7 dirtypuddle@46*1.3 :: Person mopping standing water off a kitchen floor
+img: tiled tile | toilet@50*1.7 dirtypuddle@46*1.3 :: Technician extracting water from a wet wood floor between a kitchen and a living room
 Main line blockage :: Every drain gurgles, then the lowest shower fills with dark water. :: Several rooms may be involved. A plumber clears or repairs the line, and cleanup starts at the lowest fixture and works outward.
 img: tiled tile+sewage | floordrain@50*1.5^88 pump@76*1.2 :: Muddy water across the floor of a furnished room with stained walls
 Roots in an old lateral :: An older home has slow drains for months, then a backup on a holiday weekend. :: Cleanup solves today. A camera inspection of the line solves the next one, so ask for the video.
