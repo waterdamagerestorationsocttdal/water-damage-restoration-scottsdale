@@ -11,7 +11,6 @@ Replace every placeholder. `grep -rn "CONFIRM" index.html` should return nothing
 | Placeholder | What is needed |
 | --- | --- |
 | `[CONFIRM LICENSE]` | Arizona license number and insurance status |
-| `[CONFIRM MINUTES]` | Typical arrival time |
 | `[CONFIRM PRICES]` | Own starting prices |
 | `[CONFIRM REVIEWS]` | Real customer reviews only |
 | `[CONFIRM]` | IICRC certification, years, projects, rating, free inspection, same-day service, direct billing |
@@ -31,7 +30,7 @@ python3 _build/build.py
 
 ## Request forms
 
-Both forms email waterdamagerestorationsocttdal@gmail.com through formsubmit.co. Send one test request from the live site, then open the activation email and confirm. Requests are not delivered before that. FormSubmit then gives a private alias that can replace the address in `FORM_ENDPOINT` in `assets/js/main.js`.
+The forms email waterdamagerestorationsocttdal@gmail.com through formsubmit.co. Send one test request from the live site, then open the activation email and confirm. Requests are not delivered before that. FormSubmit then gives a private alias that can replace the address in `FORM_ENDPOINT` in `assets/js/main.js`.
 
 The FAQ answers appear in both the page and the JSON-LD block in `<head>`. Change both together.
 
