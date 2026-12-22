@@ -29,23 +29,23 @@ Moisture meter :: Confirms the material left in place is dry enough that mold ca
 -- cases: Where mold turns up in Scottsdale homes | Typical locations and what each one takes.
 Behind the shower wall :: Grout and caulk fail, and the wall behind the tile stays wet for a year. :: Usually found from the closet on the other side. That wall is opened, the framing cleaned and the shower repaired before it is used again.
 img: tiled tile | moldpatch@36*1.5 vent@74 :: Mold growing along the base of a tiled shower wall
-Around the air handler :: A condensate pan overflows in a closet or attic all summer. :: Do not run the system if you suspect mold in it, as the [EPA advises](https://www.epa.gov/mold/mold-cleanup-your-home). The closet is remediated and the unit is checked by an HVAC company.
+Around the air handler :: A condensate pan overflows in a closet or attic all summer. :: Do not run the system if you suspect mold in it, as the EPA advises. The closet is remediated and the unit is checked by an HVAC company.
 img: plain concrete | dehu@50*1.6 moldpatch@24*1.2 vent@50 :: Mold on the wall beside an air handler closet
 Under the kitchen sink :: A drip has fed the cabinet floor for months. :: Often small. The base panel and a strip of drywall come out, the leak is repaired and the cabinet can usually stay.
 img: plain tile | opencabinet@50*1.3 moldpatch@50*.6^70 :: Mold inside a kitchen cabinet below a leaking pipe
 -- problems: Shortcuts that fail | Each one looks like progress for a few weeks.
-Bleach on drywall :: The surface looks white again, but growth inside the paper survives. The [EPA](https://www.epa.gov/mold/mold-cleanup-your-home) does not recommend it as a routine practice. > moldinsp
+Bleach on drywall :: The surface looks white again, but growth inside the paper survives. The EPA does not recommend it as a routine practice. > moldinsp
 Fogging with no removal :: Dead mold can still trigger allergies, so killing it is not enough. > removal
 Fans aimed at moldy walls :: Moving air spreads spores to rooms that were clean. > drying
 New paint over old stains :: Seals moisture in and hides the warning. > rebuild
 -- proof: How to judge a mold contractor | Arizona homeowners have a few good checks.
 Separate testing from removal :: When the same company tests and removes, it is marking its own homework. An outside check avoids that.
-Follows a known standard :: The [EPA suggests](https://www.epa.gov/mold/mold-cleanup-your-home) asking contractors to follow its own guide or guidelines from bodies such as ACGIH or the IICRC. Ask which one they use.
+Follows a known standard :: The EPA suggests asking contractors to follow its own guide or guidelines from bodies such as ACGIH or the IICRC. Ask which one they use.
 No scare tactics :: Color does not tell you how risky a mold is. Be careful with anyone who diagnoses “toxic black mold” by eye.
 -- faq: Mold remediation questions
-How fast does mold grow after water damage? :: It can begin within a day or two on wet material. The [EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) advises drying within 24 to 48 hours to prevent it.
+How fast does mold grow after water damage? :: It can begin within a day or two on wet material. The EPA advises drying within 24 to 48 hours to prevent it.
 Can I remove mold myself? :: The EPA’s rule of thumb is that an area under about 10 square feet, roughly 3 feet by 3 feet, can often be handled by the homeowner. Go larger, or involve sewage, the HVAC system or anyone with breathing problems, and it is time for a professional.
-How much does mold remediation cost in Scottsdale? :: [HomeGuide’s 2026 figures](https://www.homeguide.com/costs/water-damage-restoration-cost) show $15 to $30 per square foot, with whole projects commonly from $1,500 to $15,000 or more. Those are national numbers, not our price.
+How much does mold remediation cost in Scottsdale? :: HomeGuide’s 2026 figures show $15 to $30 per square foot, with whole projects commonly from $1,500 to $15,000 or more. Those are national numbers, not our price.
 Do I need to leave the house? :: For a small contained area, usually not. For large areas or a shared air system, or if someone at home has asthma or a weak immune system, staying elsewhere is sensible. Ask your doctor about health concerns.
 Will insurance cover it? :: Sometimes, when mold follows a covered sudden leak, and often with a cap. Mold from long-term leaks or humidity is commonly excluded.
 band: Found mold, or smell it?
@@ -59,7 +59,7 @@ hero: moistr tile | camera@66*1.7 moldpatch@88*1.2 :: Thermal camera scanning a 
 card: Trace the moisture and see how far growth has spread.
 -- about: An inspection looks for water first
 A mold inspection is a careful search for moisture and growth, using your history of the house, a visual check, moisture meters and a thermal camera. Mold follows water, so an inspector who finds the damp spot has nearly always found the mold.
-Many people expect it to begin with an air sample. Often it should not. The [EPA](https://www.epa.gov/mold/mold-testing-or-sampling) says sampling is usually unnecessary when mold is visible, and there are no federal limits to compare a result with. A lab number cannot tell you where the leak is. An inspection can. If growth is already obvious, you can go straight to [mold remediation](mold).
+Many people expect it to begin with an air sample. Often it should not. The EPA says sampling is usually unnecessary when mold is visible, and there are no federal limits to compare a result with. A lab number cannot tell you where the leak is. An inspection can. If growth is already obvious, you can go straight to [mold remediation](mold).
 checks: Moisture traced to its source | Hidden spaces checked | Photos and readings in a report | Sampling only when it helps
 img: moist wood | camera@36*1.4 outlet@76 :: Thermal camera showing a cold damp area low on a wall
 -- included: What we check | Room by room, with extra time in the likely places.
@@ -93,10 +93,10 @@ Symptoms that ease when you travel :: Not proof, but useful to mention. See a do
 A past leak nobody dried :: Water from years ago may have left growth behind a wall. > drying
 -- proof: What a fair inspection looks like | Protect yourself from a sales visit in disguise.
 Report first, quote second :: You should be able to take the findings to any contractor you like.
-Meets the EPA’s advice on samplers :: If samples are taken, [the EPA](https://www.epa.gov/mold/mold-testing-or-sampling) says it should be done by professionals with experience in designing sampling and interpreting results.
+Meets the EPA’s advice on samplers :: If samples are taken, the EPA says it should be done by professionals with experience in designing sampling and interpreting results.
 Shows you the wet spot :: Ask to hold the meter. You should see the same number the inspector does.
 -- faq: Mold inspection questions
-How much does a mold inspection cost? :: [HomeGuide’s 2026 range](https://www.homeguide.com/costs/water-damage-restoration-cost) is $300 to $650 nationally. Lab samples are usually added per sample. Ask what the fee includes before booking.
+How much does a mold inspection cost? :: HomeGuide’s 2026 range is $300 to $650 nationally. Lab samples are usually added per sample. Ask what the fee includes before booking.
 Do I need mold testing? :: Usually not if you can see it, because the answer is the same: remove it and fix the moisture. Testing can help when nothing is visible, when there is a legal question, or to check work after remediation.
 Can mold grow in Scottsdale’s dry climate? :: Yes. Indoors, leaks matter more than weather. Slab leaks, condensate drains, showers and monsoon roof leaks all give mold what it needs.
 Are home test kits worth buying? :: Rarely. Spores are in all air, so a dish left out will nearly always grow something. It does not tell you whether your home has a problem.
@@ -147,7 +147,7 @@ Storing damp items :: Sealed boxes of slightly wet things turn into boxes of mol
 -- proof: Protect the value of your claim | Contents claims are often underpaid for lack of detail.
 Do not throw it away yet :: Photograph every item first, with brand and serial number where there is one.
 Ask replacement cost or actual value :: Your policy pays either the price of new or the used value. It changes whether restoring makes sense.
-Advice for papers and photos :: The [National Archives](https://www.archives.gov/preservation/conservation/flood-damage.html) suggests freezing wet papers that cannot be dried within two days, but not old photographs or negatives. Those should go to a conservator.
+Advice for papers and photos :: The National Archives suggests freezing wet papers that cannot be dried within two days, but not old photographs or negatives. Those should go to a conservator.
 -- faq: Content cleaning questions
 Can wet photos be saved? :: Often, if you move quickly. Do not touch the picture surface. Air dry them face up on clean absorbent paper, out of the sun. If images are blurred or faded, do not rinse them.
 Can electronics be dried and used again? :: Do not switch them on to test. Some recover after professional cleaning if clean water was involved. Items that sat in dirty water are normally replaced.
@@ -198,15 +198,15 @@ Mold closed inside :: Stained studs were covered, not cleaned. > mold
 Scope that misses items :: Insulation, toe-kicks and door casings are the usual omissions. > mitigation
 Floor laid on a wet slab :: Boards cup or adhesive lets go in the first year. > dehu
 -- proof: Permits and licenses in Scottsdale | A quick guide, so you know what to ask.
-What needs no permit :: [The City of Scottsdale](https://scottsdaleaz.gov/planning-development/home-improvement) says repairing or replacing drywall, non-structural flooring, cabinets and countertops does not need one.
+What needs no permit :: The City of Scottsdale says repairing or replacing drywall, non-structural flooring, cabinets and countertops does not need one.
 What does :: Water heater replacement, sewer repair and circuit changes need a minimum permit. Moving plumbing or electrical systems generally needs a full one. Check your HOA too.
-License check :: Contractor work [over $1,000 or needing a permit](https://roc.az.gov/license-classifications-page) generally calls for an Arizona license. Look it up before paying a deposit.
+License check :: Contractor work over $1,000 or needing a permit generally calls for an Arizona license. Look it up before paying a deposit.
 -- faq: Reconstruction questions
 How long after water damage can repairs start? :: As soon as final readings meet the dry target. For drywall and framing that is often within a week. Concrete under a new floor can take longer.
 How long does the rebuild take? :: A patched wall may take a few days, mostly waiting for coats to dry. A kitchen depends on cabinets and counters, and can run for weeks.
 Is reconstruction part of water damage restoration? :: It is the final stage, but many companies quote it separately from drying, or leave it out. Ask directly, and get both scopes side by side.
 Will insurance pay to upgrade? :: It generally pays to restore what you had with similar materials. You can upgrade and pay the difference, so keep the two amounts on separate lines.
-What do repairs cost? :: [HomeGuide’s 2026 figures](https://www.homeguide.com/costs/water-damage-restoration-cost) list drywall at $1.50 to $3.50 per square foot, hardwood at $7 to $25 and carpet at $2 to $8, installed. Those are national ranges, not our prices.
+What do repairs cost? :: HomeGuide’s 2026 figures list drywall at $1.50 to $3.50 per square foot, hardwood at $7 to $25 and carpet at $2 to $8, installed. Those are national ranges, not our prices.
 band: Dry, but still in pieces?
 related: drying mitigation contents mold residential fire
 
@@ -251,14 +251,14 @@ Soaked walls :: Hose water in insulation leads to mold behind soot. > mold
 Smell that comes back :: Heat reopens odor trapped under paint. Scottsdale summers are very good at that. > rebuild
 Soot in the cooling system :: Running the air conditioner spreads residue to clean rooms. > dehu
 -- proof: Safety and claim checks | From official guidance, worth doing first.
-Food and medicine :: The [Red Cross](https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/fire/checking-home-after-fire.html) says to throw away food, drinks and medicine exposed to heat, smoke or soot.
+Food and medicine :: The Red Cross says to throw away food, drinks and medicine exposed to heat, smoke or soot.
 Stay clear of damage :: Do not lean on damaged walls, and shut power off at the panel if you see sparks or smell hot insulation.
 Keep every receipt :: Hotels, meals and clothing may count as additional living expenses. Ask your insurer on the first call.
 -- faq: Fire and smoke damage questions
 What should I do first after a house fire? :: Wait until the fire department says you can enter. Call your insurer, arrange for the property to be secured, and take photos. Do not turn on utilities or wash walls.
 Can I clean soot myself? :: A little dry soot on a hard surface can be vacuumed with a brush attachment held just off it. Rubbing or wetting it usually makes a permanent stain. Oily soot is best left alone.
 How do you remove smoke smell from a house? :: By removing what holds it. That means residue on surfaces, then insulation, carpet and sometimes drywall. Fogging or hydroxyl treatment comes last. Air fresheners and ozone alone are not a repair.
-How much does fire damage restoration cost? :: [HomeAdvisor’s 2026 guide](https://homeadvisor.com/cost/disaster-recovery/repair-fire-and-smoke-damage) puts the normal range at $3,083 to $52,031, with an average of $27,477. That is national and very wide, since a kitchen flare-up and a roof fire are both in it. It is not our price.
+How much does fire damage restoration cost? :: HomeAdvisor’s 2026 guide puts the normal range at $3,083 to $52,031, with an average of $27,477. That is national and very wide, since a kitchen flare-up and a roof fire are both in it. It is not our price.
 Is it safe to sleep in a house with smoke damage? :: Not until soot is removed and the air is clear. Fine particles irritate lungs, and children, older adults and people with asthma are more affected.
 band: Need help after a fire?
 related: contents drying rebuild storm biohazard mold
@@ -294,7 +294,7 @@ Air filtration :: Removes airborne particles and helps with odor while work is u
 -- cases: When families and businesses call | Handled the same way every time: privately.
 An unattended death :: A relative or tenant is found after some time. :: The room is sealed and odor is controlled first. Flooring and sometimes subfloor are removed. Belongings are sorted with the family’s wishes in mind.
 img: plain wood | window@50*1.2 plant@78 boxes@24*.9 :: Quiet room with belongings carefully boxed
-An injury at work :: Blood on a shop or warehouse floor after an accident. :: Staff should not clean it without training. OSHA’s [bloodborne pathogens standard](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1030) sets rules for employers. The area is closed, cleaned and returned to use.
+An injury at work :: Blood on a shop or warehouse floor after an accident. :: Staff should not clean it without training. OSHA’s bloodborne pathogens standard sets rules for employers. The area is closed, cleaned and returned to use.
 img: plain concrete | shelves@30*1.1 suit@74*1.2 :: Protected worker cleaning a closed-off workplace area
 Hoarding with waste :: A home has years of belongings mixed with spoiled food or animal waste. :: Work goes at a pace the person can accept. Valuables and papers are looked for in every bag, and structure is checked once floors are clear.
 img: dark carpet | boxes@28*1.3 bags@68*1.3 rack@84*.8 :: Crowded room being cleared with boxes and bags
@@ -304,9 +304,9 @@ Odor that stays :: Smell comes from material that has absorbed fluids, so it mus
 Health risk :: Some viruses can survive on dry surfaces for days. > sewage
 Damage to the room itself :: Flooring or drywall may need rebuilding afterwards. > rebuild
 -- proof: Help you may not know about | Practical points for a hard week.
-Victim compensation :: Arizona runs a [crime victim compensation program](https://azcjc.gov/Programs/Victim-Services). Ask the county attorney’s victim services staff whether cleanup costs may be considered.
+Victim compensation :: Arizona runs a crime victim compensation program. Ask the county attorney’s victim services staff whether cleanup costs may be considered.
 Home insurance :: Many policies treat sudden events like this as covered damage. A short call to the insurer is worth it.
-Ask how waste is handled :: Arizona has rules for [biohazardous medical waste](https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R18-13-1401). Any company should be able to say where its waste goes.
+Ask how waste is handled :: Arizona has rules for biohazardous medical waste. Any company should be able to say where its waste goes.
 -- faq: Biohazard cleanup questions
 Do the police or fire department clean the scene? :: Generally no. They investigate and release the scene, and cleanup is left to the property owner, who can hire a company.
 When can cleanup start? :: Once the authorities have released the property. If you are not sure, ask the officer or medical examiner’s office for the case contact.

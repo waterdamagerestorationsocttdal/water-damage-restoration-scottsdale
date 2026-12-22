@@ -48,6 +48,8 @@ Header, footer, call bar and the CSS version come from the homepage, so run the 
 
 All 17 pages are written, but only the keys in `LIVE` in `_build/build.py` are built and published. Links to the others are left out of page content until then. To release more, add their keys and run the build. `/services/` is built once all 17 are live. After that, point the homepage "Services overview" menu link to it. `python3 _build/build.py --all` builds everything for a local preview; do not commit that result.
 
+Do not link to other websites. Name a source in plain text instead. The build stops if a page text contains an outside link.
+
 In the text files, `[label](mold)` links to another service by its key, `> mold` at the end of a problem row sets its link, and ` :: ` separates title and text.
 
 ### Adding real photos

@@ -6,7 +6,7 @@ hero: photo
 card: Window wells, sump failures and wet finished basements.
 -- about: Why basement water is different in Scottsdale
 Basement water damage repair means pumping out water, drying below-grade walls and floor, and rebuilding what was finished. Water below ground has nowhere to drain, humid air sinks and stays, and concrete walls hold moisture for a long time.
-Most Arizona homes have no basement. Footings here can be shallow, and [caliche, a cement-like soil layer](https://www.kjzz.org/qaz/2018-10-08/qaz-why-dont-homes-arizona-have-basements), makes digging slow and costly. The ones we do have are often in newer custom homes and are finished as theaters, gyms, guest suites or wine rooms. The same hard soil that made the hole difficult to dig also drains poorly, so storm water can collect against the walls.
+Most Arizona homes have no basement. Footings here can be shallow, and caliche, a cement-like soil layer, makes digging slow and costly. The ones we do have are often in newer custom homes and are finished as theaters, gyms, guest suites or wine rooms. The same hard soil that made the hole difficult to dig also drains poorly, so storm water can collect against the walls.
 checks: Pump-out and drying | Window wells and drains checked | Finished walls and floors | Concrete dried before rebuild
 img: plain concrete+water | stairs@66*1.1 pump@24*1.2 :: Pump removing water from a basement beside the stairs
 -- included: What basement repair includes | Four parts, whichever way the water came in.
@@ -39,7 +39,7 @@ Ruined media and gym equipment :: Electronics at floor level rarely survive stan
 Damp air moving upstairs :: Moist basement air rises through stairs and ducts to the rest of the house. > dehu
 Finished floors on wet slab :: Carpet and planks trap moisture coming up through concrete. > drying
 -- proof: Know your cover before you rebuild | Basements have their own insurance limits.
-Flood policies limit basements :: A federal flood policy [covers pumping and foundation cleanup but not finished walls, finished floors or most belongings](https://agents.floodsmart.gov/sites/default/files/media/document/2025-07/fema-nfip-basement-flooding-fact-sheet-01-2022.pdf) below ground level.
+Flood policies limit basements :: A federal flood policy covers pumping and foundation cleanup but not finished walls, finished floors or most belongings below ground level.
 Sump and drain cover :: Water backing up through a sump or drain often needs an added endorsement on a home policy. Check whether you have it.
 Cause in writing :: Pipe, seepage or flood: the word on the report decides which policy answers. Ask how the cause was confirmed.
 -- faq: Basement water damage questions
@@ -88,17 +88,17 @@ img: plain carpet | stain@50*1.3 bedframe@54 :: Water stain on a condo bedroom c
 Second home, found late :: You land in October and the kitchen floor is soft. :: Mold is likely, so the area is contained before anything is opened. If you live elsewhere, updates come by photo and phone.
 img: plain wood | opencabinet@44*1.1 moldpatch@80 boxes@84*.6 :: Mold and a rotted cabinet base in a home left empty over summer
 -- problems: Where Scottsdale homes leak | The usual suspects, and what to look for.
-Hard-water wear on valves and hoses :: [City figures](https://ww2.scottsdaleaz.gov/Assets/ScottsdaleAZ/Water/Water+Quality/hard-water-fact-sheet.pdf) list 16 to 25 grains per gallon depending on area. Scale stiffens valves and wears out seals. > extraction
+Hard-water wear on valves and hoses :: City figures list 16 to 25 grains per gallon depending on area. Scale stiffens valves and wears out seals. > extraction
 Slab leaks :: Warm tile, running-water sounds and a jump in the bill. > drying
 AC condensate lines :: A clogged drain in July shows up as a ceiling ring. > removal
 Roof and window leaks :: Monsoon rain finds old flashing and tired sealant. > storm
 -- proof: Questions worth asking any company | Good answers are short and specific.
 Who does the rebuild? :: If it is another company, get that name and price before demolition starts.
 What will I get in writing? :: Itemized scope, daily readings, photos, and a final dry report.
-What is your license number? :: In Arizona, contractor work [over $1,000 or needing a permit](https://roc.az.gov/license-classifications-page) generally requires one. You can check it with the [Registrar of Contractors](https://azroc.gov/before-hire).
+What is your license number? :: In Arizona, contractor work over $1,000 or needing a permit generally requires one. You can check it with the Registrar of Contractors.
 -- faq: Questions from homeowners
 Can my family stay in the house during drying? :: Often yes when the water was clean and the wet area can be closed off. Plan on noise and warm air for several days. Sewage, heavy mold or a lost bathroom may change the answer, and some policies help with hotel costs.
-How do I check for a hidden leak myself? :: Turn off all water, read the meter, wait at least 30 minutes and read it again. [Scottsdale Water](https://www.scottsdaleaz.gov/water/water-service/maintenance-prevention-troubleshooting) says movement means you most likely have a leak.
+How do I check for a hidden leak myself? :: Turn off all water, read the meter, wait at least 30 minutes and read it again. Scottsdale Water says movement means you most likely have a leak.
 Does homeowners insurance cover water damage? :: Sudden, accidental leaks often are. Slow leaks, poor upkeep and ground-level flooding often are not. Your own policy is the only answer that counts.
 What should I do before leaving for the summer? :: Shut the main valve, drain the lines a little, leave the air conditioning on a high setting instead of off, and have someone walk through every couple of weeks.
 Will the repair match the rest of the house? :: Paint and drywall texture usually blend well. Discontinued tile and sun-aged wood floors are harder, and the options should be discussed before removal.
@@ -147,7 +147,7 @@ Damaged stock and files :: Paper and textiles have a short window for saving. > 
 Tenant disputes :: Without dated records, nobody agrees on what was wet, or when. > mitigation
 -- proof: Records a manager can forward | Ask for these at the start, not at the end.
 Certificate of insurance :: Most landlords and associations need one on file before work starts.
-Asbestos before demolition :: [Maricopa County rules](https://www.maricopa.gov/1701/Asbestos) on notification can apply to commercial buildings and to residential buildings with five or more units. Allow time for a survey.
+Asbestos before demolition :: Maricopa County rules on notification can apply to commercial buildings and to residential buildings with five or more units. Allow time for a survey.
 Business interruption notes :: Keep a simple log of closed hours, moved bookings and extra costs from day one. Your policy may cover part of it.
 -- faq: Commercial water damage questions
 Can we stay open while you work? :: Often in part. It depends on where the water is, how clean it is and whether exits, power and restrooms are safe. We mark which zones can open and which cannot.
@@ -166,7 +166,7 @@ hero: photo
 card: Contaminated material out, hard surfaces sanitized.
 -- about: Why sewage is never just a mess
 Sewage cleanup is the removal of waste water and everything porous it touched, followed by washing, disinfecting and drying. The restoration trade calls it Category 3, or black water: the most contaminated class. It can carry bacteria, viruses and parasites, and it keeps being a hazard after it dries.
-That is why it is not a job for a mop and bleach. The [EPA](https://www.epa.gov/mold/mold-cleanup-your-home) advises calling a professional with experience in this type of damage when water is contaminated by sewage. Disinfectant also fails on dirty surfaces, so washing always has to come first.
+That is why it is not a job for a mop and bleach. The EPA advises calling a professional with experience in this type of damage when water is contaminated by sewage. Disinfectant also fails on dirty surfaces, so washing always has to come first.
 checks: Waste and water removed | Porous material taken out | Cleaned, then disinfected | Dried and measured
 img: tiled tile+sewage | toilet@66*1.6 suit@28*1.3 :: Worker in protective gear in a bathroom with a sewage overflow
 -- included: What sewage cleanup covers | Every step protects the next one.
@@ -199,14 +199,14 @@ Odor that returns with heat :: Residue under a vanity or toilet flange smells ag
 Fast mold growth :: Sewage is rich in nutrients, so wet walls grow mold quickly. > mold
 Spread through the house :: Shoes, pets and air returns carry it to clean rooms. > removal
 -- proof: Who pays for the pipe? | In Scottsdale the answer depends on where the blockage is.
-Your line, or the city’s :: [Scottsdale Water](https://www.scottsdaleaz.gov/water/water-service/maintenance-prevention-troubleshooting) looks after the main. The property owner is responsible for the lateral between the house and the main, including the tap.
+Your line, or the city’s :: Scottsdale Water looks after the main. The property owner is responsible for the lateral between the house and the main, including the tap.
 Ask the city to check :: Scottsdale Water can send a crew to help find the blockage. Customer service is [480-312-5650](tel:+14803125650). If the main caused it, claims go through the city’s Risk Management.
 Your insurance add-on :: Many home policies exclude sewer backup unless you bought an endorsement. Look for it on your declarations page.
 -- faq: Sewage cleanup questions
 Is it safe to clean up sewage myself? :: A tiny spill on tile can be handled with gloves, eye protection, detergent and then disinfectant. Anything that reached carpet, walls, cabinets or more than one room should be left to people with the right protection.
 What has to be thrown away? :: Carpet, pad, wet drywall, insulation, particleboard, mattresses and soft toys that sewage touched. Clothing and bedding can often be washed hot on their own.
 Can we stay in the house? :: Possibly, if the area is small, sealed off and you still have a working bathroom. Babies, older people and anyone with a weak immune system are better off elsewhere until it is clean.
-How much does sewage cleanup cost in Scottsdale? :: [HomeGuide’s 2026 range](https://www.homeguide.com/costs/water-damage-restoration-cost) for contaminated water is $9 to $12 per square foot for removal and drying. That is national, not our price, and repairs are extra.
+How much does sewage cleanup cost in Scottsdale? :: HomeGuide’s 2026 range for contaminated water is $9 to $12 per square foot for removal and drying. That is national, not our price, and repairs are extra.
 What is the difference between sewage and gray water? :: Gray water comes from washers, dishwashers and sinks and has some contamination. Sewage has waste in it. Gray water that sits long enough is treated as sewage.
 band: Sewage backing up right now?
 related: biohazard extraction mold drying rebuild commercial
