@@ -4,21 +4,9 @@ Website for waterdamagerestorationinscottsdaleaz.com. Plain HTML, CSS and JavaSc
 
 Preview: `python3 -m http.server 8000`, then open http://localhost:8000
 
-## Before it goes live
+## Hidden until confirmed
 
-Replace every placeholder. `grep -rn "CONFIRM" index.html` should return nothing.
-
-| Placeholder | What is needed |
-| --- | --- |
-| `[CONFIRM LICENSE]` | Arizona license number and insurance status |
-| `[CONFIRM MINUTES]` | Typical arrival time |
-| `[CONFIRM PRICES]` | Own starting prices |
-| `[CONFIRM REVIEWS]` | Real customer reviews only |
-| `[CONFIRM]` | IICRC certification, years, projects, rating, free inspection, same-day service, direct billing |
-
-Anything that is not true should be deleted, not filled in.
-
-"Direct insurance billing" is also in the hero text and the insurance heading, and "Get Free Inspection" is the hero button. Remove those too if untrue.
+License, IICRC, experience, reviews, arrival time, prices, free inspection, same-day service and direct billing are not on the site, because the business has not confirmed them. `_build/unconfirmed.md` has the hidden code for each and says where it goes. The share image must not mention them either.
 
 ## Changing the phone number
 
