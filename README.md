@@ -11,9 +11,7 @@ Replace every placeholder. `grep -rn "CONFIRM" index.html` should return nothing
 | Placeholder | What is needed |
 | --- | --- |
 | `[CONFIRM LICENSE]` | Arizona license number and insurance status |
-| `[CONFIRM PRICES]` | Own starting prices |
-| `[CONFIRM REVIEWS]` | Real customer reviews only |
-| `[CONFIRM]` | IICRC certification, years, projects, rating, free inspection, same-day service, direct billing |
+| `[CONFIRM]` | IICRC certification, free inspection, same-day service, direct billing |
 
 Anything that is not true should be deleted, not filled in.
 
