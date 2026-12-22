@@ -84,7 +84,7 @@ Lab samples :: Useful for a dispute, a doctor’s request or a check after clean
 Buying a home :: The house has been empty and smells of air freshener. :: Checked with the vacancy in mind: under sinks, around the water heater, at the air handler. The report helps you negotiate or walk away.
 img: sky desert | house@50*1.05 clipboard@88*.7 :: House for sale with an inspection checklist
 Stain that keeps coming back :: You have painted the same ceiling spot twice. :: Timing is the clue. If it grows in July it may be the AC drain. If it grows after rain, look to the roof.
-img: plain wood | stain@50*1.5 camera@50*1 :: Camera pointed at a recurring ceiling stain
+img: plain wood | stain@50*1.5 camera@50*1 :: Brown streaks from a water leak where a white ceiling meets the wall
 After another company’s cleanup :: The job is finished but you are not convinced. :: An independent look at the dried or treated area, with readings, before the wall is closed for good.
 img: studs concrete | meter@34*1.4 clipboard@74*1.2 :: Moisture meter checking opened framing after a cleanup
 -- problems: Clues worth taking seriously | One alone may be nothing. Two together deserve a look.
@@ -181,7 +181,7 @@ Agree the scope :: Every removed item is listed with a repair, a material and a 
 Order early :: Tile, cabinets and doors can take weeks. They are ordered before walls are closed. :: Fewer idle days
 Build :: Insulation, drywall, texture, cabinets, flooring, trim, paint, in that order unless the room needs otherwise. :: Rooms taking shape
 Walk through :: You check with a list and good light. Anything missed is fixed before the job is closed. :: A finished room
-img: plain wood | cabinets@52*1.35 paint@16*.9 :: Rebuilt kitchen cabinets on a new floor
+img: plain wood | cabinets@52*1.35 paint@16*.9 :: Kitchen covered in plastic sheeting while a cracked ceiling is repaired, with a step ladder in the middle
 -- tools: Details that make repairs last
 Moisture-resistant board :: A sensible choice for bathrooms, laundry walls and the lower part of walls that have been wet once.
 Texture samples :: A test panel is sprayed or troweled and held against your wall in daylight.
@@ -189,7 +189,7 @@ Slab moisture test :: Done before wood or vinyl goes down, whatever the floor fe
 Raised materials :: Tile base, composite trim or a small gap under the drywall can mean the next leak costs far less.
 -- cases: Typical rebuilds | From one wall to a whole room.
 Two feet of drywall, three rooms :: A flood cut runs through the hall and two bedrooms. :: The patch is quick. Blending texture and painting whole walls takes most of the time, and is what you will notice.
-img: studs carpet | drywall@28*1.2 ladder@74*1.3 :: Lower walls cut open and ready for new drywall
+img: studs carpet | drywall@28*1.2 ladder@74*1.3 :: Room with the bottom of the drywall cut away and wall framing showing, ready for new drywall
 Kitchen after a slab leak :: Half the base cabinets are gone and the tile is no longer made. :: Choices include replacing the lower run, using a contrasting island, or new tile throughout. Ask your insurer how it treats matching.
 img: plain tile | cabinets@36 planks@78*.9 readings@78*.8 :: Kitchen partly rebuilt after a slab leak
 Bathroom after an upstairs leak :: Ceiling down below, vanity and floor out above. :: Both levels run as one schedule. The shower is water-tested before the ceiling beneath is closed.
