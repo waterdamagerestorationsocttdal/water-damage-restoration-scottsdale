@@ -65,6 +65,18 @@ document.querySelectorAll('[data-cause]').forEach((row) => {
   row.addEventListener('mouseleave', () => pin.classList.remove('on'));
 });
 
+// Service pages: the card on the process photo follows the open step.
+const stepCard = document.querySelector('.step-card');
+if (stepCard) {
+  const steps = [...document.querySelectorAll('.steps-list details')];
+  steps.forEach((step, i) => step.addEventListener('toggle', () => {
+    if (!step.open) return;
+    stepCard.querySelector('small').textContent = `Step ${i + 1} of ${steps.length}: you get`;
+    stepCard.querySelector('strong').textContent = step.dataset.get;
+    stepCard.querySelector('i').style.width = `${((i + 1) / steps.length) * 100}%`;
+  }));
+}
+
 document.querySelectorAll('.js-form').forEach((form) => {
   const status = form.querySelector('.form-status');
   const button = form.querySelector('button');

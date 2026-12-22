@@ -1,0 +1,370 @@
+=== extraction | emergency-water-extraction-scottsdale | Emergency Water Extraction
+desc: Standing water in a Scottsdale home or business? How emergency water extraction works, what to do before help arrives, and what decides the price.
+eyebrow: For standing water, right now
+lead: Water on the floor keeps moving until something removes it. We pump and vacuum it out, find where it travelled, and set up drying before it soaks further into walls and cabinets.
+hero: photo
+card: Pumps and wet vacuums pull out standing water fast.
+-- about: What emergency water extraction does
+Emergency water extraction is the removal of standing and soaked-in water with pumps, vacuums and weighted tools, done in the first hours after a leak or flood. It comes before drying, because a machine that lifts water as a liquid is far quicker than one that has to evaporate it.
+Most Scottsdale homes sit on a concrete slab, so there is no crawl space for water to fall into. It spreads sideways instead: under tile, along baseboards and into the next room. That is why the puddle you can see is usually smaller than the wet area you have. Extraction is the first part of a full [water damage restoration](home) job.
+checks: Standing water out first | Carpet, pad and tile checked | Water source identified | Drying set up the same visit
+img: moist tile+water | window@24 extractor@34*1.5 sofa@82*.8 :: Extraction machine pulling standing water off a tile floor in a living room
+-- included: What an extraction visit covers | From making the room safe to leaving it ready to dry.
+Safety check first :: We look at outlets, appliances, ceilings and the panel before anyone steps into water. If a circuit is at risk, it goes off before a pump goes on.
+Source confirmed :: Extraction is wasted if a line is still feeding the room. We confirm the water is off, and tell you when a plumber has to come before the next step.
+Water lifted out :: Pumps take the depth. Wet vacuums and weighted extractors then pull what is held in carpet, pad and grout lines.
+Hidden edges found :: A meter follows the wet line past the visible puddle, into walls, toe-kicks and closets, so drying covers the real area.
+-- process: What happens when you call
+Tell us what you see :: Where the water is, whether it is still running, how long ago it began and what color it is. Those four answers decide which equipment gets loaded. :: The right pumps for your job
+Make it safe :: Water off, power checked, and a clear path in. Rugs, chairs and electronics are lifted out of the wet area. :: A room that is safe to work in
+Remove the depth :: Submersible or truck-fed pumps lower the water, then extractors work the floor in overlapping passes until little more comes out. :: No standing water
+Open what traps water :: Soaked pad, loose baseboards or the panel under a cabinet may come off so water behind them can leave. You see it and agree before it is removed. :: No sealed-in pockets
+Hand over to drying :: Air movers and dehumidifiers go in, and the first moisture readings are written down as the starting line. :: A baseline to measure drying against
+img: plain tile+water | tech@30*1.35 pump@66*1.4 :: Technician running a pump to lower standing water
+-- tools: Equipment that does the lifting
+Submersible pump :: For water you could measure with a ruler. It sits in the lowest spot and moves water to a safe drain point.
+Weighted extractor :: The operator’s weight presses water up out of carpet and pad, which can often save a carpet that a shop vacuum would leave wet.
+Hard-floor wand :: Seals against tile, stone or concrete and pulls water out of grout lines and low spots.
+Moisture meter :: Shows how far water went under finishes that look dry, so equipment is placed where it is needed.
+-- cases: Three extraction calls, three different plans | Typical situations in Scottsdale homes, so you can see which one is closest to yours.
+Supply line lets go overnight :: A braided hose under a bathroom sink fails while everyone is asleep. By morning, water has crossed the hall and reached two bedrooms. :: Clean water, large area. Carpet is extracted and may be saved, pad is usually replaced, and the vanity base is opened to dry the wall behind it.
+img: moistl tile+water | opencabinet@50*1.15 puddle@52*1.2 :: Open bathroom vanity with a failed supply line and water across the floor
+Water heater empties into the garage :: The tank gives out in a garage or utility closet and forty or fifty gallons run toward the lowest wall. :: Quick extraction on concrete, then attention to the wall it shares with the house, where the bottom of the drywall drinks water up.
+img: moistr concrete+water | heater@34*1.15 boxes@74 :: Leaking water heater in a garage with water running toward stored boxes
+Storm runoff under the back door :: Hard summer rain sheets across the patio and in under a slider. It carries soil and whatever the yard had on it. :: Treated as contaminated from the start. The water is removed, soaked porous material goes with it, and the floor is cleaned before drying begins.
+img: plain tile+sewage | stormwindow@50*1.25 pump@32 sandbags@78 :: Muddy storm water inside a room with sandbags at the door
+-- problems: What gets worse while water stands | Each hour costs something specific.
+Wet drywall climbs :: Drywall pulls water upward like a paper towel. A shallow puddle can become a wet band well above the baseboard. > drying
+Clean water turns dirty :: Water from a supply line does not stay clean once it has sat on floors and in wall cavities. Later cleanup means more removal. > removal
+Mold gets its chance :: The [EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) advises drying wet materials within 24 to 48 hours to prevent mold growth. > mold
+Wood starts to move :: Hardwood cups and cabinet boxes swell. Some of that reverses with careful drying, and some never does. > rebuild
+-- proof: Before anyone unloads a pump | Three things to ask for on any extraction job, including ours.
+Photos before water is moved :: Your insurer will want to see the depth and spread. Take your own from the doorway, then ask for the technician’s set.
+How extraction is charged :: By area, by hour or by equipment. Ask for it in writing, along with what is not included.
+First moisture readings :: Without a starting number, nobody can show you later that the room is dry.
+-- faq: Emergency water extraction questions
+What should I do while I wait for water extraction? :: Shut off the main valve if the water is coming from plumbing. Stay out of water near outlets, cords or appliances. Lift what you can off the floor, put foil or plastic under furniture legs, and take photos before moving anything large.
+Can I remove the water with a shop vacuum? :: For a small, clean spill on hard flooring, yes, as long as the power is safe. A shop vacuum pulls little water out of carpet pad and none out of a wall, so check the baseboards and the next room before you call it finished.
+How much does water extraction cost in Scottsdale? :: [HomeGuide’s 2026 figures](https://www.homeguide.com/costs/water-damage-restoration-cost) put extraction and drying at $4 to $6 per square foot for clean water, $6 to $9 for gray water and $9 to $12 for sewage or flood water. Those are national ranges, not our prices. Area, depth and access move the number.
+Will my carpet have to be thrown away? :: Not always. Carpet wet by clean water and extracted early can often be dried, usually over new pad. Carpet soaked by sewage or flood water should go.
+How long does extraction take? :: One or two rooms is often a matter of hours. Drying is the longer part and commonly runs several days, decided by meter readings.
+band: Water still on the floor?
+related: drying removal mitigation sewage flood contents
+
+=== removal | water-removal-scottsdale | Water Removal
+desc: Water removal in Scottsdale for soaked carpet, tile, cabinets and wall cavities. See where water hides, what can be saved and what has to come out.
+eyebrow: Every wet material, not just the puddle
+lead: The visible water is the easy part. We remove what has soaked into flooring, cabinets, insulation and wall cavities, and we tell you honestly which materials are worth saving.
+hero: photo
+card: Water taken out of carpet, cabinets and wall cavities.
+-- about: Water removal goes further than the surface
+Water removal means getting water out of the building in whatever form it has taken: pooled on a floor, held in carpet pad, trapped under tile or sitting inside a wall. Each needs a different method, and the choice depends on two things: what the water touched and how clean it was.
+If you have inches of water and it is still rising, start with [emergency water extraction](extraction). This page is for the wider problem: a leak found late, a soaked cabinet run, or a room that was mopped and still smells damp a week later.
+checks: Clean, gray and contaminated water | Carpet, tile, wood and drywall | Under-cabinet water | Save or replace, explained
+img: moistr tile | cabinets@50*1.2 meter@20*1.1 puddle@60 :: Moisture meter next to kitchen cabinets with water beneath them
+-- included: What we remove, and from where | Water behaves differently in every material it reaches.
+Water under flooring :: Tile looks sealed but its grout and edges are not. Vinyl and laminate trap water beneath them, so a section often has to lift.
+Water in cabinets :: Toe-kicks hide a shallow, dark space where water sits for weeks. We open it, clear it and get air moving through.
+Water inside walls :: Wet insulation holds water against framing. A low, straight cut lets it out and gives a clean edge for repair.
+Soaked contents and debris :: Rugs, boxes and ruined pad are moved, listed and photographed before anything is thrown out.
+-- process: How the wet area gets cleared
+Trace the water :: We start at the source and follow the wet line in every direction, including the far side of each wet wall. :: A map of what is wet
+Judge the water :: Supply water, appliance water and sewage are handled differently. Time matters too: clean water that has sat is no longer clean. :: The right safety rules for the job
+Decide with you :: For each material you hear whether it can be dried, whether it is worth it, and what replacing it involves. :: A save-or-remove list
+Take the water out :: Extraction for floors, access holes for cavities, careful lifting for flooring that has trapped water. :: No water left in hidden spaces
+Leave it ready :: Cut edges are clean, debris is gone, and drying equipment is placed on what remains. :: A space that can actually dry
+img: studs concrete | bags@24 tech@58*1.35 :: Technician beside a wall opened at the bottom to release trapped water
+-- tools: Finding and reaching trapped water
+Thermal camera :: Shows cool patches where evaporating water may be hiding. It points to suspect spots, and a meter confirms them.
+Pin meter :: Two probes read moisture inside wood and drywall, not just on the surface.
+Wall-cavity air :: Small openings behind the baseboard feed air into a wall that does not need to be torn open.
+Floor suction mats :: Sealed panels draw moisture up through hardwood so boards may be saved.
+-- cases: Leaks people find late | Slow leaks need removal more than speed. These are typical, not past customer jobs.
+The dishwasher that dripped for a month :: The floor in front of the sink feels slightly soft and one cabinet door no longer closes. :: The toe-kick comes off, the wet base is checked for mold, and the floor is tested outward until readings return to normal.
+img: moist wood | opencabinet@54*1.2 camera@16*.9 :: Thermal camera checking an open kitchen cabinet for a slow leak
+Slab leak under tile :: A warm patch on the floor and a higher water bill. A plumber repairs the pipe, and the slab around it is still wet. :: Loose tile is lifted, baseboards come off nearby walls, and drying targets the concrete, which gives up water slowly.
+img: moist tile | floordrain@70 readings@50 airmover@30*1.2 :: Air mover drying a tile floor above a repaired slab leak
+Washer overflow upstairs :: The machine overfills on the second floor and a stain appears on the ceiling below. :: Both floors are treated as one job. The ceiling is opened if water is pooled above it, because wet drywall overhead can fall.
+img: plain wood+water | stain@34 washer@68*1.3 :: Overflowing washing machine and a stained ceiling
+-- problems: Signs that water was left behind | If you notice these after a cleanup, something is still wet.
+A musty smell that comes back :: Air freshener hides it for a day. The smell comes from damp material, so the material is what needs finding. > moldinsp
+Baseboards pulling away :: Wood trim swells and bows when the wall behind it stays wet. > drying
+Loose or hollow tile :: Water under tile can break the bond. Tapping sounds change from solid to hollow. > rebuild
+Bubbling paint :: Paint lifts when moisture pushes from inside the wall, often far from the leak itself. > mitigation
+-- proof: Reasons for every cut | You should be able to see why something was removed.
+A reading for each removal :: Ask to see the meter on the material before it is taken out, and a photo to go with it.
+Contents list :: Anything thrown away should be on a dated list with a picture. Insurers ask for it.
+The part that failed :: Keep the hose, valve or fitting in a bag. It helps show the leak was sudden.
+-- faq: Water removal questions
+What is the difference between water removal and water extraction? :: Extraction is the fast mechanical part, pumping and vacuuming water you can see. Water removal is the whole task, including water trapped in cabinets, floors and walls and the ruined material that is holding it.
+Do you have to cut the drywall? :: Only when water is inside the wall and cannot dry from the outside, when insulation is soaked, or when the water was contaminated. Clean water caught early can often be dried in place.
+Can wet cabinets be saved? :: Solid wood and plywood often can. Particleboard swells and loses strength, and usually does not return to shape. The base matters more than the doors.
+Is water damage dangerous? :: It can be. The main risks are electricity, contaminated water, slippery floors and ceilings heavy with water. Stay out of a room with a sagging ceiling, and do not touch sewage or flood water without protection.
+Who fixes the leak itself? :: A plumber, in most cases. The source has to stop before removal is worth doing. We deal with the water it left and the materials it damaged.
+band: Found water where it should not be?
+related: extraction drying moldinsp contents rebuild residential
+
+=== drying | structural-drying-scottsdale | Structural Drying
+desc: Structural drying in Scottsdale for wet framing, drywall, hardwood and concrete slab. How it works, how long it takes and how dryness is proven.
+eyebrow: Dry on the meter, not just to the touch
+lead: A floor can feel dry while the framing under it is still wet. We dry walls, wood and slab to a measured target and show you the readings before anything is closed up.
+hero: photo
+card: Air movers and dehumidifiers dry framing, drywall and slab.
+-- about: Drying the building, not the air
+Structural drying is the controlled drying of the parts that hold a building together: studs, sill plates, subfloor, drywall and concrete. Air movers sweep damp air off wet surfaces, dehumidifiers take that moisture out of the room, and daily readings show whether the wood and concrete are actually giving up water.
+People assume the desert does this for free. It helps less than you would think. A wall cavity has almost no airflow, so it stays damp whatever the weather outside. During monsoon season the outdoor air is humid as well, and opening windows can add moisture instead of removing it.
+checks: Wood, drywall and concrete | Readings taken daily | Hardwood and slab included | Written dry target
+img: moist wood | window@74 airmover@28*1.6 dehu@72*1.4 :: Air mover and dehumidifier drying a wet wall
+-- included: What a drying plan includes | A plan is more than a row of fans.
+A dry target :: We measure the same material in an unaffected part of your home. That number, not a guess, is what the wet area has to reach.
+Equipment placement :: Air movers are angled along walls so air stays against the surface. Too few leaves wet corners, and too many just adds to the bill.
+Daily checks :: Readings go up on the same marked points each visit. If one stops dropping, the setup changes.
+A clear finish :: Equipment leaves when the readings say so. You get the log to keep.
+-- process: From first reading to dry
+Set the starting line :: Moisture is measured at marked points on each wet material, and temperature and humidity in the room are noted. :: Numbers for day one
+Clear the way :: Baseboards, wet pad or saturated insulation come out if they would block drying. The less removed, the better. :: Air reaching wet surfaces
+Balance the room :: Air movers and dehumidifiers are sized to each other, so moisture leaving the wall also leaves the house. :: A closed drying system
+Adjust daily :: We re-read the same points, move equipment to slow spots and take away what is no longer needed. :: A falling line on the log
+Prove it :: Final readings are compared with the dry target before anyone patches, paints or lays flooring. :: Written proof the structure is dry
+img: dry wood | readings@50 clipboard@28*1.35 meter@70*1.2 :: Drying log and moisture meter in front of a dry wall
+-- tools: What each machine is for
+Air mover :: Pushes a fast, low stream of air across a surface. It speeds evaporation but removes no water from the house by itself.
+Dehumidifier :: Pulls the evaporated water out of the air. Without it, moisture only moves to the next cool surface.
+Floor mat system :: Suction panels pull moisture up through wood flooring and can prevent a full replacement.
+Pin and pinless meters :: One reads depth, the other scans quickly without marks. Used together they catch what either would miss.
+-- cases: How different materials dry | The same leak behaves differently in each of these.
+Cupped hardwood floor :: Board edges rise after a refrigerator line leaks under a kitchen floor. :: Slow and steady. Mats draw moisture up over days, and sanding waits until the boards are flat and stable, because sanding too early leaves a crowned floor.
+img: plain wood | opencabinet@24*.9 dehu@62*1.4 puddle@66*.8 :: Dehumidifier beside a hardwood floor that took on water
+Slab under tile :: Concrete near a slab leak reads wet for much longer than the walls around it. :: Walls may finish first and be released, while drying carries on at floor level. New flooring waits for the slab, not the calendar.
+img: dry concrete | airmover@30*1.5 meter@74*1.2 :: Air mover and meter on a bare concrete slab
+Exterior stucco wall :: Wind-driven rain gets in around a window and wets the sheathing behind the stucco. :: Drying happens from the inside through a small opening, and the window flashing is flagged for repair so it does not repeat.
+img: studs wood | stormwindow@66 airmover@26*1.4 :: Air mover aimed at an opened wall below a leaking window
+-- problems: What incomplete drying causes | Most repeat problems trace back to equipment leaving too soon.
+Mold behind a new wall :: Fresh paint over damp framing gives mold a sealed, dark home. > mold
+Flooring that fails twice :: New planks laid on a wet slab can loosen, buckle or smell within months. > rebuild
+Smells that return in summer :: Heat and monsoon humidity wake up moisture that was never removed. > dehu
+A dispute with your insurer :: Without a drying log, it is hard to show that later damage came from the same event. > mitigation
+-- proof: The drying log is the proof | Ask for these before you agree that a room is dry.
+Dry target and final readings :: Both numbers, for each material, on one page.
+A slab check :: For bare concrete, [the EPA](https://epa.gov/emergencies-iaq/flood-cleanup-protect-indoor-air-and-your-health) describes a simple test: tape clear plastic to the slab for about 16 hours and look for moisture beneath it.
+Your own spot check :: Any inexpensive pin meter will do. The EPA’s guide for refinishing is a reading of 15 percent or less.
+-- faq: Structural drying questions
+How long does water damage drying take? :: A contained clean-water leak often dries in a few days. Hardwood, plaster and concrete take longer, and so does anything that sat wet for a while. Readings decide the finish, so be wary of a fixed number of days.
+Does the dry Scottsdale climate mean I can skip professional drying? :: For a small spill on tile, often yes. For a wet wall, cabinet base or slab, no. Those spaces have no airflow, and dry air outside never reaches them.
+Can I turn the equipment off at night? :: It is better not to. Drying depends on steady airflow and humidity, and a night off can cost more than a night. If the noise is a real problem, say so and the layout may be adjusted.
+Can we stay in the house? :: Usually, when the water was clean and the wet area can be closed off. Expect noise and warmth. With sewage or heavy mold it may be wiser to stay elsewhere.
+Should I run my air conditioning? :: Generally yes. It keeps the room in a good range for the dehumidifiers. The exception is a system that got wet or may have mold in it, which should stay off until it is checked.
+band: Not sure it is really dry?
+related: dehu extraction removal mold moldinsp rebuild
+
+=== dehu | dehumidification-services-scottsdale | Dehumidification Services
+desc: Dehumidification services in Scottsdale after leaks, floods and monsoon humidity. When you need a commercial unit, what it does and how long it runs.
+eyebrow: Taking water out of the air
+lead: Once standing water is gone, the rest has to leave as vapor. Commercial dehumidifiers catch it before it settles into drywall, wood, closets and furniture that never got wet.
+hero: photo
+card: Commercial units that pull water vapor out of the room.
+-- about: Why drying stalls without dehumidification
+Dehumidification removes water vapor from indoor air. After a leak, everything wet starts evaporating, and the room’s humidity climbs. Once the air is loaded, evaporation slows to almost nothing, and moisture begins settling on cool, dry things nearby: the back of a wardrobe, a closet wall, the next room.
+Scottsdale has two seasons for this. For most of the year, dry air works in your favor. In monsoon season, roughly mid-June through September, outdoor humidity jumps and an open window may bring in more water than it lets out. The house needs to be closed up and the moisture removed by machine.
+checks: Sized to the room and the damage | Continuous drain, no buckets | Humidity logged with moisture | Monsoon-season drying
+img: plain carpet | stormwindow@70 dehu@36*1.9 plant@76*1.1 :: Commercial dehumidifier running in a closed room during a storm
+-- included: What the service includes | Machine, setup, monitoring and removal.
+Room assessment :: We look at size, ceiling height, how much is wet and how tightly the space can be closed. Vaulted ceilings change the sums.
+The right type of unit :: Most jobs suit a refrigerant unit. Very dry targets, cool spaces or dense materials may call for a desiccant.
+A sealed drying space :: Plastic and closed doors keep the machine working on the wet area, not the whole house.
+Monitoring :: Temperature and relative humidity are recorded with material readings, so you see cause and effect.
+-- process: How a unit gets to work
+Close the space :: Windows, doors and returns are sealed off so outside air is not feeding the problem. :: One defined drying zone
+Place and drain :: The unit goes where air can circulate, with a hose to a sink, shower or outside so it never fills up and stops. :: A machine that runs all night
+Pair with air movers :: Air movers lift moisture off surfaces, and the dehumidifier catches it. Either one alone is half a system. :: Moisture leaving, not moving
+Track the numbers :: Humidity should fall early and then hold. If it does not, there is a leak, an opening or not enough capacity. :: Early warning if something is off
+Step down :: Units come out in stages as materials reach the dry target. :: Equipment charges that stop on time
+img: moistl carpet | dehu@32*1.7 airmover@72*1.5 :: Dehumidifier and air mover working together on a damp wall
+-- tools: Choosing the machine
+Low-grain refrigerant unit :: The everyday choice on water losses. It keeps pulling water when the air is already fairly dry, where a store-bought unit gives up.
+Desiccant unit :: Uses a drying material in place of cold coils. Suited to hardwood, plaster and unheated spaces.
+Thermo-hygrometer :: Reads temperature and relative humidity together, inside and outside, which shows whether opening up would help or hurt.
+Containment film :: A taped wall of plastic can cut the space to be dried by half, and the equipment along with it.
+-- cases: When a dehumidifier earns its place | Typical Scottsdale situations.
+A second home closed for summer :: The owners return in October to a stale smell, tacky cabinet doors and spots on leather. Nothing flooded. :: Humidity is brought down in stages while the source is traced, often an air conditioner that failed or a slow leak nobody was there to see.
+img: plain wood | window@28 dehu@70*1.5 sofa@28*.9 :: Dehumidifier in the living room of a closed-up second home
+After a ceiling leak :: An AC drain line overflowed above a hallway. The wet drywall is out, and the framing still reads high. :: A small contained zone around the opening dries in place while the rest of the house stays livable.
+img: plain tile | stain@50 zip@50*.9 dehu@20*1.2 :: Contained hallway with a dehumidifier below a ceiling leak
+Garage or casita with no cooling :: Stored furniture and boxes got damp in a space that is not air conditioned. :: Boxes are lifted and spaced for airflow. The room is sealed as well as a garage allows, and the unit is chosen for the heat.
+img: dry concrete | rack@28*1.2 dehu@72*1.5 :: Dehumidifier next to a storage rack in a garage
+-- problems: What damp air does to a house | Damage without a single puddle.
+Second-round moisture damage :: Doors swell and joints open in rooms the leak never reached. > drying
+Condensation on cold surfaces :: Vents and ducts sweat, and drips get mistaken for a new leak. > removal
+Mold in closets and corners :: Still, humid air behind clothes and boxes is enough. The [EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) treats moisture control as the key to mold control. > mold
+Damaged belongings :: Paper curls, leather spots and musical instruments go out of tune. > contents
+-- proof: Check the charge as well as the air | Dehumidifiers are often billed by the day, so ask for these.
+How many units, and why :: Capacity should follow from room size and how much is wet. You are entitled to hear the reasoning.
+A daily humidity record :: Inside and outside, with the date. It explains each day on the bill.
+The removal date :: Ask what reading will end the rental, and get a copy when it does.
+-- faq: Dehumidification questions
+Is a home dehumidifier enough after water damage? :: For light dampness in one small room it may be. After a real leak it usually is not. Store units are built to hold a comfortable level, stop when the bucket fills and struggle once the air gets drier.
+Do I need dehumidification in a desert climate? :: Often, yes. Wet framing and concrete release moisture into a closed house for days. In monsoon season the outside air cannot take it away.
+How long does the dehumidifier run? :: Commonly several days, all day and night. Dense materials such as hardwood or concrete take longer. The readings end it, not a set period.
+Will it raise my electric bill? :: Somewhat, since the machine runs around the clock. If you are filing a claim, note the dates and ask your adjuster whether extra power use counts.
+What humidity should my home be at? :: The EPA suggests keeping indoor relative humidity below 60 percent, ideally between 30 and 50. An inexpensive gauge from a hardware store will tell you where you stand.
+band: Air feels damp and heavy?
+related: drying extraction moldinsp mold contents storm
+
+=== mitigation | water-damage-mitigation-scottsdale | Water Damage Mitigation
+desc: Water damage mitigation in Scottsdale: stopping further damage, protecting the property and documenting it for your insurance claim. What it covers and costs.
+eyebrow: Stop it getting worse
+lead: Mitigation is the work that cannot wait: water off, wet material out, drying started and everything recorded. It protects the building today and your insurance claim next week.
+hero: photo
+card: Quick action that limits the damage and protects a claim.
+-- about: Mitigation, restoration and repair are not the same thing
+Water damage mitigation is the emergency stage of a job. Its only aim is to stop further loss: control the source, remove water, take out what is ruined, dry what is left and protect the rest. [Reconstruction](rebuild) comes afterwards and puts the rooms back.
+The difference matters because the two are often priced, approved and sometimes contracted separately. One of the most common complaints from homeowners is learning late that a quote covered the tear-out but not the rebuild. Ask which one you are signing for, every time.
+checks: Source controlled | Damage limited to what is already wet | Photos and readings kept | Scope separate from repairs
+img: moist tile | tech@36*1.45 clipboard@74*1.3 :: Technician documenting a wet wall during mitigation
+-- included: What mitigation covers | Everything that prevents a bigger loss, and nothing that can wait.
+Source control :: Valves closed, a roof opening covered, or a plumber brought in. Nothing else holds until this does.
+Water and wet material out :: Standing water is extracted. Insulation, pad and drywall that cannot be saved are removed in straight, repairable lines.
+Protection :: Furniture is blocked up, clean rooms are sealed off, and floors on the work path are covered.
+Drying and records :: Equipment runs until readings meet the target, and each day is written down.
+-- process: The first days, in order
+Stabilize :: Make the place safe, stop the water, and prevent anything loose or sagging from falling. :: No new damage
+Record it all :: Wide photos, close-ups, water lines on walls and the failed part, before anything is moved. :: Evidence your adjuster can use
+Agree the scope :: You see an itemized list of what will be removed, dried and protected, and how equipment is charged. :: A signed scope with no gaps
+Mitigate :: Extraction, removal, cleaning where needed, then drying with daily readings. :: A building that is no longer getting worse
+Close out :: Final readings, photo set and a list of what the repair stage has to replace. :: A clean handover to repairs
+img: studs concrete | airmover@28*1.4 clipboard@72*1.25 :: Opened wall drying with an air mover beside a scope clipboard
+-- tools: Tools that limit the loss
+Temporary covers :: Tarps, shrink film and boards keep weather and dust out until permanent repairs.
+Floor blocks and film :: Keep furniture legs off wet carpet, which prevents stains and rust marks.
+Containment :: Plastic barriers with a zipper door separate the work area from rooms you are living in.
+Moisture map :: A sketch of each room with readings marked on it. It shows the damage and the progress at a glance.
+-- cases: Where fast mitigation changes the outcome | Typical examples, not past customer jobs.
+Leak found on a Friday night :: A kitchen line breaks and the adjuster will not visit until next week. :: Do not wait to stop the damage. Photograph everything, keep samples of what is removed, and start drying. Tell your insurer what you are doing and why.
+img: moistl tile+water | cabinets@60 window@24 extractor@22*1.2 :: Extraction starting beside kitchen cabinets on the first night
+Vacant house, unknown start date :: A seasonal owner’s neighbor sees water at the door. Nobody knows how long it has run. :: Records matter most here. Water bills, photos and material condition all help show what happened and when.
+img: sky desert | house@50*1.05 saguaro@90*.8 puddle@42^92 :: Empty Scottsdale house with water coming from the front door
+Condo above, condo below :: A bathroom leak on the third floor reaches two units beneath it. :: Each unit gets its own photos and readings, because several insurers and an HOA may all need to see them.
+img: tiled tile+water | stain@28 toilet@62*1.4 :: Bathroom leak in a condo with a stain spreading above
+-- problems: What mitigation is meant to prevent | Losses that did not need to happen.
+A claim questioned for delay :: Most policies expect you to take reasonable steps to prevent more damage. Waiting can be used against you. > residential
+One room becoming three :: Water follows the slab and the framing until something stops it. > extraction
+Drying that turns into mold work :: A wet wall left for a week is a different and more expensive job. > mold
+Two contractors blaming each other :: Without a written handover, the drying team and the repair team each point at the other. > rebuild
+-- proof: Paperwork that protects you | Mitigation is where most claims are won or lost.
+Read the authorization :: Know whether you are approving emergency work only or the whole job, and who pays if the insurer does not.
+Keep samples :: For flood claims, [FloodSmart](https://www.floodsmart.gov/document-damage-and-start-clean) advises keeping small pieces of damaged carpet, drywall or insulation for the adjuster, and saving every receipt.
+Check the license :: Arizona [generally requires a contractor license](https://roc.az.gov/license-classifications-page) when labor and materials pass $1,000 or a permit is needed. Ask for the number and look it up.
+-- faq: Water damage mitigation questions
+What is the difference between mitigation and restoration? :: Mitigation stops the damage: extraction, removal, drying. Restoration is the whole journey back to normal, including repairs. Many companies quote them separately, so ask what is in the price.
+Should I call my insurance company first? :: If water is still spreading, deal with that first, then call. Take photos before anything moves. If the damage is small and close to your deductible, you may want to understand the repair cost before opening a claim.
+Does insurance pay for mitigation? :: It often does when the cause was sudden, such as a burst pipe. It often does not when a leak was ignored for months or when water came from outside at ground level, which counts as flood. Your policy has the final word.
+Can I choose my own mitigation company? :: Ask your insurer directly and read your policy. A preferred vendor list is usually a suggestion, but the wording varies.
+How much does mitigation cost? :: It depends on area, water type and drying days. [Published 2026 figures](/#cost) give a range per square foot for extraction and drying. An itemized scope is the only reliable number for your home.
+band: Need the damage stopped today?
+related: extraction removal drying rebuild residential commercial
+
+=== flood | flood-damage-repair-scottsdale | Flood Damage Repair
+desc: Flood damage repair in Scottsdale after monsoon runoff and wash flooding: cleanup, safe removal, drying, repairs and what flood insurance asks for.
+eyebrow: When water comes in from outside
+lead: Flood water is not clean water. It brings soil, fuel, waste and yard chemicals into the house. We remove it, take out what it ruined, clean what can stay, and rebuild once it is dry.
+hero: photo
+card: Cleanup and repair after monsoon runoff or wash water.
+-- about: Flood damage in a desert city
+Flood damage repair covers everything after ground water enters a building: pumping, mud removal, tear-out, cleaning, drying and rebuilding. It differs from a pipe leak in one important way. Water that has crossed the ground is treated as contaminated, so porous material it soaked is normally removed, not dried.
+Scottsdale floods quickly because hard desert soil sheds rain. Storms on October 30 and November 1, 2026 put water over [Hayden and Chaparral roads](https://www.azfamily.com/2026/11/02/floodwaters-blanket-roads-walkways-scottsdale-1-person-rescued/) and led to rescues near McCormick Parkway and Terravita. Homes near the Indian Bend Wash and the washes north of Pinnacle Peak know the pattern well. Damage from wind or a leaking roof is a separate job, covered under [storm damage restoration](storm).
+checks: Mud and silt removed | Contaminated material out | Cleaned, then dried | Repairs after dry readings
+img: storm desert+sewage | house@48*.95 sandbags@84*.8 :: Scottsdale home during a monsoon storm with runoff at the door
+-- included: What flood repair involves | The order matters as much as the work.
+Water and mud out :: Silt is removed while it is wet. Once it dries it turns to dust that spreads through the house and the air system.
+Flood-cut and tear-out :: Drywall and insulation are cut above the water line. Carpet, pad and soaked particleboard go with them.
+Cleaning and disinfecting :: Framing, slab and tile are washed and then treated. Disinfectant on top of dirt does very little.
+Drying and rebuild :: Studs and slab are dried and measured before drywall, flooring and paint go back.
+-- process: Flood repair, step by step
+Wait for safe entry :: Power, gas and structure are checked before anyone walks in. Fast water can shift a slab edge or undermine a patio. :: A house that is safe to enter
+Document for the claim :: Water lines on walls, each room, and serial numbers of appliances are photographed before cleanup begins. :: A record for the flood adjuster
+Clear and cut :: Mud, ruined contents and soaked wall material leave the house. Samples are kept. :: Bare, reachable structure
+Wash, treat, dry :: Clean first, then disinfect, then dry. Framing and slab are read daily. :: Clean, dry framing
+Put it back :: Insulation, drywall, flooring, trim and paint, with better materials at floor level if you want them. :: A room you can use again
+img: studs concrete+sewage | bags@24*1.1 suit@62*1.35 :: Worker in protective gear clearing a flood-cut wall
+-- tools: Made for dirty water
+Trash pump :: Passes silt, leaves and small debris that would choke a normal pump.
+Pressure and hot-water washing :: Lifts mud off slab and framing where it can be controlled and collected.
+Protective gear :: Boots, gloves, eye protection and respirators. Flood water is no place for sneakers.
+HEPA air scrubber :: Catches fine dust as dried silt is disturbed during tear-out.
+-- cases: Three ways a Scottsdale home floods | Typical patterns, with how the repair differs.
+Sheet flow across the lot :: Rain runs off the street or a neighbor’s hardscape and finds the lowest door. :: Often an inch or two across several rooms. Lower drywall and flooring are the main loss, and regrading or a drain belongs on the to-do list.
+img: plain tile+sewage | stormwindow@60*1.2 sofa@28 :: Muddy water covering a living room floor after a storm
+A wash leaves its banks :: Water arrives fast, deeper and full of sand. :: Expect heavy silt, damaged doors and a longer dry-out. Air conditioning equipment and pool pumps at ground level need checking too.
+img: storm desert+water | saguaro@16 house@62*.8 :: Desert wash overflowing toward a house in heavy rain
+Pool or patio overflow :: The pool overflows with rain and drains toward a sliding door. :: Smaller area, but still outdoor water. Track hardware, sill plates and the wall beside the slider are where it hides.
+img: moistr tile+water | window@50*1.5 pump@26*1.1 :: Pump clearing water beside a patio door
+-- problems: What flood water leaves behind | Problems that show up after the water has gone.
+Contaminated porous material :: Carpet, pad, mattresses and wet insulation hold what the water carried. Cleaning the surface does not reach it. > biohazard
+Silt in the air system :: Do not run an air conditioner that flood water reached. The [EPA](https://epa.gov/emergencies-iaq/flood-cleanup-protect-indoor-air-and-your-health) advises professional cleaning first. > dehu
+Mold within days :: Warm rooms and soaked drywall are a fast combination in summer. > mold
+Family items at risk :: Photos, papers and textiles need attention in the first two days. > contents
+-- proof: What a flood claim asks for | Flood cover is separate from home insurance and has its own rules.
+Know which policy applies :: [Arizona’s insurance department](https://difi.az.gov/sites/default/files/FLOOD%20INSURANCE%20INFORMATION%20%282%29.pdf) says standard home policies exclude flood. New flood policies generally start 30 days after purchase.
+Photograph, then discard :: [FloodSmart](https://www.floodsmart.gov/document-damage-and-start-clean) advises photographing items before throwing them out, noting serial numbers and keeping small samples.
+Do not leave mold to grow :: Mold is generally not covered under a standard federal flood policy, so prompt cleanup protects the claim.
+-- faq: Flood damage repair questions
+Is monsoon flooding covered by home insurance in Arizona? :: Usually not when water enters at ground level. That is flood, and it needs a separate flood policy. Rain that comes in through a roof the wind has opened may be treated differently. Check your policy or ask your agent.
+What can be saved after a flood? :: Solid wood, metal, glass, tile and most hard plastics can usually be cleaned. Carpet, pad, mattresses, wet insulation and particleboard generally cannot when the water came from outside.
+How high should drywall be cut after a flood? :: Above the highest wet reading, not just above the visible line, because drywall wicks water upward. Cutting at a standard sheet height can make the repair neater.
+How much does flood cleanup cost in Scottsdale? :: [HomeGuide’s 2026 range](https://www.homeguide.com/costs/water-damage-restoration-cost) for removing and drying contaminated water is $9 to $12 per square foot, before rebuilding. That is a national figure, not our price. Depth, mud and how much must be rebuilt drive the total.
+Where can I get sandbags in Scottsdale? :: The City of Scottsdale has offered them at sites including 7601 E. McKellips Road and 8417 E. Union Hills Drive. Call the city at [480-312-3111](tel:+14803123111) to confirm before you drive.
+band: Flood water in the house?
+related: storm sewage drying mold contents rebuild
+
+=== storm | storm-damage-restoration-scottsdale | Storm Damage Restoration
+desc: Storm damage restoration in Scottsdale for monsoon wind, roof leaks, broken windows and fallen trees. Emergency cover, drying and repair explained.
+eyebrow: Wind, hail, rain and fallen trees
+lead: A monsoon storm can open a roof in minutes and be gone by dinner. We help close the opening, dry what the rain reached and repair the inside, so one bad evening does not become a season of leaks.
+hero: photo
+card: Roof openings covered, rain dried out, interiors repaired.
+-- about: Storm damage starts with an opening
+Storm damage restoration deals with what wind and rain do from above and from the side: lifted tiles, torn foam roofing, broken glass, a branch through a patio cover. The job has two halves. First the opening is closed so no more rain gets in. Then the wet interior is dried and repaired.
+Many Scottsdale roofs are flat or low-slope foam and coating, with drains and scuppers that fill with dust and leaves. When a drain blocks, rain ponds and looks for a way in. The stain may appear a room away from the hole. If water came in at ground level instead, see [flood damage repair](flood), since that is a different job and usually a different policy.
+checks: Openings covered | Ceiling and insulation checked | Interior dried and repaired | Photos of every opening
+img: storm desert | house@50 tree@34*.9 tarp@42*.7^56 :: Storm-damaged roof covered with a tarp during heavy rain
+-- included: What we take care of | Outside first, then in.
+Emergency cover :: Tarps, boards and temporary seals over roof openings, windows and doors, fixed so the next gust does not take them.
+Ceiling check :: Wet insulation is heavy. We look above stained drywall before it decides to come down.
+Drying :: Attic framing, ceilings and walls are dried and read until they meet the target.
+Interior repair :: Ceiling and wall drywall, texture, paint, trim and flooring, once permanent roof or window work is done.
+-- process: After the storm passes
+Check from a distance :: Look for downed lines, hanging branches and sagging ceilings. Nobody goes on a wet roof in the dark. :: A safe place to start
+Close the opening :: Roof, window or wall is covered so the inside stops getting wet. :: No more water coming in
+Find the path :: Water runs along rafters and ducts before it drips. We trace it back with a camera and meter. :: The full wet area, not just the stain
+Dry and clear :: Soaked insulation and ruined ceiling board come out, and equipment goes in. :: Dry framing, on record
+Repair the inside :: Timed with your roofer or window installer, so new drywall is never hung under an open roof. :: Rooms finished once, not twice
+img: plain wood | stain@40 ladder@62*1.5 tech@28*1.2 :: Technician with a ladder checking a stained ceiling
+-- tools: Storm work needs different kit
+Tarps and battens :: Wood strips hold a tarp down along its edges. Sandbags alone rarely survive a second storm.
+Board-up panels :: Cut to fit broken windows and sliders so the home is weather-tight and secure.
+Thermal camera :: Scans a ceiling quickly for cool, damp insulation that has not stained yet.
+Extension meter :: Reads high ceilings and vaulted areas without cutting inspection holes.
+-- cases: Common monsoon-season calls | Typical examples from this climate, not past customer jobs.
+Ponding on a flat roof :: A scupper clogs with dust and palm debris. Water stands and finds an old seam. :: The drain is cleared, the area covered and the ceiling below opened where insulation is soaked. The roof seam needs a roofer before repairs begin.
+img: plain tile | stain@46*1.4 vent@88 boxes@28 :: Brown ceiling stain under a ponding flat roof
+A mesquite branch through the patio :: Wind drops a limb across the roof edge and a window. :: Tree removal, board-up and glass come first. Rain blown inside usually wets the wall below the window and the floor beside it.
+img: storm desert | house@60 tree@38*1.1 :: Fallen branch against a house after a windstorm
+Dust storm, then rain :: Fine dust blows in under doors and vents, and rain follows. :: Dust is vacuumed with HEPA filtration before anything is wiped, because wet dust becomes mud in carpet and tile joints.
+img: plain carpet | stormwindow@40*1.4 scrubber@72*1.4 :: Air scrubber clearing dust in a room after a storm
+-- problems: Storm damage that hides | Reasons to look even when nothing drips.
+Wet attic insulation :: It can hold water for weeks above a ceiling that looks fine. > drying
+Leaks that only show in the next storm :: A small opening may stay quiet until rain comes from the same direction. > moldinsp
+Water behind stucco :: Wind pushes rain through hairline cracks and around window frames. > removal
+Power surges and lost cooling :: With the air conditioner out in August, indoor humidity climbs fast. > dehu
+-- proof: Keep the storm on record | Wind claims depend on showing when and how it happened.
+Date and time :: Save weather alerts and take time-stamped photos the same day.
+Before and after the tarp :: Photograph the opening first. Once it is covered, nobody can see what the wind did.
+Take care with door-knockers :: Before signing, look the contractor up with the [Arizona Registrar of Contractors](https://azroc.gov/before-hire), and be wary of large deposits or offers to cover your deductible.
+-- faq: Storm damage questions
+Is wind damage covered by home insurance? :: Wind and rain that enters through a storm-made opening is commonly covered, subject to your deductible. Wear, old leaks and ground-level flooding commonly are not. Read your policy, since wording differs.
+What should I do right after a storm? :: Stay clear of downed lines. Put buckets under drips, move furniture and take photos. If a ceiling is bulging, leave the room. Do not climb on a wet roof.
+How long can a tarp stay on? :: It is a short-term measure. Arizona sun breaks plastic down and wind loosens it, so plan permanent repairs quickly and check the edges after each storm.
+Do you repair the roof as well? :: Our part is the emergency cover and the interior. Permanent roof repairs are best done by a licensed roofer, and we time the indoor work around theirs.
+When is storm season in Scottsdale? :: Monsoon season officially runs from June 15 to September 30. Fall storms can be just as damaging, as late October 2026 showed.
+band: Roof open or ceiling dripping?
+related: flood drying mitigation moldinsp rebuild residential

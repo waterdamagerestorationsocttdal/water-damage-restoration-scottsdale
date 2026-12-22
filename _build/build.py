@@ -1,0 +1,420 @@
+#!/usr/bin/env python3
+"""Builds the service pages, the services hub and sitemap.xml from _build/pages.
+
+Run from anywhere: python3 _build/build.py
+Header, footer and call bar are copied from index.html, so edit them there.
+"""
+import datetime
+import html
+import json
+import pathlib
+import re
+
+from scenes import scene
+
+HERE = pathlib.Path(__file__).resolve().parent
+ROOT = HERE.parent
+SITE = 'https://waterdamagerestorationinscottsdaleaz.com'
+BRAND = 'Water Damage Restoration Scottsdale'
+PHONE = '<a class="btn" href="tel:+18774923974">Call (877) 492-3974</a>'
+SIZES = {'about': (640, 800), 'process': (640, 760), 'case-1': (720, 640), 'case-2': (720, 640), 'case-3': (720, 640), 'hero': (1600, 900)}
+HERO_PHOTO = '/assets/img/hero-water-damage-restoration-scottsdale'
+HERO_ALT = 'Water damage cleanup in a flooded kitchen: a worker in yellow gloves mops standing water off the floor'
+GROUPS = [
+    ('Water that needs to go now', 'Start here if there is standing water, a fresh leak or a soaked room.', 'extraction removal mitigation'),
+    ('Drying the building', 'For walls, wood and slab that are still wet after the puddle is gone.', 'drying dehu'),
+    ('Storms, floods and basements', 'Water from the roof, the street, the wash or a window well.', 'flood storm basement'),
+    ('Mold and contamination', 'Work that needs containment and protective gear.', 'mold moldinsp sewage biohazard'),
+    ('Fire, belongings and rebuilding', 'Getting rooms and possessions back after the emergency.', 'fire contents rebuild'),
+    ('By type of property', 'How the work changes for a home and for a business.', 'residential commercial'),
+]
+SYMPTOMS = [
+    ('Water is standing on the floor', 'extraction'),
+    ('It was mopped up but still smells damp', 'removal'),
+    ('The leak is fixed and the wall is still wet', 'drying'),
+    ('Rooms feel humid, or a second home smells stale', 'dehu'),
+    ('Muddy water came in under a door', 'flood'),
+    ('The ceiling drips when it rains', 'storm'),
+    ('A toilet or shower drain backed up', 'sewage'),
+    ('There is a musty smell and no visible cause', 'moldinsp'),
+    ('You can see mold', 'mold'),
+    ('Walls are open and dry, and need rebuilding', 'rebuild'),
+]
+
+
+def parse(path):
+    """One file holds several pages. See README for the format."""
+    pages, page, sec = [], None, None
+    for n, line in enumerate(path.read_text().splitlines(), 1):
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            if line.startswith('=== '):
+                key, slug, name = [x.strip() for x in line[4:].split('|')]
+                page = {'key': key, 'slug': slug, 'name': name, 'imgs': {}}
+                pages.append(page)
+                sec = None
+            elif line.startswith('-- '):
+                sec, _, title = line[3:].partition(':')
+                title, _, sub = title.partition(' | ')
+                page[sec] = {'title': title.strip(), 'sub': sub.strip(), 'items': []}
+            elif sec is None:
+                k, _, v = line.partition(':')
+                page[k] = v.strip()
+            elif line.startswith('img: '):
+                spec, _, alt = line[5:].partition(' :: ')
+                slot = f"case-{len(page[sec]['items'])}" if sec == 'cases' else sec
+                page['imgs'][slot] = (spec, alt)
+            elif line.startswith('checks: '):
+                page['checks'] = [x.strip() for x in line[8:].split('|')]
+            elif sec == 'about':
+                page[sec]['items'].append(line)
+            elif re.match(r'band: |related: ', line):
+                k, _, v = line.partition(': ')
+                page[k] = v.split() if k == 'related' else v
+            else:
+                page[sec]['items'].append([x.strip() for x in line.split(' :: ')])
+        except Exception as e:
+            raise SystemExit(f'{path.name}:{n}: {e}\n{line}')
+    return pages
+
+
+PAGES = [p for f in sorted((HERE / 'pages').glob('*.txt')) for p in parse(f)]
+BY_KEY = {p['key']: p for p in PAGES}
+
+
+def url(target):
+    if target == 'home':
+        return '/'
+    return f"/{BY_KEY[target]['slug']}/" if target in BY_KEY else target
+
+
+def esc(text):
+    return html.escape(text, quote=False)
+
+
+def rich(text):
+    """Escapes text and turns [label](target) into a link."""
+    def link(m):
+        href = url(m[2])
+        if not re.match(r'https?:|tel:|/', href):
+            raise SystemExit(f'Unknown link target: {m[2]}')
+        return f'<a href="{html.escape(href)}">{m[1]}</a>'
+    return re.sub(r'\[([^\]]+)\]\((\S+?)\)(?=\W|$)', link, esc(text))
+
+
+def plain(text):
+    return re.sub(r'\[([^\]]+)\]\((\S+?)\)(?=\W|$)', r'\1', text)
+
+
+def image(page, slot, cls='', lazy=True):
+    """A real photo named <slug>-<slot>.webp replaces the illustration when it exists."""
+    w, h = SIZES[slot]
+    spec, alt = page['imgs'][slot]
+    base = f"assets/img/services/{page['slug']}-{slot}"
+    if (ROOT / f'{base}.webp').exists():
+        src = f'/{base}.webp'
+    else:
+        out = ROOT / f'{base}.svg'
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(scene(spec, w, h))
+        src, alt = f'/{base}.svg', f'Illustration: {alt[0].lower()}{alt[1:]}'
+    load = ' loading="lazy"' if lazy else ' fetchpriority="high"'
+    return f'<img{cls} src="{src}" width="{w}" height="{h}" alt="{html.escape(alt)}"{load}>'
+
+
+def hero_image(page):
+    own = (ROOT / f"assets/img/services/{page['slug']}-hero.webp").exists()
+    if page['hero'] == 'photo' and not own:
+        return f'<img class="ph-art" src="{HERO_PHOTO}-1600.webp" srcset="{HERO_PHOTO}-900.webp 900w, {HERO_PHOTO}-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="{HERO_ALT}" fetchpriority="high">'
+    page['imgs']['hero'] = tuple(page['hero'].split(' :: ')) if ' :: ' in page['hero'] else ('plain tile', page['name'])
+    return image(page, 'hero', ' class="ph-art"', lazy=False)
+
+
+def shell():
+    """Header, footer and call bar from the homepage, adjusted for inner pages."""
+    src = (ROOT / 'index.html').read_text()
+    src = src.replace('="assets/', '="/assets/').replace('="favicon', '="/favicon')
+    head_links = '\n'.join(re.findall(r'<link rel="(?:icon|apple-touch-icon|preload|stylesheet)".*?>', src))
+    top = src[src.index('<a class="skip"'):src.index('<main')]
+    end = src[src.index('<footer'):]
+    # Unconfirmed business details stay off inner pages until they are filled in on the homepage.
+    top = re.sub(r'\s*<span class="topbar-more">[^\n]*\[CONFIRM[^\n]*', '\n    <span class="topbar-more">Scottsdale and nearby cities</span>', top)
+    end = re.sub(r'<li>[^<]*<span class="tbc">.*?</span></li>', '', end)
+    local = lambda s: re.sub(r'href="#(?!main|request)', 'href="/#', s)
+    assert '[CONFIRM' not in top + end
+    return head_links, local(top), local(end)
+
+
+HEAD_LINKS, TOP, END = shell()
+
+
+def form(selected):
+    options = ''.join(f'<option{" selected" if p["key"] == selected else ""}>{esc(p["name"])}</option>' for p in PAGES)
+    return f'''<section class="section" id="request">
+  <div class="wrap request">
+    <div>
+      <p class="eyebrow">Request help</p>
+      <h2>Tell us what happened</h2>
+      <p>If water is still moving, call. It is faster. For anything else, send the details and we will get back to you.</p>
+      <dl class="contact">
+        <div><dt>Phone</dt><dd><a href="tel:+18774923974">(877) 492-3974</a></dd></div>
+        <div><dt>Email</dt><dd class="mail"><a href="mailto:waterdamagerestorationsocttdal@gmail.com">waterdamagerestorationsocttdal<wbr>@gmail.com</a></dd></div>
+        <div><dt>Service area</dt><dd>Scottsdale and nearby cities</dd></div>
+      </dl>
+    </div>
+    <form class="card-form js-form" method="post" aria-label="Request help" novalidate>
+      <div class="fields">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>ZIP code<input name="zip" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{{5}}" maxlength="5" required></label>
+        <label>Service<select name="service"><option>Not sure</option>{options}</select></label>
+        <label class="full">What happened?<textarea name="message" rows="4" placeholder="Where is the damage, and when did it start?"></textarea></label>
+      </div>
+      <input class="vh" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="form-status" role="status"></p>
+    </form>
+  </div>
+</section>'''
+
+
+def document(path, title, desc, graph, main):
+    img = f'{SITE}/assets/img/og-water-damage-restoration-scottsdale.jpg'
+    data = json.dumps({'@context': 'https://schema.org', '@graph': graph}, indent=1, ensure_ascii=False).replace('</', '<\\/')
+    q = html.escape
+    (ROOT / path).mkdir(exist_ok=True)
+    (ROOT / path / 'index.html').write_text(f'''<!doctype html>
+<html lang="en-US">
+<!-- Built by _build/build.py. Edit _build/pages, not this file. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{q(title)}</title>
+<meta name="description" content="{q(desc)}">
+<link rel="canonical" href="{SITE}/{path}/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{q(title)}">
+<meta property="og:description" content="{q(desc)}">
+<meta property="og:url" content="{SITE}/{path}/">
+<meta property="og:image" content="{img}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1F3A">
+{HEAD_LINKS}
+<script type="application/ld+json">
+{data}
+</script>
+</head>
+<body class="inner">
+{TOP}<main id="main">
+
+{main}
+
+</main>
+
+{END}''')
+
+
+def crumbs_schema(path, trail):
+    return {'@type': 'BreadcrumbList', '@id': f'{SITE}/{path}/#breadcrumb', 'itemListElement': [
+        {'@type': 'ListItem', 'position': i, 'name': n, 'item': SITE + u} for i, (n, u) in enumerate(trail, 1)]}
+
+
+def hero(img, crumbs, eyebrow, h1, lead):
+    return f'''<section class="page-hero">
+  {img}
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol>{crumbs}</ol></nav>
+    <p class="eyebrow">{esc(eyebrow)}</p>
+    <h1>{esc(h1)}</h1>
+    <p class="lead">{rich(lead)}</p>
+    <div class="cta-row">{PHONE}<a class="btn btn-line" href="#request">Request help</a></div>
+  </div>
+</section>'''
+
+
+def intro(eyebrow, sec):
+    sub = f'<p>{rich(sec["sub"])}</p>' if sec['sub'] else ''
+    return f'<div class="intro mid"><p class="eyebrow">{eyebrow}</p><h2>{esc(sec["title"])}</h2>{sub}</div>'
+
+
+def cards(items, cls=''):
+    return f'<ol class="cards4{cls}">' + ''.join(f'<li><h3>{esc(t)}</h3><p>{rich(x)}</p></li>' for t, x in items) + '</ol>'
+
+
+def related(keys):
+    return '<ul class="rel">' + ''.join(f'<li><a href="{url(k)}"><h3>{esc(BY_KEY[k]["name"])}</h3><p>{esc(BY_KEY[k]["card"])}</p></a></li>' for k in keys) + '</ul>'
+
+
+def service_page(p):
+    slug, name = p['slug'], p['name']
+    a, inc, pro, tools, cases, prob, proof, faq = (p[k] for k in 'about included process tools cases problems proof faq'.split())
+    first, *rest = a['items']
+    steps = ''.join(f'<details name="steps" data-get="{html.escape(get)}"{" open" if i == 0 else ""}><summary>{esc(t)}</summary><p>{rich(x)}</p></details>' for i, (t, x, get) in enumerate(pro['items']))
+    rows = ''.join(f'''<article class="case">
+      <div class="shot">{image(p, f"case-{i}")}</div>
+      <div><h3>{esc(t)}</h3><p>{rich(x)}</p><p><strong>What it takes:</strong> {rich(y)}</p><a class="more" href="#request">Ask about this<span class="vh">: {esc(t)}</span></a></div>
+    </article>''' for i, (t, x, y) in enumerate(cases['items'], 1))
+    probs = ''
+    for t, x in prob['items']:
+        x, _, to = x.rpartition(' > ')
+        probs += f'<li><h3>{esc(t)}</h3><p>{rich(x)}</p><a href="{url(to)}">{esc(BY_KEY[to]["name"])}</a></li>'
+    proofs = ''.join(f'<li><h3>{esc(t)}</h3><p>{rich(x)}</p></li>' for t, x in proof['items'])
+    qa = ''.join(f'<details{" open" if i == 0 else ""}><summary>{esc(q)}</summary><p>{rich(x)}</p></details>' for i, (q, x) in enumerate(faq['items']))
+    get = pro['items'][0]
+    main = f'''{hero(hero_image(p), f'<li><a href="/">Home</a></li><li><a href="/services/">Services</a></li><li aria-current="page">{esc(name)}</li>', p['eyebrow'], f'{name} in Scottsdale, AZ', p['lead'])}
+
+<section class="section">
+  <div class="wrap split">
+    <div class="shot">{image(p, 'about')}</div>
+    <div>
+      <p class="eyebrow">About this service</p>
+      <h2>{esc(a['title'])}</h2>
+      <p class="first">{rich(first)}</p>
+      {''.join(f'<p>{rich(x)}</p>' for x in rest)}
+      <ul class="ticks">{''.join(f'<li>{esc(x)}</li>' for x in p['checks'])}</ul>
+      {PHONE}
+    </div>
+  </div>
+</section>
+
+<section class="section tint">
+  <div class="wrap">
+    {intro("What’s included", inc)}
+    {cards(inc['items'], ' tick')}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap proc">
+    <div>
+      <p class="eyebrow">How it works</p>
+      <h2>{esc(pro['title'])}</h2>
+      <div class="qa steps-list">{steps}</div>
+    </div>
+    <div class="proc-art">
+      {image(p, 'process')}
+      <div class="step-card" aria-hidden="true"><small>Step 1 of 5: you get</small><strong>{esc(get[2])}</strong><i style="width:20%"></i></div>
+    </div>
+  </div>
+</section>
+
+<section class="section tint">
+  <div class="wrap">
+    {intro('Tools and methods', tools)}
+    {cards(tools['items'])}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    {intro('Common situations', cases)}
+    {rows}
+  </div>
+</section>
+
+<section class="section navy">
+  <div class="wrap probs">
+    <div>
+      <p class="eyebrow">Problems we solve</p>
+      <h2>{esc(prob['title'])}</h2>
+      <p>{rich(prob['sub'])}</p>
+      {PHONE}
+    </div>
+    <ol>{probs}</ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    {intro('Proof you can check', proof)}
+    <ul class="proof">{proofs}</ul>
+  </div>
+</section>
+
+<section class="section tint">
+  <div class="wrap faq">
+    <div>
+      <p class="eyebrow">Good questions</p>
+      <h2>{esc(faq['title'])}</h2>
+      <p>More on <a href="/#cost">typical costs</a> and <a href="/#insurance">insurance</a>.</p>
+      {PHONE}
+    </div>
+    <div class="qa">{qa}</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="intro mid"><p class="eyebrow">More services</p><h2>Related services in Scottsdale</h2><p>Part of our <a href="/">water damage restoration in Scottsdale</a>. See <a href="/services/">all services</a>.</p></div>
+    {related(p['related'])}
+  </div>
+</section>
+
+<section class="band" aria-label="Call now">
+  <div class="wrap">
+    <h2>{esc(p['band'])}</h2>
+    <a class="btn btn-navy" href="tel:+18774923974">Call (877) 492-3974</a>
+  </div>
+</section>
+
+{form(p['key'])}'''
+    graph = [
+        {'@type': 'Service', '@id': f'{SITE}/{slug}/#service', 'name': f'{name} in Scottsdale, AZ', 'serviceType': name, 'description': p['desc'], 'url': f'{SITE}/{slug}/',
+         'areaServed': {'@type': 'City', 'name': 'Scottsdale', 'containedInPlace': {'@type': 'State', 'name': 'Arizona'}},
+         'provider': {'@type': 'LocalBusiness', '@id': f'{SITE}/#business', 'name': BRAND, 'url': f'{SITE}/', 'telephone': '+1-877-492-3974', 'image': f'{SITE}/assets/img/og-water-damage-restoration-scottsdale.jpg'}},
+        crumbs_schema(slug, [('Home', '/'), ('Services', '/services/'), (name, f'/{slug}/')]),
+        {'@type': 'FAQPage', '@id': f'{SITE}/{slug}/#faq', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': plain(x)}} for q, x in faq['items']]},
+    ]
+    document(slug, f'{name} Scottsdale, AZ | 24/7 | {BRAND}', p['desc'], graph, main)
+
+
+def hub():
+    photo = f'<img class="ph-art" src="{HERO_PHOTO}-1600.webp" srcset="{HERO_PHOTO}-900.webp 900w, {HERO_PHOTO}-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="{HERO_ALT}" fetchpriority="high">'
+    groups = ''.join(f'<div class="group"><div><h2>{t}</h2><p>{s}</p></div>{related(k.split())}</div>' for t, s, k in GROUPS)
+    assert sorted(k for g in GROUPS for k in g[2].split()) == sorted(BY_KEY)
+    rows = ''.join(f'<tr><th scope="row">{esc(s)}</th><td><a href="{url(k)}">{esc(BY_KEY[k]["name"])}</a></td></tr>' for s, k in SYMPTOMS)
+    main = f'''{hero(photo, '<li><a href="/">Home</a></li><li aria-current="page">Services</li>', 'All 17 services', 'Water Damage Restoration Services in Scottsdale, AZ', 'From the first pump to the last coat of paint. Find your situation below, or call and describe it, and we will point you to the right starting place.')}
+
+<section class="section tint">
+  <div class="wrap cost">
+    <div>
+      <p class="eyebrow">Start here</p>
+      <h2>Which service do you need?</h2>
+      <p>Most jobs use two or three services in a row. Pick the line that sounds most like your day.</p>
+      {PHONE}
+    </div>
+    <table class="pick"><thead><tr><th scope="col">What you see</th><th scope="col">Start with</th></tr></thead><tbody>{rows}</tbody></table>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">{groups}</div>
+</section>
+
+<section class="band" aria-label="Call now">
+  <div class="wrap">
+    <h2>Not sure where to start?</h2>
+    <a class="btn btn-navy" href="tel:+18774923974">Call (877) 492-3974</a>
+  </div>
+</section>
+
+{form(None)}'''
+    graph = [
+        {'@type': 'CollectionPage', '@id': f'{SITE}/services/#page', 'name': 'Water damage restoration services in Scottsdale, AZ', 'url': f'{SITE}/services/', 'about': {'@id': f'{SITE}/#business'}},
+        crumbs_schema('services', [('Home', '/'), ('Services', '/services/')]),
+        {'@type': 'ItemList', '@id': f'{SITE}/services/#list', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': p['name'], 'url': f"{SITE}/{p['slug']}/"} for i, p in enumerate(PAGES, 1)]},
+    ]
+    document('services', f'Water Damage Services Scottsdale, AZ | 24/7 | {BRAND}', 'All 17 water damage services for Scottsdale homes and businesses: extraction, drying, mold, sewage, flood, fire, contents and rebuilding. Find yours fast.', graph, main)
+
+
+if __name__ == '__main__':
+    for page in PAGES:
+        service_page(page)
+    hub()
+    today = datetime.date.today().isoformat()
+    urls = ['/', '/services/'] + [f"/{p['slug']}/" for p in PAGES]
+    (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod></url>\n' for u in urls) + '</urlset>\n')
+    (ROOT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
+    print(f'{len(PAGES)} service pages, hub, sitemap')
