@@ -56,7 +56,6 @@ button{font:inherit;color:inherit}
 .skip:focus{top:12px}
 .vh,input.vh{position:absolute;width:1px;height:1px;min-height:0;margin:0;padding:0;border:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 /* Values still to be supplied by the business. Remove with the placeholders. */
-.tbc{font-weight:600;border-bottom:2px dotted currentColor}
 main p a,main dd a{text-decoration-color:var(--accent);text-decoration-thickness:1.5px;text-underline-offset:3px}
 
 /* Buttons. A call link gets the round phone icon by itself. */
@@ -222,10 +221,9 @@ input[name=zip]{max-width:12ch}
 .mail{overflow-wrap:anywhere}
 @media (max-width:480px){.contact .mail{font-size:clamp(.8rem,4.2vw,1.1rem)}}
 .facts{background:var(--navy);color:var(--paper)}
-.facts dl{display:grid;grid-template-columns:1fr 1fr;gap:28px 24px;padding-block:40px;border-top:1px solid var(--line-d)}
-.facts dt{color:var(--mist);font:500 12.5px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase}
-.facts dd{display:inline-block;margin-top:8px;font:650 clamp(1.05rem,1.4vw,1.25rem)/1.25 var(--head)}
-@media (min-width:1024px){.facts dl{grid-template-columns:repeat(2,max-content);gap:28px 120px}}
+.facts ul{display:flex;flex-wrap:wrap;gap:16px 56px;padding-block:36px;border-top:1px solid var(--line-d)}
+.facts li{display:flex;align-items:center;gap:14px;font:650 clamp(1.05rem,1.4vw,1.25rem)/1.25 var(--head)}
+.facts li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
 
 /* Text beside a photo */
 .split{display:grid;gap:40px}

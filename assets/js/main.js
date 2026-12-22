@@ -122,7 +122,7 @@ if (!calm) {
     splitWords(h);
     reveal(h, '-words');
   });
-  document.querySelectorAll('.services, .links, .why, .cards4, .cover, .proof, .rel, .places, .zips, .causes, .steps, .asks, .probs ol, .facts dl').forEach((group) => {
+  document.querySelectorAll('.services, .links, .why, .cards4, .cover, .proof, .rel, .places, .zips, .causes, .steps, .asks, .probs ol, .facts ul').forEach((group) => {
     [...group.children].forEach((el, i) => { el.style.setProperty('--i', i % 4); reveal(el); });
   });
   document.querySelectorAll('.eyebrow, .intro > p, .split > div:not(.shot) > :not(h2, .eyebrow, .first), .callband .say, .callband .btn, .callband .contact, .callband .card-form, .causes-photo, .table-wrap, .source, .own-price, .proc-media, .qa, .steps-list, .case > div:not(.shot), .faq > div > p, .faq .btn, .pick').forEach((el) => {
