@@ -216,6 +216,7 @@ desc: Water damage mitigation in Scottsdale: stopping further damage, protecting
 eyebrow: Stop it getting worse
 lead: Mitigation is the work that cannot wait: water off, wet material out, drying started and everything recorded. It protects the building today and your insurance claim next week.
 hero: photo
+heroalt: Water damage mitigation in a wet hallway: a technician checks a damp wall with a moisture meter while air movers and a dehumidifier run
 card: Quick action that limits the damage and protects a claim.
 -- about: Mitigation, restoration and repair are not the same thing
 Water damage mitigation is the emergency stage of a job. Its only aim is to stop further loss: control the source, remove water, take out what is ruined, dry what is left and protect the rest. [Reconstruction](rebuild) comes afterwards and puts the rooms back.
