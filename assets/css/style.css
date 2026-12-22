@@ -346,6 +346,13 @@ summary::after{content:"";flex:none;width:12px;height:12px;border:solid var(--ru
 .shot::after{content:"";position:absolute;right:-18px;bottom:-18px;z-index:-1;width:55%;height:45%;background:radial-gradient(#A9BCCF 1.4px,transparent 1.5px) 0 0/11px 11px}
 .section:has(.shot){position:relative;z-index:0}
 .shot img{width:100%;border-radius:6px}
+.split .shot-label{position:absolute;left:-34px;top:36px;margin:0;padding:18px 7px;writing-mode:vertical-rl;transform:rotate(180deg);background:var(--navy);color:var(--white);font:700 .85rem/20px var(--head);letter-spacing:.04em}
+.sign{display:flex;align-items:center;gap:20px;padding-top:26px;border-top:1px solid var(--line)}
+.sign img{width:200px}
+.split .sign p{margin:0;font-size:.95rem;line-height:1.4}
+.sign strong{display:block;color:var(--navy)}
+.sign a{flex:none;display:grid;place-items:center;width:48px;height:48px;margin-left:auto;border:1px solid var(--line);border-radius:50%;color:var(--navy);transition:background-color .15s}
+.sign a:hover{background:var(--orange)}
 .ticks{display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;margin-block:28px 32px}
 .ticks li{position:relative;padding-left:30px;font-weight:600}
 .ticks li::before,.tick li::before{content:"";background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%23FF7A1F'/%3E%3Cpath d='M7 12.5l3.4 3.4L17 9' fill='none' stroke='%230B1F3A' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
@@ -403,6 +410,7 @@ summary::after{content:"";flex:none;width:12px;height:12px;border:solid var(--ru
 .pick td{white-space:normal}
 .pick a{color:var(--rust);text-underline-offset:4px}
 select{appearance:none;padding-right:36px;background:var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%230B1F3A' stroke-width='2'/%3E%3C/svg%3E") right 12px center/12px no-repeat}
+@media (max-width:1260px){.split .shot-label{left:0}}
 @media (max-width:1080px){
   .split,.proc,.case,.probs{gap:48px}
   .cards4{grid-template-columns:1fr 1fr}
@@ -416,6 +424,7 @@ select{appearance:none;padding-right:36px;background:var(--white) url("data:imag
   .case{gap:32px;padding-block:44px}
   .probs>div{position:static}
   .shot::after{right:-12px;bottom:-12px}
+  .split .shot-label{left:0;top:24px}
   .page-hero::before{background:linear-gradient(90deg,rgba(8,22,41,.92),rgba(8,22,41,.82))}
   .page-hero:has(.own)::before{background:linear-gradient(90deg,rgba(8,22,41,.84),rgba(8,22,41,.68))}
 }
@@ -428,6 +437,9 @@ select{appearance:none;padding-right:36px;background:var(--white) url("data:imag
   .cards4 li{padding:22px 20px 24px}
   .cards4.tick h3{margin-top:16px}
   .split .btn,.probs .btn{width:100%}
+  .sign{flex-wrap:wrap;gap:16px}
+  .sign img{flex-basis:100%;max-width:220px;margin-right:40%}
+  .sign p{flex:1}
   .steps-list details p{padding-left:0}
   .step-card{padding:18px 20px 24px}
 }
