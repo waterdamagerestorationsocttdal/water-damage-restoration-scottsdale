@@ -3,6 +3,7 @@ desc: Standing water in a Scottsdale home or business? How emergency water extra
 eyebrow: For standing water, right now
 lead: Water on the floor keeps moving until something removes it. We pump and vacuum it out, find where it travelled, and set up drying before it soaks further into walls and cabinets.
 hero: photo
+heroalt: Emergency water extraction in a flooded room: a technician in rubber boots pulls water out of soaked carpet with an extraction wand
 card: Pumps and wet vacuums pull out standing water fast.
 -- about: What emergency water extraction does
 Emergency water extraction is the removal of standing and soaked-in water with pumps, vacuums and weighted tools, done in the first hours after a leak or flood. It comes before drying, because a machine that lifts water as a liquid is far quicker than one that has to evaporate it.

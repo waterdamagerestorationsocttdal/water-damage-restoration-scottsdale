@@ -140,8 +140,11 @@ def image(page, slot, cls='', lazy=True):
 
 
 def hero_image(page):
-    own = (ROOT / f"assets/img/services/{page['slug']}-hero.webp").exists()
-    if page['hero'] == 'photo' and not own:
+    base = f"/assets/img/services/{page['slug']}-hero"
+    if (ROOT / f'{base[1:]}.webp').exists():
+        small = f' srcset="{base}-900.webp 900w, {base}.webp 1400w" sizes="100vw"' if (ROOT / f'{base[1:]}-900.webp').exists() else ''
+        return f'<img class="ph-art own" src="{base}.webp"{small} width="1400" height="781" alt="{html.escape(page["heroalt"])}" fetchpriority="high">'
+    if page['hero'] == 'photo':
         return f'<img class="ph-art" src="{HERO_PHOTO}-1600.webp" srcset="{HERO_PHOTO}-900.webp 900w, {HERO_PHOTO}-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="{HERO_ALT}" fetchpriority="high">'
     page['imgs']['hero'] = tuple(page['hero'].split(' :: ')) if ' :: ' in page['hero'] else ('plain tile', page['name'])
     return image(page, 'hero', ' class="ph-art"', lazy=False)
