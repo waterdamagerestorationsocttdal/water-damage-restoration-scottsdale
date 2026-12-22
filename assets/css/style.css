@@ -570,3 +570,4 @@ details[open]::details-content{block-size:auto}
   *,*::before,*::after{animation:none!important;transition-duration:.001ms!important}
   @view-transition{navigation:none}
 }
+.pick-row .btn{margin-top:24px}

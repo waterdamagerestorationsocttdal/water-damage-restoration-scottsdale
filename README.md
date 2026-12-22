@@ -35,7 +35,7 @@ Text lives in `_build/pages/*.txt`. Edit it, then run `python3 _build/build.py` 
 
 Header, footer, call bar and the CSS version come from the homepage, so run the build after changing any of those.
 
-All 17 pages are written, but only the keys in `LIVE` in `_build/build.py` are built and published. Links to the others are left out of page content until then. To release more, add their keys and run the build. `/services/` is built once all 17 are live. After that, point the homepage "Services overview" menu link to it. `python3 _build/build.py --all` builds everything for a local preview; do not commit that result.
+All 17 pages and the `/services/` hub are published. To hold a page back, set `LIVE` in `_build/build.py` to the keys that should be published; links to the others are then left out of page content, and the hub is not rebuilt.
 
 Do not link to other websites. Name a source in plain text instead. The build stops if a page text contains an outside link.
 
@@ -60,7 +60,7 @@ The "Common situations" rows describe typical jobs. They are not past customers.
 
 ## Later pages
 
-The site already links to the unpublished service pages and the cause, area, cost and main pages in the site structure. Those pages do not exist yet, so the links in the header, footer and homepage return 404 until they are built. Build each page at the URL used in `index.html`.
+The site already links to the cause, area, cost and main pages in the site structure. Those pages do not exist yet, so the links in the header, footer and homepage return 404 until they are built. Build each page at the URL used in `index.html`.
 
 ## Fonts
 
