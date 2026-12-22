@@ -2,7 +2,8 @@
 desc: Mold remediation in Scottsdale: containment, safe removal and fixing the moisture that caused it. Signs, steps, EPA guidance and typical cost ranges.
 eyebrow: Remove it, and the reason it grew
 lead: Painting over mold hides it for a few weeks. We contain the area, remove the affected material, clean what stays and deal with the moisture, because without water it has no way back.
-hero: plain concrete | moldpatch@66*2 suit@84*1.25 scrubber@52*1.1 :: Technician in protective gear removing mold behind containment
+hero: photo
+heroalt: Mold remediation in progress: a worker in a protective suit, mask and gloves scrapes mold off a damp wall
 card: Contain it, remove it, then fix the moisture behind it.
 -- about: What mold remediation really means
 Mold remediation is the controlled removal of mold growth and the material it has grown into, inside a sealed area so spores do not spread. It is not the same as making a home mold-free, which nobody can do, because spores are in all air. The aim is to bring the inside of your home back to normal.
