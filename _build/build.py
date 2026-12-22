@@ -114,7 +114,7 @@ def rich(text):
         if m[2] in BY_KEY and m[2] not in LIVE:
             return m[1]
         href = url(m[2])
-        if not re.match(r'https?:|tel:|/', href):
+        if not re.match(r'tel:|/(?!/)', href):
             raise SystemExit(f'Unknown link target: {m[2]}')
         return f'<a href="{html.escape(href)}">{m[1]}</a>'
     return re.sub(r'\[([^\]]+)\]\((\S+?)\)(?=\W|$)', link, esc(text))

@@ -37,7 +37,7 @@ img: plain tile+sewage | stormwindow@50*1.25 pump@32 sandbags@78 :: Muddy storm 
 -- problems: What gets worse while water stands | Each hour costs something specific.
 Wet drywall climbs :: Drywall pulls water upward like a paper towel. A shallow puddle can become a wet band well above the baseboard. > drying
 Clean water turns dirty :: Water from a supply line does not stay clean once it has sat on floors and in wall cavities. Later cleanup means more removal. > removal
-Mold gets its chance :: The [EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) advises drying wet materials within 24 to 48 hours to prevent mold growth. > mold
+Mold gets its chance :: The EPA advises drying wet materials within 24 to 48 hours to prevent mold growth. > mold
 Wood starts to move :: Hardwood cups and cabinet boxes swell. Some of that reverses with careful drying, and some never does. > rebuild
 -- proof: Before anyone unloads a pump | Three things to ask for on any extraction job, including ours.
 Photos before water is moved :: Your insurer will want to see the depth and spread. Take your own from the doorway, then ask for the technician’s set.
@@ -46,7 +46,7 @@ First moisture readings :: Without a starting number, nobody can show you later 
 -- faq: Emergency water extraction questions
 What should I do while I wait for water extraction? :: Shut off the main valve if the water is coming from plumbing. Stay out of water near outlets, cords or appliances. Lift what you can off the floor, put foil or plastic under furniture legs, and take photos before moving anything large.
 Can I remove the water with a shop vacuum? :: For a small, clean spill on hard flooring, yes, as long as the power is safe. A shop vacuum pulls little water out of carpet pad and none out of a wall, so check the baseboards and the next room before you call it finished.
-How much does water extraction cost in Scottsdale? :: [HomeGuide’s 2026 figures](https://www.homeguide.com/costs/water-damage-restoration-cost) put extraction and drying at $4 to $6 per square foot for clean water, $6 to $9 for gray water and $9 to $12 for sewage or flood water. Those are national ranges, not our prices. Area, depth and access move the number.
+How much does water extraction cost in Scottsdale? :: HomeGuide’s 2026 figures put extraction and drying at $4 to $6 per square foot for clean water, $6 to $9 for gray water and $9 to $12 for sewage or flood water. Those are national ranges, not our prices. Area, depth and access move the number.
 Will my carpet have to be thrown away? :: Not always. Carpet wet by clean water and extracted early can often be dried, usually over new pad. Carpet soaked by sewage or flood water should go.
 How long does extraction take? :: One or two rooms is often a matter of hours. Drying is the longer part and commonly runs several days, decided by meter readings.
 band: Water still on the floor?
@@ -147,7 +147,7 @@ Smells that return in summer :: Heat and monsoon humidity wake up moisture that 
 A dispute with your insurer :: Without a drying log, it is hard to show that later damage came from the same event. > mitigation
 -- proof: The drying log is the proof | Ask for these before you agree that a room is dry.
 Dry target and final readings :: Both numbers, for each material, on one page.
-A slab check :: For bare concrete, [the EPA](https://epa.gov/emergencies-iaq/flood-cleanup-protect-indoor-air-and-your-health) describes a simple test: tape clear plastic to the slab for about 16 hours and look for moisture beneath it.
+A slab check :: For bare concrete, the EPA describes a simple test: tape clear plastic to the slab for about 16 hours and look for moisture beneath it.
 Your own spot check :: Any inexpensive pin meter will do. The EPA’s guide for refinishing is a reading of 15 percent or less.
 -- faq: Structural drying questions
 How long does water damage drying take? :: A contained clean-water leak often dries in a few days. Hardwood, plaster and concrete take longer, and so does anything that sat wet for a while. Readings decide the finish, so be wary of a fixed number of days.
@@ -196,7 +196,7 @@ img: dry concrete | rack@28*1.2 dehu@72*1.5 :: Dehumidifier next to a storage ra
 -- problems: What damp air does to a house | Damage without a single puddle.
 Second-round moisture damage :: Doors swell and joints open in rooms the leak never reached. > drying
 Condensation on cold surfaces :: Vents and ducts sweat, and drips get mistaken for a new leak. > removal
-Mold in closets and corners :: Still, humid air behind clothes and boxes is enough. The [EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) treats moisture control as the key to mold control. > mold
+Mold in closets and corners :: Still, humid air behind clothes and boxes is enough. The EPA treats moisture control as the key to mold control. > mold
 Damaged belongings :: Paper curls, leather spots and musical instruments go out of tune. > contents
 -- proof: Check the charge as well as the air | Dehumidifiers are often billed by the day, so ask for these.
 How many units, and why :: Capacity should follow from room size and how much is wet. You are entitled to hear the reasoning.
@@ -254,8 +254,8 @@ Drying that turns into mold work :: A wet wall left for a week is a different an
 Two contractors blaming each other :: Without a written handover, the drying team and the repair team each point at the other. > rebuild
 -- proof: Paperwork that protects you | Mitigation is where most claims are won or lost.
 Read the authorization :: Know whether you are approving emergency work only or the whole job, and who pays if the insurer does not.
-Keep samples :: For flood claims, [FloodSmart](https://www.floodsmart.gov/document-damage-and-start-clean) advises keeping small pieces of damaged carpet, drywall or insulation for the adjuster, and saving every receipt.
-Check the license :: Arizona [generally requires a contractor license](https://roc.az.gov/license-classifications-page) when labor and materials pass $1,000 or a permit is needed. Ask for the number and look it up.
+Keep samples :: For flood claims, FloodSmart advises keeping small pieces of damaged carpet, drywall or insulation for the adjuster, and saving every receipt.
+Check the license :: Arizona generally requires a contractor license when labor and materials pass $1,000 or a permit is needed. Ask for the number and look it up.
 -- faq: Water damage mitigation questions
 What is the difference between mitigation and restoration? :: Mitigation stops the damage: extraction, removal, drying. Restoration is the whole journey back to normal, including repairs. Many companies quote them separately, so ask what is in the price.
 Should I call my insurance company first? :: If water is still spreading, deal with that first, then call. Take photos before anything moves. If the damage is small and close to your deductible, you may want to understand the repair cost before opening a claim.
@@ -273,7 +273,7 @@ hero: photo
 card: Cleanup and repair after monsoon runoff or wash water.
 -- about: Flood damage in a desert city
 Flood damage repair covers everything after ground water enters a building: pumping, mud removal, tear-out, cleaning, drying and rebuilding. It differs from a pipe leak in one important way. Water that has crossed the ground is treated as contaminated, so porous material it soaked is normally removed, not dried.
-Scottsdale floods quickly because hard desert soil sheds rain. Storms on October 30 and November 1, 2026 put water over [Hayden and Chaparral roads](https://www.azfamily.com/2026/11/02/floodwaters-blanket-roads-walkways-scottsdale-1-person-rescued/) and led to rescues near McCormick Parkway and Terravita. Homes near the Indian Bend Wash and the washes north of Pinnacle Peak know the pattern well. Damage from wind or a leaking roof is a separate job, covered under [storm damage restoration](storm).
+Scottsdale floods quickly because hard desert soil sheds rain. Storms on October 30 and November 1, 2026 put water over Hayden and Chaparral roads and led to rescues near McCormick Parkway and Terravita. Homes near the Indian Bend Wash and the washes north of Pinnacle Peak know the pattern well. Damage from wind or a leaking roof is a separate job, covered under [storm damage restoration](storm).
 checks: Mud and silt removed | Contaminated material out | Cleaned, then dried | Repairs after dry readings
 img: storm desert+sewage | house@48*.95 sandbags@84*.8 :: Scottsdale home during a monsoon storm with runoff at the door
 -- included: What flood repair involves | The order matters as much as the work.
@@ -302,18 +302,18 @@ Pool or patio overflow :: The pool overflows with rain and drains toward a slidi
 img: moistr tile+water | window@50*1.5 pump@26*1.1 :: Pump clearing water beside a patio door
 -- problems: What flood water leaves behind | Problems that show up after the water has gone.
 Contaminated porous material :: Carpet, pad, mattresses and wet insulation hold what the water carried. Cleaning the surface does not reach it. > biohazard
-Silt in the air system :: Do not run an air conditioner that flood water reached. The [EPA](https://epa.gov/emergencies-iaq/flood-cleanup-protect-indoor-air-and-your-health) advises professional cleaning first. > dehu
+Silt in the air system :: Do not run an air conditioner that flood water reached. The EPA advises professional cleaning first. > dehu
 Mold within days :: Warm rooms and soaked drywall are a fast combination in summer. > mold
 Family items at risk :: Photos, papers and textiles need attention in the first two days. > contents
 -- proof: What a flood claim asks for | Flood cover is separate from home insurance and has its own rules.
-Know which policy applies :: [Arizona’s insurance department](https://difi.az.gov/sites/default/files/FLOOD%20INSURANCE%20INFORMATION%20%282%29.pdf) says standard home policies exclude flood. New flood policies generally start 30 days after purchase.
-Photograph, then discard :: [FloodSmart](https://www.floodsmart.gov/document-damage-and-start-clean) advises photographing items before throwing them out, noting serial numbers and keeping small samples.
+Know which policy applies :: Arizona’s insurance department says standard home policies exclude flood. New flood policies generally start 30 days after purchase.
+Photograph, then discard :: FloodSmart advises photographing items before throwing them out, noting serial numbers and keeping small samples.
 Do not leave mold to grow :: Mold is generally not covered under a standard federal flood policy, so prompt cleanup protects the claim.
 -- faq: Flood damage repair questions
 Is monsoon flooding covered by home insurance in Arizona? :: Usually not when water enters at ground level. That is flood, and it needs a separate flood policy. Rain that comes in through a roof the wind has opened may be treated differently. Check your policy or ask your agent.
 What can be saved after a flood? :: Solid wood, metal, glass, tile and most hard plastics can usually be cleaned. Carpet, pad, mattresses, wet insulation and particleboard generally cannot when the water came from outside.
 How high should drywall be cut after a flood? :: Above the highest wet reading, not just above the visible line, because drywall wicks water upward. Cutting at a standard sheet height can make the repair neater.
-How much does flood cleanup cost in Scottsdale? :: [HomeGuide’s 2026 range](https://www.homeguide.com/costs/water-damage-restoration-cost) for removing and drying contaminated water is $9 to $12 per square foot, before rebuilding. That is a national figure, not our price. Depth, mud and how much must be rebuilt drive the total.
+How much does flood cleanup cost in Scottsdale? :: HomeGuide’s 2026 range for removing and drying contaminated water is $9 to $12 per square foot, before rebuilding. That is a national figure, not our price. Depth, mud and how much must be rebuilt drive the total.
 Where can I get sandbags in Scottsdale? :: The City of Scottsdale has offered them at sites including 7601 E. McKellips Road and 8417 E. Union Hills Drive. Call the city at [480-312-3111](tel:+14803123111) to confirm before you drive.
 band: Flood water in the house?
 related: storm sewage drying mold contents rebuild
@@ -361,7 +361,7 @@ Power surges and lost cooling :: With the air conditioner out in August, indoor 
 -- proof: Keep the storm on record | Wind claims depend on showing when and how it happened.
 Date and time :: Save weather alerts and take time-stamped photos the same day.
 Before and after the tarp :: Photograph the opening first. Once it is covered, nobody can see what the wind did.
-Take care with door-knockers :: Before signing, look the contractor up with the [Arizona Registrar of Contractors](https://azroc.gov/before-hire), and be wary of large deposits or offers to cover your deductible.
+Take care with door-knockers :: Before signing, look the contractor up with the Arizona Registrar of Contractors, and be wary of large deposits or offers to cover your deductible.
 -- faq: Storm damage questions
 Is wind damage covered by home insurance? :: Wind and rain that enters through a storm-made opening is commonly covered, subject to your deductible. Wear, old leaks and ground-level flooding commonly are not. Read your policy, since wording differs.
 What should I do right after a storm? :: Stay clear of downed lines. Put buckets under drips, move furniture and take photos. If a ceiling is bulging, leave the room. Do not climb on a wet roof.
