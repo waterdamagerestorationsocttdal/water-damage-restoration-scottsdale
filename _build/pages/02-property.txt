@@ -62,7 +62,7 @@ card: Whole-home help for houses, condos and second homes.
 Residential water damage restoration takes a home from the first leak to finished rooms: inspection, extraction, drying, cleaning and repair. The technical steps are the same as in any building. What changes is everything around them, such as where the dog goes, whether the children can sleep in their rooms and which bathroom still works.
 Scottsdale homes vary a lot. Ranch houses from the 1960s and 70s near Old Town have older pipes and decades of past repairs. Tile-roofed homes in the north have long plumbing runs under large slabs. Condos share walls and water. And many homes stand empty for part of the year, when a small leak has months to work.
 checks: One plan for the whole home | Clean rooms sealed from work areas | Condo and HOA situations | Help with claim documents
-img: plain wood | window@28 sofa@32*1.1 airmover@80*1.2 :: Living room kept usable while an air mover dries one wall
+img: plain wood | window@28 sofa@32*1.1 airmover@80*1.2 :: Technician checking a wet floor with a moisture meter beside opened walls, an air mover and a dehumidifier
 -- included: What homeowners get | Four things that make a hard week easier.
 A plan in plain words :: What is wet, what we will do, how long it is likely to take and how loud it will be.
 Rooms you can still use :: Work areas are sealed with plastic and a zipper door. Walkways are covered.
