@@ -18,6 +18,7 @@ ROOT = HERE.parent
 SITE = 'https://waterdamagerestorationinscottsdaleaz.com'
 BRAND = 'Water Damage Restoration Scottsdale'
 PHONE = '<a class="btn" href="tel:+18774923974">Call (877) 492-3974</a>'
+PHONE_LG = PHONE.replace('"btn"', '"btn btn-lg"')
 SIZES = {'about': (640, 800), 'process': (640, 760), 'case-1': (720, 640), 'case-2': (720, 640), 'case-3': (720, 640), 'hero': (1600, 900)}
 HERO_PHOTO = '/assets/img/hero-water-damage-restoration-scottsdale'
 HERO_ALT = 'Water damage cleanup in a flooded kitchen: a worker in yellow gloves mops standing water off the floor'
@@ -143,11 +144,11 @@ def hero_image(page):
     base = f"/assets/img/services/{page['slug']}-hero"
     if (ROOT / f'{base[1:]}.webp').exists():
         small = f' srcset="{base}-900.webp 900w, {base}.webp 1400w" sizes="100vw"' if (ROOT / f'{base[1:]}-900.webp').exists() else ''
-        return f'<img class="ph-art own" src="{base}.webp"{small} width="1400" height="781" alt="{html.escape(page["heroalt"])}" fetchpriority="high">'
+        return f'<img class="hero-art own" src="{base}.webp"{small} width="1400" height="781" alt="{html.escape(page["heroalt"])}" fetchpriority="high">'
     if page['hero'] == 'photo':
-        return f'<img class="ph-art" src="{HERO_PHOTO}-1600.webp" srcset="{HERO_PHOTO}-900.webp 900w, {HERO_PHOTO}-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="{HERO_ALT}" fetchpriority="high">'
+        return f'<img class="hero-art" src="{HERO_PHOTO}-1600.webp" srcset="{HERO_PHOTO}-900.webp 900w, {HERO_PHOTO}-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="{HERO_ALT}" fetchpriority="high">'
     page['imgs']['hero'] = tuple(page['hero'].split(' :: ')) if ' :: ' in page['hero'] else ('plain tile', page['name'])
-    return image(page, 'hero', ' class="ph-art"', lazy=False)
+    return image(page, 'hero', ' class="hero-art"', lazy=False)
 
 
 def shell():
@@ -168,14 +169,15 @@ def shell():
 HEAD_LINKS, TOP, END = shell()
 
 
-def form(selected):
+def form(selected, band):
     options = ''.join(f'<option{" selected" if p["key"] == selected else ""}>{esc(p["name"])}</option>' for p in PAGES)
-    return f'''<section class="section" id="request">
-  <div class="wrap request">
+    return f'''<section class="navy callband" id="request">
+  <div class="wrap">
     <div>
-      <p class="eyebrow">Request help</p>
-      <h2>Tell us what happened</h2>
-      <p>If water is still moving, call. It is faster. For anything else, send the details and we will get back to you.</p>
+      <h2>{esc(band)}</h2>
+      {PHONE_LG}
+      <h2 class="sub">Tell us what happened</h2>
+      <p class="say">If water is still moving, call. It is faster. For anything else, send the details and we will get back to you.</p>
       <dl class="contact">
         <div><dt>Phone</dt><dd><a href="tel:+18774923974">(877) 492-3974</a></dd></div>
         <div><dt>Email</dt><dd class="mail"><a href="mailto:waterdamagerestorationsocttdal@gmail.com">waterdamagerestorationsocttdal<wbr>@gmail.com</a></dd></div>
@@ -246,16 +248,21 @@ def hero(img, crumbs, eyebrow, h1, lead):
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><ol>{crumbs}</ol></nav>
     <p class="eyebrow">{esc(eyebrow)}</p>
-    <h1>{esc(h1)}</h1>
+    <h1>{words(h1)}</h1>
     <p class="lead">{rich(lead)}</p>
-    <div class="cta-row">{PHONE}<a class="btn btn-line" href="#request">Request help</a></div>
+    <div class="cta-row">{PHONE_LG}<a class="btn btn-lg btn-line" href="#request">Request help</a></div>
   </div>
 </section>'''
 
 
+def words(text):
+    """Wraps each word of the main heading so it can rise into place."""
+    return ' '.join(f'<span class="w"><span style="--i:{i}">{esc(w)}</span></span>' for i, w in enumerate(text.split()))
+
+
 def intro(eyebrow, sec):
     sub = f'<p>{rich(sec["sub"])}</p>' if sec['sub'] else ''
-    return f'<div class="intro mid"><p class="eyebrow">{eyebrow}</p><h2>{esc(sec["title"])}</h2>{sub}</div>'
+    return f'<div class="intro"><p class="eyebrow">{eyebrow}</p><h2>{esc(sec["title"])}</h2>{sub}</div>'
 
 
 def cards(items, cls=''):
@@ -287,7 +294,7 @@ def service_page(p):
     get = pro['items'][0]
     main = f'''{hero(hero_image(p), f'<li><a href="/">Home</a></li><li><a href="{HUB}">Services</a></li><li aria-current="page">{esc(name)}</li>', p['eyebrow'], f'{name} in Scottsdale, AZ', p['lead'])}
 
-<section class="section">
+<section class="section paper">
   <div class="wrap split">
     <div class="shot">{image(p, 'about')}</div>
     <div>
@@ -301,35 +308,35 @@ def service_page(p):
   </div>
 </section>
 
-<section class="section tint">
+<section class="section ice">
   <div class="wrap">
     {intro("What’s included", inc)}
     {cards(inc['items'], ' tick')}
   </div>
 </section>
 
-<section class="section">
+<section class="section frost">
   <div class="wrap proc">
+    <div class="proc-media"><div class="shot">
+      {image(p, 'process')}
+      <div class="step-card" aria-hidden="true"><small>Step 1 of 5: you get</small><strong>{esc(get[2])}</strong><i style="width:20%"></i></div>
+    </div></div>
     <div>
       <p class="eyebrow">How it works</p>
       <h2>{esc(pro['title'])}</h2>
       <div class="qa steps-list">{steps}</div>
     </div>
-    <div class="proc-art">
-      {image(p, 'process')}
-      <div class="step-card" aria-hidden="true"><small>Step 1 of 5: you get</small><strong>{esc(get[2])}</strong><i style="width:20%"></i></div>
-    </div>
   </div>
 </section>
 
-<section class="section tint">
+<section class="section paper">
   <div class="wrap">
     {intro('Tools and methods', tools)}
     {cards(tools['items'])}
   </div>
 </section>
 
-<section class="section">
+<section class="section ice">
   <div class="wrap">
     {intro('Common situations', cases)}
     {rows}
@@ -348,14 +355,14 @@ def service_page(p):
   </div>
 </section>
 
-<section class="section">
+<section class="section frost">
   <div class="wrap">
     {intro('Proof you can check', proof)}
     <ul class="proof">{proofs}</ul>
   </div>
 </section>
 
-<section class="section tint">
+<section class="section paper">
   <div class="wrap faq">
     <div>
       <p class="eyebrow">Good questions</p>
@@ -367,21 +374,14 @@ def service_page(p):
   </div>
 </section>
 
-<section class="section">
+<section class="section ice">
   <div class="wrap">
-    <div class="intro mid"><p class="eyebrow">More services</p><h2>Related services in Scottsdale</h2><p>Part of our <a href="/">water damage restoration in Scottsdale</a>. See <a href="{HUB}">all services</a>.</p></div>
+    <div class="intro"><p class="eyebrow">More services</p><h2>Related services in Scottsdale</h2><p>Part of our <a href="/">water damage restoration in Scottsdale</a>. See <a href="{HUB}">all services</a>.</p></div>
     {related(p['related'])}
   </div>
 </section>
 
-<section class="band" aria-label="Call now">
-  <div class="wrap">
-    <h2>{esc(p['band'])}</h2>
-    <a class="btn btn-navy" href="tel:+18774923974">Call (877) 492-3974</a>
-  </div>
-</section>
-
-{form(p['key'])}'''
+{form(p['key'], p['band'])}'''
     graph = [
         {'@type': 'Service', '@id': f'{SITE}/{slug}/#service', 'name': f'{name} in Scottsdale, AZ', 'serviceType': name, 'description': p['desc'], 'url': f'{SITE}/{slug}/',
          'areaServed': {'@type': 'City', 'name': 'Scottsdale', 'containedInPlace': {'@type': 'State', 'name': 'Arizona'}},
@@ -395,36 +395,29 @@ def service_page(p):
 
 
 def hub():
-    photo = f'<img class="ph-art" src="{HERO_PHOTO}-1600.webp" srcset="{HERO_PHOTO}-900.webp 900w, {HERO_PHOTO}-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="{HERO_ALT}" fetchpriority="high">'
+    photo = f'<img class="hero-art" src="{HERO_PHOTO}-1600.webp" srcset="{HERO_PHOTO}-900.webp 900w, {HERO_PHOTO}-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="{HERO_ALT}" fetchpriority="high">'
     groups = ''.join(f'<div class="group"><div><h2>{t}</h2><p>{s}</p></div>{related(k.split())}</div>' for t, s, k in GROUPS)
     assert sorted(k for g in GROUPS for k in g[2].split()) == sorted(BY_KEY)
     rows = ''.join(f'<tr><th scope="row">{esc(s)}</th><td><a href="{url(k)}">{esc(BY_KEY[k]["name"])}</a></td></tr>' for s, k in SYMPTOMS)
     main = f'''{hero(photo, '<li><a href="/">Home</a></li><li aria-current="page">Services</li>', 'All 17 services', 'Water Damage Restoration Services in Scottsdale, AZ', 'From the first pump to the last coat of paint. Find your situation below, or call and describe it, and we will point you to the right starting place.')}
 
-<section class="section tint">
-  <div class="wrap cost">
+<section class="section ice">
+  <div class="wrap split pick-row">
     <div>
       <p class="eyebrow">Start here</p>
       <h2>Which service do you need?</h2>
       <p>Most jobs use two or three services in a row. Pick the line that sounds most like your day.</p>
       {PHONE}
     </div>
-    <table class="pick"><thead><tr><th scope="col">What you see</th><th scope="col">Start with</th></tr></thead><tbody>{rows}</tbody></table>
+    <div class="table-wrap"><table class="pick"><thead><tr><th scope="col">What you see</th><th scope="col">Start with</th></tr></thead><tbody>{rows}</tbody></table></div>
   </div>
 </section>
 
-<section class="section">
+<section class="section frost">
   <div class="wrap">{groups}</div>
 </section>
 
-<section class="band" aria-label="Call now">
-  <div class="wrap">
-    <h2>Not sure where to start?</h2>
-    <a class="btn btn-navy" href="tel:+18774923974">Call (877) 492-3974</a>
-  </div>
-</section>
-
-{form(None)}'''
+{form(None, 'Not sure where to start?')}'''
     graph = [
         {'@type': 'CollectionPage', '@id': f'{SITE}/services/#page', 'name': 'Water damage restoration services in Scottsdale, AZ', 'url': f'{SITE}/services/', 'about': {'@id': f'{SITE}/#business'}},
         crumbs_schema('services', [('Home', '/'), ('Services', '/services/')]),
