@@ -149,12 +149,11 @@ if (!calm) {
   });
 }
 
-// One scroll loop drives the header, progress line, parallax and step rails.
+// One scroll loop drives the header, progress line, hero drift and step rails.
 const progress = document.querySelector('.progress i');
 const heroSection = document.querySelector('.hero, .page-hero');
 const heroArt = heroSection?.querySelector('.hero-art');
 const heroCopy = heroSection?.querySelector('.wrap');
-const parallax = [...document.querySelectorAll('[data-parallax]')];
 const scrubs = [...document.querySelectorAll('.scrub')].map((el) => [el, [...el.querySelectorAll('.w')]]);
 const railList = document.querySelector('.probs ol');
 const railRows = railList ? [...railList.children] : [];
@@ -183,11 +182,6 @@ function onScroll() {
     heroCopy.style.transform = `translateY(${t * -60}px)`;
     heroCopy.style.opacity = 1 - t * 0.85;
   }
-  parallax.forEach((el) => {
-    const box = el.parentElement.getBoundingClientRect();
-    if (box.bottom < 0 || box.top > vh) return;
-    el.style.transform = `translateY(${-10 * clamp((vh - box.top) / (vh + box.height), 0, 1)}%)`;
-  });
   scrubs.forEach(([el, words]) => {
     const t = clamp((vh * 0.9 - el.getBoundingClientRect().top) / (vh * 0.42), 0, 1);
     words.forEach((word, i) => word.classList.toggle('lit', i < t * words.length));
@@ -260,18 +254,6 @@ document.querySelectorAll('.ba').forEach((ba) => {
     requestAnimationFrame(move);
   }, { threshold: 0.6 }).observe(ba);
 });
-
-// Moving place names slow down under the mouse and can be paused.
-const marquee = document.querySelector('.marquee');
-if (marquee) {
-  const speed = (rate) => marquee.getAnimations({ subtree: true }).forEach((a) => a.updatePlaybackRate(rate));
-  marquee.addEventListener('mouseenter', () => speed(0.2));
-  marquee.addEventListener('mouseleave', () => speed(1));
-  document.querySelector('.pause').addEventListener('click', (e) => {
-    const off = marquee.classList.toggle('off');
-    e.currentTarget.setAttribute('aria-pressed', String(off));
-  });
-}
 
 // The phone call bar steps aside while another call button is on screen.
 const callbar = document.querySelector('.callbar');
