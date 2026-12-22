@@ -84,7 +84,7 @@ def parse(path):
 PAGES = [p for f in sorted((HERE / 'pages').glob('*.txt')) for p in parse(f)]
 BY_KEY = {p['key']: p for p in PAGES}
 # Published pages. Add keys here to release more. The services hub goes out once every page is listed.
-LIVE = {'extraction', 'mitigation'}
+LIVE = {'extraction', 'mitigation', 'residential'}
 if '--all' in sys.argv:  # local preview of everything, never commit the result
     LIVE = set(BY_KEY)
 HUB = '/services/' if LIVE == set(BY_KEY) else '/#services'
