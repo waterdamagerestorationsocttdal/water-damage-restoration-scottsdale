@@ -57,12 +57,13 @@ desc: Water removal in Scottsdale for soaked carpet, tile, cabinets and wall cav
 eyebrow: Every wet material, not just the puddle
 lead: The visible water is the easy part. We remove what has soaked into flooring, cabinets, insulation and wall cavities, and we tell you honestly which materials are worth saving.
 hero: photo
+heroalt: Water spraying from a burst fitting on a row of grey pipes
 card: Water taken out of carpet, cabinets and wall cavities.
 -- about: Water removal goes further than the surface
 Water removal means getting water out of the building in whatever form it has taken: pooled on a floor, held in carpet pad, trapped under tile or sitting inside a wall. Each needs a different method, and the choice depends on two things: what the water touched and how clean it was.
 If you have inches of water and it is still rising, start with [emergency water extraction](extraction). This page is for the wider problem: a leak found late, a soaked cabinet run, or a room that was mopped and still smells damp a week later.
 checks: Clean, gray and contaminated water | Carpet, tile, wood and drywall | Under-cabinet water | Save or replace, explained
-img: moistr tile | cabinets@50*1.2 meter@20*1.1 puddle@60 :: Moisture meter next to kitchen cabinets with water beneath them
+img: moistr tile | cabinets@50*1.2 meter@20*1.1 puddle@60 :: Standing water on a tile floor below peeling, water-damaged wallpaper
 -- included: What we remove, and from where | Water behaves differently in every material it reaches.
 Water under flooring :: Tile looks sealed but its grout and edges are not. Vinyl and laminate trap water beneath them, so a section often has to lift.
 Water in cabinets :: Toe-kicks hide a shallow, dark space where water sits for weeks. We open it, clear it and get air moving through.
@@ -116,7 +117,7 @@ card: Air movers and dehumidifiers dry framing, drywall and slab.
 Structural drying is the controlled drying of the parts that hold a building together: studs, sill plates, subfloor, drywall and concrete. Air movers sweep damp air off wet surfaces, dehumidifiers take that moisture out of the room, and daily readings show whether the wood and concrete are actually giving up water.
 People assume the desert does this for free. It helps less than you would think. A wall cavity has almost no airflow, so it stays damp whatever the weather outside. During monsoon season the outdoor air is humid as well, and opening windows can add moisture instead of removing it.
 checks: Wood, drywall and concrete | Readings taken daily | Hardwood and slab included | Written dry target
-img: moist wood | window@74 airmover@28*1.6 dehu@72*1.4 :: Air mover and dehumidifier drying a wet wall
+img: moist wood | window@74 airmover@28*1.6 dehu@72*1.4 :: Air movers drying a hallway floor after a water loss
 -- included: What a drying plan includes | A plan is more than a row of fans.
 A dry target :: We measure the same material in an unaffected part of your home. That number, not a guess, is what the wet area has to reach.
 Equipment placement :: Air movers are angled along walls so air stays against the surface. Too few leaves wet corners, and too many just adds to the bill.
@@ -164,6 +165,7 @@ desc: Dehumidification services in Scottsdale after leaks, floods and monsoon hu
 eyebrow: Taking water out of the air
 lead: Once standing water is gone, the rest has to leave as vapor. Commercial dehumidifiers catch it before it settles into drywall, wood, closets and furniture that never got wet.
 hero: photo
+heroalt: Dehumidification in a basement: a blue dehumidifier and a red air mover on a bare concrete floor
 card: Commercial units that pull water vapor out of the room.
 -- about: Why drying stalls without dehumidification
 Dehumidification removes water vapor from indoor air. After a leak, everything wet starts evaporating, and the room’s humidity climbs. Once the air is loaded, evaporation slows to almost nothing, and moisture begins settling on cool, dry things nearby: the back of a wardrobe, a closet wall, the next room.
@@ -350,7 +352,7 @@ Thermal camera :: Scans a ceiling quickly for cool, damp insulation that has not
 Extension meter :: Reads high ceilings and vaulted areas without cutting inspection holes.
 -- cases: Common monsoon-season calls | Typical examples from this climate, not past customer jobs.
 Ponding on a flat roof :: A scupper clogs with dust and palm debris. Water stands and finds an old seam. :: The drain is cleared, the area covered and the ceiling below opened where insulation is soaked. The roof seam needs a roofer before repairs begin.
-img: plain tile | stain@46*1.4 vent@88 boxes@28 :: Brown ceiling stain under a ponding flat roof
+img: plain tile | stain@46*1.4 vent@88 boxes@28 :: Rusty brown water stain along the corner of a white ceiling and wall
 A mesquite branch through the patio :: Wind drops a limb across the roof edge and a window. :: Tree removal, board-up and glass come first. Rain blown inside usually wets the wall below the window and the floor beside it.
 img: storm desert | house@60 tree@38*1.1 :: Fallen branch against a house after a windstorm
 Dust storm, then rain :: Fine dust blows in under doors and vents, and rain follows. :: Dust is vacuumed with HEPA filtration before anything is wiped, because wet dust becomes mud in carpet and tile joints.

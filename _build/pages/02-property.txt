@@ -3,12 +3,13 @@ desc: Basement water damage repair in Scottsdale homes: window wells, wall seepa
 eyebrow: For the homes that have one
 lead: Basements are uncommon here, and that is part of the problem: few people know what a wet one needs. We remove the water, find how it got in, dry the walls and repair the finished space.
 hero: photo
+heroalt: Basement after a water loss: the bottom of the drywall is cut away along the wall and the concrete floor is bare beside the stairs
 card: Window wells, sump failures and wet finished basements.
 -- about: Why basement water is different in Scottsdale
 Basement water damage repair means pumping out water, drying below-grade walls and floor, and rebuilding what was finished. Water below ground has nowhere to drain, humid air sinks and stays, and concrete walls hold moisture for a long time.
 Most Arizona homes have no basement. Footings here can be shallow, and caliche, a cement-like soil layer, makes digging slow and costly. The ones we do have are often in newer custom homes and are finished as theaters, gyms, guest suites or wine rooms. The same hard soil that made the hole difficult to dig also drains poorly, so storm water can collect against the walls.
 checks: Pump-out and drying | Window wells and drains checked | Finished walls and floors | Concrete dried before rebuild
-img: plain concrete+water | stairs@66*1.1 pump@24*1.2 :: Pump removing water from a basement beside the stairs
+img: plain concrete+water | stairs@66*1.1 pump@24*1.2 :: Dehumidifier and air movers running on the concrete floor of an unfinished basement
 -- included: What basement repair includes | Four parts, whichever way the water came in.
 Pump-out :: Water is lowered steadily and sent well away from the foundation, so it does not simply come back.
 Entry point :: Window well, wall crack, door at the bottom of outside steps, sump, or a pipe upstairs. Each one leaves a different trail.
@@ -20,7 +21,7 @@ Lower the water :: Pumps run in the deepest area. If the ground outside is satur
 Open finished walls :: Drywall over furring strips hides wet concrete. We open the bottom section where readings are high. :: Air behind the finish
 Dry walls and slab :: Dehumidifiers run on a continuous drain while concrete is measured over several days. :: Steady readings, not one good day
 Fix, then finish :: The way in is repaired or handed to the right trade first. Then come drywall, flooring and trim. :: A finish that lasts
-img: studs concrete | dehu@30*1.6 stairs@80*.8 :: Dehumidifier drying opened basement walls
+img: studs concrete | dehu@30*1.6 stairs@80*.8 :: Basement drying after a water loss, with a dehumidifier, air movers and the lower drywall removed
 -- tools: Below-grade equipment
 Submersible pump with long hose :: Lifts water up a full story and out to a safe point in the yard or street drain where allowed.
 Desiccant dehumidifier :: Keeps working in cool basements where ordinary units ice up or slow down.
@@ -116,7 +117,7 @@ card: Drying for offices, shops, restaurants and HOA buildings.
 Commercial water damage restoration covers extraction, drying, cleaning and repair in buildings where people work, shop, eat or stay. The physics are the same as at home, but there are more people to answer to: tenants, landlord, property manager, insurer, sometimes the health department.
 Scottsdale adds its own calendar. Hotels, restaurants and galleries around Old Town earn much of their year between January and April, with spring training and the Phoenix Open drawing crowds. A leak in February is a different emergency from the same leak in August, and the plan should reflect that.
 checks: Night and weekend phases | Areas kept open where safe | Tenant and landlord records | Large open spaces and multi-floor leaks
-img: plain carpet | desk@50*1.25 airmover@16*1.1 dehu@88*1.1 :: Drying equipment around office desks after a leak
+img: plain carpet | desk@50*1.25 airmover@16*1.1 dehu@88*1.1 :: Air movers drying the carpet in an office break room
 -- included: Built around keeping you open | Same technical care, different priorities.
 A phased plan :: The rooms that earn money come first. Work moves through the building in stages, with clear dates.
 Separation from the public :: Barriers, signs and filtered air keep customers and staff away from the work.
@@ -194,7 +195,7 @@ img: tiled tile | toilet@50*1.7 dirtypuddle@46*1.3 :: Toilet overflow on a bathr
 Main line blockage :: Every drain gurgles, then the lowest shower fills with dark water. :: Several rooms may be involved. A plumber clears or repairs the line, and cleanup starts at the lowest fixture and works outward.
 img: tiled tile+sewage | floordrain@50*1.5^88 pump@76*1.2 :: Dark water rising from a shower drain during a main line blockage
 Roots in an old lateral :: An older home has slow drains for months, then a backup on a holiday weekend. :: Cleanup solves today. A camera inspection of the line solves the next one, so ask for the video.
-img: sky desert | house@42 tree@84*.5 floordrain@72*1.3^90 :: Older home with tree roots near its sewer line
+img: sky desert | house@42 tree@84*.5 floordrain@72*1.3^90 :: Two people digging around a sewer pipe beside a brick wall
 -- problems: What sewage does if it is left | The risk grows quietly.
 Germs in porous material :: Carpet pad and drywall cannot be disinfected all the way through. > biohazard
 Odor that returns with heat :: Residue under a vanity or toilet flange smells again each summer. > dehu
