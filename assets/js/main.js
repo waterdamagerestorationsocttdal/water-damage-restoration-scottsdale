@@ -266,6 +266,9 @@ const formWatch = new IntersectionObserver((entries) => {
 }, { rootMargin: '-30% 0px -20% 0px' });
 document.querySelectorAll('.js-form').forEach((form) => formWatch.observe(form));
 
+// The site can run without a phone number. Then no message asks the visitor to call.
+const canCall = Boolean(callbar.querySelector('[href^="tel:"]'));
+
 document.querySelectorAll('.js-form').forEach((form) => {
   const status = form.querySelector('.form-status');
   const button = form.querySelector('button');
@@ -293,9 +296,9 @@ document.querySelectorAll('.js-form').forEach((form) => {
       const result = await res.json();
       if (!res.ok || String(result.success) !== 'true') throw new Error(result.message || res.status);
       form.reset();
-      say('Request sent. If water is still running, please call as well.', true);
+      say(canCall ? 'Request sent. If water is still running, please call as well.' : 'Request sent. We will get back to you.', true);
     } catch {
-      say('Your request did not go through. Please call instead.');
+      say(`Your request did not go through. Please ${canCall ? 'call' : 'email us'} instead.`);
     } finally {
       button.disabled = false;
     }

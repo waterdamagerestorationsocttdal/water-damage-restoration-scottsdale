@@ -67,6 +67,9 @@ main p a,main dd a{text-decoration-color:var(--accent);text-decoration-thickness
 .btn-lg{min-height:68px;font-size:clamp(18px,1.9vw,23px);padding:16px 32px}
 .btn-lg[href^="tel:"]{padding-left:15px}
 .btn-lg[href^="tel:"]::before{width:42px;height:42px;background-size:20px}
+/* No phone number set: its places stay blank but keep their room. */
+[data-phone]:empty,.contact div:has([data-phone]:empty){visibility:hidden}
+.cta-row [data-phone]:empty{order:1}
 .btn-line{border:2px solid rgba(246,249,252,.7);background:rgba(8,22,41,.35);color:var(--paper);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 .btn-line:hover{border-color:var(--paper);background:rgba(8,22,41,.6);box-shadow:none}
 .btn-white{background:var(--paper)}
@@ -500,6 +503,8 @@ details[open]::details-content{block-size:auto}
   .callbar{position:fixed;inset:auto 12px max(12px,env(safe-area-inset-bottom));z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:8px;transition:transform .5s var(--out),opacity .3s,visibility 0s}
   .callbar .btn{min-height:58px;padding:7px 16px;font-size:16px;box-shadow:0 16px 40px -14px rgba(8,22,41,.55)}
   .callbar .btn[href^="tel:"]{padding-left:8px}
+  .callbar:has([data-phone]:empty){grid-template-columns:1fr}
+  .callbar [data-phone]:empty{display:none}
   .callbar.away{transform:translateY(140%);opacity:0;visibility:hidden;transition:transform .5s var(--out),opacity .3s,visibility 0s .5s}
   .footer{padding-bottom:128px}
 }

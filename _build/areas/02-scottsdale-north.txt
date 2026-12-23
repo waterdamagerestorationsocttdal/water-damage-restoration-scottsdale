@@ -1,6 +1,6 @@
 === dcranch | water-damage-restoration-dc-ranch | DC Ranch
 title: Water Damage Restoration DC Ranch, Scottsdale, AZ | 24/7
-desc: Water damage restoration in DC Ranch, 85255. Help with indoor leaks, tile roofs and storm water in the Reata Wash floodplain, 24/7. Call (877) 492-3974.
+desc: Water damage restoration in DC Ranch, 85255. Help with indoor leaks, tile roofs and storm water in the Reata Wash floodplain, 24/7.{{ Call {phone}.||}}
 eyebrow: ZIP 85255, open 24/7
 lead: Water damage restoration in DC Ranch covers two different problems. More than 2,000 structures here sit in a mapped floodplain, yet most leaks still start indoors. We handle both, from a failed water heater to storm water at the garage door.
 photos: residential mitigation/about drying/process removal/case-1 extraction/case-2 mold/case-3
@@ -50,7 +50,7 @@ related: grayhawk north troon gainey fountain mccormick
 
 === grayhawk | water-damage-restoration-grayhawk | Grayhawk
 title: Water Damage Restoration Grayhawk, Scottsdale, AZ | 24/7
-desc: Water damage restoration in Grayhawk, 85255. Condo leaks, aging roof underlayment, old water heaters and AC drain overflow, 24/7. Call (877) 492-3974.
+desc: Water damage restoration in Grayhawk, 85255. Condo leaks, aging roof underlayment, old water heaters and AC drain overflow, 24/7.{{ Call {phone}.||}}
 eyebrow: ZIP 85255, open 24/7
 lead: Water damage restoration in Grayhawk is often about age, as original parts give out together: water heaters, supply valves and the layer under the roof tile. We dry the damage and help you see what is next.
 photos: mitigation drying/about commercial/process storm/case-1 drying/case-3 extraction/case-1
@@ -100,7 +100,7 @@ related: dcranch north troon gainey phoenix mccormick
 
 === troon | water-damage-restoration-troon-north | Troon North
 title: Water Damage Restoration Troon North, Scottsdale, AZ | 24/7
-desc: Water damage restoration in Troon North, 85262. Leaks in seasonal homes, desert washes and access for absent owners, handled 24/7. Call (877) 492-3974.
+desc: Water damage restoration in Troon North, 85262. Leaks in seasonal homes, desert washes and access for absent owners, handled 24/7.{{ Call {phone}.||}}
 eyebrow: ZIP 85262, open 24/7
 lead: Water damage restoration in Troon North is hardest when nobody was home to see the leak. We help owners who are here, and owners who are three states away, get the water out and the house dry.
 photos: moldinsp extraction/about moldinsp/process dehu/case-1 contents/case-2 mitigation/case-1
@@ -150,7 +150,7 @@ related: north dcranch grayhawk fountain paradise gainey
 
 === north | water-damage-restoration-north-scottsdale | North Scottsdale
 title: Water Damage Restoration North Scottsdale, AZ | Open 24/7
-desc: Water damage restoration in North Scottsdale: 85254, 85255, 85259, 85260, 85262 and 85266. Flood, leak and mold help, day or night. Call (877) 492-3974.
+desc: Water damage restoration in North Scottsdale: 85254, 85255, 85259, 85260, 85262 and 85266. Flood, leak and mold help, day or night.{{ Call {phone}.||}}
 eyebrow: Six ZIP codes, open 24/7
 lead: Water damage restoration in North Scottsdale changes from the shops around the 101 to the open desert past Dynamite. Water behaves differently in each part, so we start with where you are and what the ground does around you.
 photos: flood flood/about flood/process flood/case-1 storm/case-2 residential/case-3

@@ -1,20 +1,20 @@
 === contact | contact-us | Contact
 title: Contact Water Damage Restoration Scottsdale, AZ | Open 24/7
-desc: Contact water damage restoration in Scottsdale, AZ, open 24 hours. Call (877) 492-3974, email or send the form for a free inspection and same-day service.
+desc: Contact water damage restoration in Scottsdale, AZ, open 24 hours. {{Call {phone}, email||Email}} or send the form for a free inspection and same-day service.
 eyebrow: Open 24 hours, 7 days a week
-lead: Contact water damage restoration in Scottsdale by phone, form or email, day or night. If water is still running, call. For a stain, a smell or a question, the form works well.
+lead: Contact water damage restoration in Scottsdale by {{phone, ||}}form or email, day or night.{{ If water is still running, call. For a stain, a smell or a question, the form works well.||}}
 hero: residential
 photo: mitigation/process
 band: Reach us any hour
 related: extraction removal drying mold sewage flood
--- ways: Call, form or email? | All three reach us. Pick by how urgent it is.
-Water is running or standing on the floor :: Call, and shut off the water if you can
-A ceiling is sagging or dripping :: Call, and keep everyone out of the room
-A toilet or drain has backed up :: Call, and stop using water in the house
-There is a stain, a musty smell or a soft wall :: Form or phone
+-- ways: {{Call, form or email? | All three reach us.||Form or email? | Both reach us.}} Pick by how urgent it is.
+Water is running or standing on the floor :: {{Call||Form}}, and shut off the water if you can
+A ceiling is sagging or dripping :: {{Call||Form}}, and keep everyone out of the room
+A toilet or drain has backed up :: {{Call||Form}}, and stop using water in the house
+There is a stain, a musty smell or a soft wall :: Form{{ or phone||}}
 You have photos, an adjuster’s report or another quote :: Email, with your phone number and ZIP code
-You manage several units or a business :: Call for a leak, email for planned work
--- ready: Have these four things ready | You can call without them. They only make the first conversation shorter.
+You manage several units or a business :: {{Call||Form}} for a leak, email for planned work
+-- ready: Have these four things ready | You can {{call||write}} without them. They only make the first conversation shorter.
 Address and ZIP code :: Add the gate code, unit number or HOA contact if there is one.
 Where the water came from :: A pipe, an appliance, the roof, a drain or outside. If you do not know, say so.
 When it started :: And whether it has stopped. A guess is fine.
@@ -33,9 +33,9 @@ A pipe you cannot shut off :: Call a plumber to stop it, then call us the same d
 Your insurer :: Call before you throw anything away, and ask what proof it needs. More on [insurance](/#insurance).
 Your landlord or HOA :: If you rent or share walls, tell them early. The owner or manager usually has to approve work on the building.
 -- faq: Questions about getting in touch
-What number do I call for water damage in Scottsdale? :: Call [(877) 492-3974](tel:+18774923974). The line is toll-free and open 24 hours, 7 days a week, for homes and businesses.
+{{What number do I call for water damage in Scottsdale? :: Call [{phone}](phone). The line is open 24 hours, 7 days a week, for homes and businesses.||}}
 Does it cost anything to call or book an inspection? :: No. The call and the inspection are both free, and neither one commits you to the work. You see the price in writing first. For typical figures, see [water damage restoration cost](/water-damage-restoration-cost-scottsdale/).
-Can I use the form for an emergency? :: Please call instead. A form has to be read before anyone can answer it, and running water does not wait. If you already sent one, call as well.
+Can I use the form for an emergency? :: {{Please call instead. A form has to be read before anyone can answer it, and running water does not wait. If you already sent one, call as well.||Yes. Say in the form that water is still running, and shut it off if you can. If anyone is in danger, call [911](tel:911) first.}}
 Can I send photos of the damage? :: Yes, by email to [waterdamagerestorationsocttdal@gmail.com](mailto:waterdamagerestorationsocttdal@gmail.com). Send one wide shot of each wet room and a close one of the source, with your name, phone number and ZIP code.
-Where are you located? :: We serve Scottsdale, AZ and nearby areas, and the work happens at your property, so there is no need to come to us. Not sure if you are inside our area? Check the [areas we serve](/areas-we-serve/) or call with your ZIP code.
+Where are you located? :: We serve Scottsdale, AZ and nearby areas, and the work happens at your property, so there is no need to come to us. Not sure if you are inside our area? Check the [areas we serve](/areas-we-serve/) or {{call with||send us}} your ZIP code.
 Can I contact you about a home I am not in? :: Yes. Many Scottsdale homes sit empty for part of the year. We need the owner’s approval and someone who can open the door, such as a neighbor, a property manager or the HOA.

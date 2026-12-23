@@ -1,6 +1,6 @@
 === south | water-damage-restoration-south-scottsdale | South Scottsdale
 title: Water Damage Restoration South Scottsdale, AZ 85257 | 24/7
-desc: Water damage restoration in South Scottsdale, 85257. Old drains, worn pipes and slab leaks in 1950s to 70s homes. Free inspection. Call (877) 492-3974.
+desc: Water damage restoration in South Scottsdale, 85257. Old drains, worn pipes and slab leaks in 1950s to 70s homes. Free inspection.{{ Call {phone}.||}}
 place: South Scottsdale, AZ 85257
 eyebrow: ZIP 85257, open 24/7
 lead: Water damage restoration in South Scottsdale often leads back to an original drain, since nearly half the homes in 85257 were built before 1970. If water is coming up, down or through a wall, call now. We extract it, dry the house and repair the damage.
@@ -58,7 +58,7 @@ related: oldtown central tempe talkingstick mccormick phoenix
 
 === central | water-damage-restoration-central-scottsdale | Central Scottsdale
 title: Water Damage Restoration Central Scottsdale, AZ 85250 | 24/7
-desc: Water damage restoration in Central Scottsdale, 85250. Patio home leaks, HOA questions, greenbelt flooding, 24/7. Free inspection. Call (877) 492-3974.
+desc: Water damage restoration in Central Scottsdale, 85250. Patio home leaks, HOA questions, greenbelt flooding, 24/7. Free inspection.{{ Call {phone}.||}}
 place: Central Scottsdale, AZ 85250
 eyebrow: ZIP 85250, open 24/7
 lead: Water damage restoration in Central Scottsdale often involves a neighbor, because a third of the homes in 85250 share a wall. Indian Bend Wash runs past many of the rest. Call for a free inspection. We will find the water, dry it and sort out the paperwork with you.
@@ -116,7 +116,7 @@ related: mccormick oldtown gainey paradise south talkingstick
 
 === talkingstick | water-damage-restoration-talking-stick | Talking Stick
 title: Water Damage Restoration Talking Stick, AZ 85256 | 24/7
-desc: Water damage restoration near Talking Stick, AZ 85256, for hotels, restaurants, offices, shops and homes along the Loop 101, 24/7. Call (877) 492-3974.
+desc: Water damage restoration near Talking Stick, AZ 85256, for hotels, restaurants, offices, shops and homes along the Loop 101, 24/7.{{ Call {phone}.||}}
 place: Talking Stick, AZ 85256
 eyebrow: ZIP 85256, call 24/7
 lead: Water damage restoration near Talking Stick is a race to reopen, because a wet hotel corridor, office suite or dining room costs you more every hour. Call with your address in 85256, and we will confirm coverage and access rules first, then plan the drying around your guests and staff.
@@ -163,7 +163,7 @@ Check any contractor’s license :: The Community requires a current business li
 Permits for repairs :: Tenant improvements and exterior changes go through the Community, not the City of Scottsdale. Ask before walls are rebuilt.
 Leased homes and suites :: Find out who holds the lease and who insures the building. On leased land, the owner of the walls and the holder of the lease may be different.
 -- faq: Talking Stick and 85256 questions
-Do you serve 85256? :: Call [(877) 492-3974](tel:+18774923974) with your address first. We confirm coverage and any Community licensing or permit rules for that location before we schedule work, so you are not left waiting on a promise.
+Do you serve 85256? :: {{Call [{phone}](phone)||[Send a request](#request)}} with your address first. We confirm coverage and any Community licensing or permit rules for that location before we schedule work, so you are not left waiting on a promise.
 Is Talking Stick part of the City of Scottsdale? :: No. It has a Scottsdale mailing address, but it is on the land of the Salt River Pima-Maricopa Indian Community. Permits, public works and police are handled by the Community.
 Can a hotel or restaurant stay open during drying? :: Often in part. It depends on the kind of water, the exits and the noise. Clean-water damage in one zone can usually be closed off. Sewage in a kitchen means closing until it is cleaned and any required inspection is done.
 What should a property manager do first? :: Close the valve, keep people away from wet floors and electrics, and take photos. Then call with four facts: the source, the floors affected, whether it has stopped, and who can approve work.

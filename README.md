@@ -10,12 +10,10 @@ Haris confirmed these on 2026-12-22: licensed and insured, IICRC certified, dire
 
 ## Changing the phone number
 
-This updates the visible number, the call links and the schema (GNU sed):
+The site has no phone number since 2026-12-23 (Haris's request). Its places are blank and nothing can be dialed. To add one, set `NUMBER` near the top of `_build/build.py`, for example `NUMBER = '(602) 555-0100'`, then run `python3 _build/build.py`. That fills every page: visible number, call links, descriptions and schema. Set it back to `''` to blank it again.
 
-```
-sed -i 's/(877) 492-3974/(NPA) NXX-XXXX/g; s/+18774923974/+1NPANXXXXXX/g; s/+1-877-492-3974/+1-NPA-NXX-XXXX/g' index.html _build/build.py
-python3 _build/build.py
-```
+- In HTML, `data-phone="Call {}"` marks a spot for the number. `data-blank="..."` is the text shown there without a number, linked to the request form.
+- In `_build` texts, `{{with a number||without one}}` picks the wording, `{phone}` is the number and `[...](phone)` its call link.
 
 ## Request forms
 
