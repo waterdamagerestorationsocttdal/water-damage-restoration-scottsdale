@@ -842,7 +842,7 @@ def faq_page():
       <p class="eyebrow">Topic {i + 1} of {len(topics)}</p>
       <h2>{esc(t['title'])}</h2>
       <p>{rich(t['sub'])}</p>
-      {PHONE if i % 3 == 0 else ''}
+      {PHONE}
     </div>
     <div class="qa">{qa}</div>
   </div>
