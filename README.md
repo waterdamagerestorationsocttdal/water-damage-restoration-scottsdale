@@ -1,6 +1,6 @@
 # Water Damage Restoration Scottsdale
 
-Website for waterdamagerestorationinscottsdaleaz.com. Plain HTML, CSS and JavaScript. The homepage is edited by hand. The service pages, area pages and `sitemap.xml` are generated.
+Website for waterdamagerestorationinscottsdaleaz.com. Plain HTML, CSS and JavaScript. The homepage is edited by hand. The service pages, area pages, pricing page and `sitemap.xml` are generated.
 
 Preview: `python3 -m http.server 8000`, then open http://localhost:8000
 
@@ -66,9 +66,18 @@ Text for the 15 area pages lives in `_build/areas/*.txt`, and the questions on `
 
 Keep every area page different: local buildings, water supply, flood history and contacts. City figures and project dates in these pages were checked in December 2026 and need a yearly look.
 
+## Pricing page
+
+Text and prices for `/water-damage-restoration-cost-scottsdale/` live in `_build/main/pricing.txt`. The "What that means for your floor" table is calculated from the national column of the water type table. None of the figures are the business's own prices. Checked on 2026-12-23, recheck yearly:
+
+- HomeAdvisor (project range and average), Angi (full span), HomeGuide (per square foot, repairs, mold, sewage, ceiling), Fixr (rooms, dated January 2025).
+- Phoenix-area restorers: azwaterdamagerestoration.com (tiers, per square foot, typical job), lotusservicesaz.com, phoenixwaterdamagerestore.com, disasterrecoveryrestoration.com, binghamrestoration.com.
+- Equipment day rates: waterdamagerepair.now, quoting price lists from Iowa and Michigan.
+- Insurance Information Institute (average claim), Arizona insurance department FAQ, EPA mold guide, A.R.S. 32-1158.
+
 ## Later pages
 
-The site already links to the cause, cost and main pages in the site structure. Those pages do not exist yet, so the links in the header, footer and homepage return 404 until they are built. Build each page at the URL used in `index.html`.
+The site already links to the cause and main pages in the site structure. Those pages do not exist yet, so the links in the header, footer and homepage return 404 until they are built. Build each page at the URL used in `index.html`.
 
 ## Fonts
 
