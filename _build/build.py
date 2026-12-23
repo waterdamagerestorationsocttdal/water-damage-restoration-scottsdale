@@ -19,7 +19,7 @@ SITE = 'https://waterdamagerestorationinscottsdaleaz.com'
 BRAND = 'Water Damage Restoration Scottsdale'
 # The business number, shown and dialed everywhere on the site. Format: '(602) 555-0100'.
 # Empty means no number yet: its places stay blank and nothing can be dialed.
-NUMBER = ''
+NUMBER = '(480) 919-2278'
 DIGITS = re.sub(r'\D', '', NUMBER)
 if len(DIGITS) not in (0, 10):
     raise SystemExit(f'NUMBER needs 10 digits: {NUMBER}')
