@@ -399,7 +399,7 @@ def service_page(p):
     <div>
       <p class="eyebrow">Good questions</p>
       <h2>{esc(faq['title'])}</h2>
-      <p>More on <a href="/#cost">typical costs</a> and <a href="/#insurance">insurance</a>.</p>
+      <p>More on <a href="/water-damage-restoration-cost-scottsdale/">typical costs</a> and <a href="/#insurance">insurance</a>.</p>
       {PHONE}
     </div>
     <div class="qa">{qa}</div>
@@ -586,7 +586,7 @@ def area_page(p):
     <div>
       <p class="eyebrow">Good questions</p>
       <h2>{esc(faq['title'])}</h2>
-      <p>More on <a href="/#cost">typical costs</a> and <a href="/#insurance">insurance</a>.</p>
+      <p>More on <a href="/water-damage-restoration-cost-scottsdale/">typical costs</a> and <a href="/#insurance">insurance</a>.</p>
       {PHONE}
     </div>
     <div class="qa">{faq_html(faq['items'])}</div>
