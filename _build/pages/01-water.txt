@@ -1,6 +1,6 @@
 === extraction | emergency-water-extraction-scottsdale | Emergency Water Extraction
 title: Emergency Water Extraction Scottsdale, AZ | Open 24/7
-desc: Emergency water extraction in Scottsdale for standing water in homes and businesses. What to do first, how it works and what it costs. Call (877) 492-3974.
+desc: Emergency water extraction in Scottsdale for standing water in homes and businesses. What to do first, how it works and what it costs.{{ Call {phone}.||}}
 eyebrow: For standing water, right now
 lead: Emergency water extraction in Scottsdale is a race with the clock, because water on the floor keeps moving until something removes it. We pump and vacuum it out, find where it travelled, and set up drying before it soaks further into walls and cabinets.
 hero: photo
@@ -55,7 +55,7 @@ related: drying removal mitigation sewage flood contents
 
 === removal | water-removal-scottsdale | Water Removal
 title: Water Removal Scottsdale, AZ | Carpet, Tile, Walls | 24/7
-desc: Water removal in Scottsdale for soaked carpet, tile, cabinets and wall cavities. See where water hides and what can be saved, 24/7. Call (877) 492-3974.
+desc: Water removal in Scottsdale for soaked carpet, tile, cabinets and wall cavities. See where water hides and what can be saved, 24/7.{{ Call {phone}.||}}
 eyebrow: Every wet material, not just the puddle
 lead: Water removal in Scottsdale means more than clearing the puddle, which is the easy part. We remove what has soaked into flooring, cabinets, insulation and wall cavities, and we tell you honestly which materials are worth saving.
 hero: photo
@@ -110,7 +110,7 @@ related: extraction drying moldinsp contents rebuild residential
 
 === drying | structural-drying-scottsdale | Structural Drying
 title: Structural Drying Scottsdale, AZ | Walls, Wood, Slab | 24/7
-desc: Structural drying in Scottsdale for wet framing, drywall, hardwood and concrete slab, checked with moisture readings until it is dry. Call (877) 492-3974.
+desc: Structural drying in Scottsdale for wet framing, drywall, hardwood and concrete slab, checked with moisture readings until it is dry.{{ Call {phone}.||}}
 eyebrow: Dry on the meter, not just to the touch
 lead: Structural drying deals with the water you cannot see. A floor can feel dry while the framing under it is still wet, so we dry walls, wood and slab to a measured target and show you the readings before anything is closed up.
 hero: photo
@@ -165,7 +165,7 @@ related: dehu extraction removal mold moldinsp rebuild
 
 === dehu | dehumidification-services-scottsdale | Dehumidification Services
 title: Dehumidification Services Scottsdale, AZ | Open 24/7
-desc: Dehumidification services in Scottsdale after leaks, floods and monsoon humidity. What a commercial unit does and how long it runs. Call (877) 492-3974.
+desc: Dehumidification services in Scottsdale after leaks, floods and monsoon humidity. What a commercial unit does and how long it runs.{{ Call {phone}.||}}
 eyebrow: Taking water out of the air
 lead: Dehumidification services in Scottsdale take over once the standing water is gone, because the rest has to leave as vapor. Commercial dehumidifiers catch it before it settles into drywall, wood, closets and furniture that never got wet.
 hero: photo
@@ -220,7 +220,7 @@ related: drying extraction moldinsp mold contents storm
 
 === mitigation | water-damage-mitigation-scottsdale | Water Damage Mitigation
 title: Water Damage Mitigation Scottsdale, AZ | 24/7 Response
-desc: Water damage mitigation in Scottsdale: stop further damage, protect the property and document it all for your insurance claim, 24/7. Call (877) 492-3974.
+desc: Water damage mitigation in Scottsdale: stop further damage, protect the property and document it all for your insurance claim, 24/7.{{ Call {phone}.||}}
 eyebrow: Stop it getting worse
 lead: Water damage mitigation in Scottsdale is the work that cannot wait: water off, wet material out, drying started and everything recorded. It protects the building today and your insurance claim next week.
 hero: photo
@@ -275,7 +275,7 @@ related: extraction removal drying rebuild residential commercial
 
 === flood | flood-damage-repair-scottsdale | Flood Damage Repair
 title: Flood Damage Repair Scottsdale, AZ | 24/7 Flood Cleanup
-desc: Flood damage repair in Scottsdale after monsoon runoff and wash flooding: cleanup, drying, repairs and what flood insurance asks for. Call (877) 492-3974.
+desc: Flood damage repair in Scottsdale after monsoon runoff and wash flooding: cleanup, drying, repairs and what flood insurance asks for.{{ Call {phone}.||}}
 eyebrow: When water comes in from outside
 lead: Flood damage repair in Scottsdale starts with the dirt, because flood water brings soil, fuel, waste and yard chemicals into the house. We remove it, take out what it ruined, clean what can stay, and rebuild once it is dry.
 hero: photo
@@ -330,7 +330,7 @@ related: storm sewage drying mold contents rebuild
 
 === storm | storm-damage-restoration-scottsdale | Storm Damage Restoration
 title: Storm Damage Restoration Scottsdale, AZ | 24/7 Emergency
-desc: Storm damage restoration in Scottsdale for monsoon wind, roof leaks, broken windows and fallen trees. Emergency cover, drying, repair. Call (877) 492-3974.
+desc: Storm damage restoration in Scottsdale for monsoon wind, roof leaks, broken windows and fallen trees. Emergency cover, drying, repair.{{ Call {phone}.||}}
 eyebrow: Wind, hail, rain and fallen trees
 lead: Storm damage restoration in Scottsdale often starts with a roof that a monsoon opened in minutes. We help close the opening, dry what the rain reached and repair the inside, so one bad evening does not become a season of leaks.
 hero: photo

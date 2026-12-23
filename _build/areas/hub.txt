@@ -3,7 +3,7 @@ title: Water Damage Restoration Areas We Serve | Scottsdale, AZ
 desc: Water damage restoration in Scottsdale, Paradise Valley, Phoenix, Mesa, Tempe and Fountain Hills. Find your area and what usually causes damage there.
 -- faq: Service area questions
 What does an inspection cost in my area? :: The inspection is free in every area on this page. The price depends on the water, the rooms and the repairs, and you see it in a written scope before work starts.
-What if my neighborhood is not listed? :: Call [(877) 492-3974](tel:+18774923974) with your ZIP code. We also take calls from streets between these areas, and we will tell you plainly if you are too far away.
+What if my neighborhood is not listed? :: {{Call [{phone}](phone)||[Send a request](#request)}} with your ZIP code. We also take calls from streets between these areas, and we will tell you plainly if you are too far away.
 Which areas near Scottsdale flood most often? :: The city lists Indian Bend Wash crossings, Pima Road north of Pinnacle Peak Road and Scottsdale Road north of the Loop 101 among its trouble spots. Reata Wash, which runs past DC Ranch, has more than 4,600 structures in its floodplain.
 Does the area I live in change the way you dry a home? :: The drying science is the same. What changes is where water hides: shared walls in Old Town, slabs in McCormick Ranch, large rooms in DC Ranch, and lower levels in Fountain Hills.
 Can you help with a second home while I am away? :: Yes. We need your approval and someone who can give us access. You get photos, moisture readings and a written scope at each stage.

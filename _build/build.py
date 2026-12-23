@@ -2,7 +2,7 @@
 """Builds the service, area, pricing, FAQ and contact pages, the hubs and sitemap.xml from _build/pages, _build/areas and _build/main.
 
 Run from anywhere: python3 _build/build.py
-Header, footer and call bar are copied from index.html, so edit them there.
+Header, footer and call bar are copied from index.html, so edit them there. The phone number is NUMBER below.
 """
 import datetime
 import html
@@ -17,7 +17,14 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 SITE = 'https://waterdamagerestorationinscottsdaleaz.com'
 BRAND = 'Water Damage Restoration Scottsdale'
-PHONE = '<a class="btn" href="tel:+18774923974">Call (877) 492-3974</a>'
+# The business number, shown and dialed everywhere on the site. Format: '(602) 555-0100'.
+# Empty means no number yet: its places stay blank and nothing can be dialed.
+NUMBER = ''
+DIGITS = re.sub(r'\D', '', NUMBER)
+if len(DIGITS) not in (0, 10):
+    raise SystemExit(f'NUMBER needs 10 digits: {NUMBER}')
+PHONE = '<a class="btn" data-phone="Call {}"></a>'
+SCHEMA_PHONE = f'+1-{DIGITS[:3]}-{DIGITS[3:6]}-{DIGITS[6:]}'
 PHONE_LG = PHONE.replace('"btn"', '"btn btn-lg"')
 SIZES = {'about': (640, 800), 'process': (640, 760), 'case-1': (720, 640), 'case-2': (720, 640), 'case-3': (720, 640), 'hero': (1600, 900)}
 HERO_PHOTO = '/assets/img/hero-water-damage-restoration-scottsdale-full'
@@ -44,10 +51,40 @@ SYMPTOMS = [
 ]
 
 
+def fill(markup):
+    """Writes the number into every data-phone spot, or its data-blank text (nothing if it has none) without one."""
+    def spot(m):
+        tag, attrs = m[1], re.sub(r' href="[^"]*"', '', m[2])
+        get = lambda name: html.unescape((re.search(rf' {name}="([^"]*)"', attrs) or ['', ''])[1])
+        if NUMBER:
+            text, href = get('data-phone').replace('{}', NUMBER), f'tel:+1{DIGITS}'
+        else:
+            text, href = get('data-blank'), '#request'
+        return f'<{tag}{attrs}' + (f' href="{href}"' if tag == 'a' and text else '') + f'>{text}</{tag}>'
+    return re.sub(r'<(a|span)((?: [\w-]+="[^"]*")*? data-phone="[^"]*"(?: [\w-]+="[^"]*")*)>.*?</\1>(?!</a>)', spot, markup, flags=re.S)
+
+
+def choose(text):
+    """{{with a number||without one}} in the page texts. {phone} is the number and (phone) its call link."""
+    text = re.sub(r'\{\{(.*?)\|\|(.*?)\}\}(?!\})', lambda m: m[1 if NUMBER else 2], text)
+    return text.replace('{phone}', NUMBER).replace('](phone)', f'](tel:+1{DIGITS})')
+
+
+def homepage():
+    """The homepage is edited by hand. Only its number, call links, descriptions and schema phone are set here."""
+    path = ROOT / 'index.html'
+    src = fill(path.read_text())
+    src = re.sub(r'(homes and businesses, 24/7\.)(?: Call \(\d{3}\) \d{3}-\d{4}\.)?(?=")', r'\1' + (f' Call {NUMBER}.' if NUMBER else ''), src)
+    src = re.sub(r'\n *"telephone": "[^"]*",', '', src)
+    if NUMBER:
+        src = re.sub(r'\n( *)"email":', rf'\n\1"telephone": "{SCHEMA_PHONE}",\n\1"email":', src)
+    path.write_text(src)
+
+
 def parse(path):
     """One file holds several pages. See README for the format."""
     pages, page, sec = [], None, None
-    for n, line in enumerate(path.read_text().splitlines(), 1):
+    for n, line in enumerate(choose(path.read_text()).splitlines(), 1):
         line = line.strip()
         if not line:
             continue
@@ -146,7 +183,7 @@ def rich(text):
         if m[2] in BY_KEY and m[2] not in LIVE:
             return m[1]
         href = url(m[2])
-        if not re.match(r'tel:|mailto:|/(?!/)', href):
+        if not re.match(r'tel:|mailto:|#request$|/(?!/)', href):
             raise SystemExit(f'Unknown link target: {m[2]}')
         return f'<a href="{html.escape(href)}">{m[1]}</a>'
     return re.sub(r'\[([^\]]+)\]\((\S+?)\)(?=\W|$)', link, esc(text))
@@ -196,8 +233,9 @@ def shell():
     return head_links, local(top), local(end)
 
 
+homepage()
 HEAD_LINKS, TOP, END = shell()
-PROVIDER = {'@type': 'LocalBusiness', '@id': f'{SITE}/#business', 'name': BRAND, 'url': f'{SITE}/', 'telephone': '+1-877-492-3974', 'image': f'{SITE}/assets/img/og-water-damage-restoration-scottsdale.jpg',
+PROVIDER = {'@type': 'LocalBusiness', '@id': f'{SITE}/#business', 'name': BRAND, 'url': f'{SITE}/', **({'telephone': SCHEMA_PHONE} if NUMBER else {}), 'image': f'{SITE}/assets/img/og-water-damage-restoration-scottsdale.jpg',
             'address': {'@type': 'PostalAddress', 'addressLocality': 'Scottsdale', 'addressRegion': 'AZ', 'addressCountry': 'US'},
             'openingHoursSpecification': {'@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], 'opens': '00:00', 'closes': '23:59'}}
 
@@ -210,9 +248,9 @@ def form(selected, band):
       <h2>{esc(band)}</h2>
       {PHONE_LG}
       <h2 class="sub">Tell us what happened</h2>
-      <p class="say">If water is still moving, call. It is faster. For anything else, send the details and we will get back to you.</p>
+      <p class="say"><span data-phone="If water is still moving, call. It is faster. For anything else, send" data-blank="Send"></span> the details and we will get back to you.</p>
       <dl class="contact">
-        <div><dt>Phone</dt><dd><a href="tel:+18774923974">(877) 492-3974</a></dd></div>
+        <div><dt>Phone</dt><dd><a data-phone="{{}}"></a></dd></div>
         <div><dt>Email</dt><dd class="mail"><a href="mailto:waterdamagerestorationsocttdal@gmail.com">waterdamagerestorationsocttdal<wbr>@gmail.com</a></dd></div>
         <div><dt>Hours</dt><dd>Open 24 hours, 7 days a week</dd></div>
         <div><dt>Service area</dt><dd>Serving Scottsdale, AZ and nearby areas</dd></div>
@@ -241,7 +279,7 @@ def document(path, title, desc, graph, main):
     data = json.dumps({'@context': 'https://schema.org', '@graph': graph}, indent=1, ensure_ascii=False).replace('</', '<\\/')
     q = html.escape
     (ROOT / path).mkdir(exist_ok=True)
-    (ROOT / path / 'index.html').write_text(f'''<!doctype html>
+    (ROOT / path / 'index.html').write_text(fill(f'''<!doctype html>
 <html lang="en-US">
 <!-- Built by _build/build.py. Edit _build/pages, not this file. -->
 <head>
@@ -269,7 +307,7 @@ def document(path, title, desc, graph, main):
 
 </main>
 
-{END}''')
+{END}'''))
 
 
 def crumbs_schema(path, trail):
@@ -456,7 +494,7 @@ def hub():
         crumbs_schema('services', [('Home', '/'), ('Services', '/services/')]),
         {'@type': 'ItemList', '@id': f'{SITE}/services/#list', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': p['name'], 'url': f"{SITE}/{p['slug']}/"} for i, p in enumerate(PAGES, 1)]},
     ]
-    document('services', 'Water Damage Restoration Services Scottsdale, AZ | 24/7', 'Water damage restoration services in Scottsdale for homes and businesses: extraction, drying, mold, sewage, flood, fire and repairs. Call (877) 492-3974.', graph, main)
+    document('services', 'Water Damage Restoration Services Scottsdale, AZ | 24/7', 'Water damage restoration services in Scottsdale for homes and businesses: extraction, drying, mold, sewage, flood, fire and repairs.' + (f' Call {NUMBER}.' if NUMBER else ''), graph, main)
 
 
 def area_photo(ref):
@@ -628,7 +666,7 @@ def map_section():
       <div>
         <h3>ZIP codes</h3>
         {zips}
-        <p class="unsure">We also serve Paradise Valley, 85253, and Fountain Hills, 85268. In 85256, call first to confirm coverage. Not sure if we reach you? <a href="tel:+18774923974">Call (877) 492-3974</a> and give us your ZIP.</p>
+        <p class="unsure">We also serve Paradise Valley, 85253, and Fountain Hills, 85268. In 85256, call first to confirm coverage. Not sure if we reach you? <a data-phone="Call {{}}" data-blank="Send a request"></a> and give us your ZIP.</p>
       </div>
     </div>
   </div>
@@ -965,7 +1003,7 @@ def contact_page():
   </div>
 </section>'''
     business = {**PROVIDER, 'email': 'waterdamagerestorationsocttdal@gmail.com', 'contactPoint': {
-        '@type': 'ContactPoint', 'telephone': PROVIDER['telephone'], 'email': 'waterdamagerestorationsocttdal@gmail.com', 'contactType': 'customer service', 'areaServed': 'Scottsdale, AZ', 'availableLanguage': 'English', 'hoursAvailable': PROVIDER['openingHoursSpecification']}}
+        '@type': 'ContactPoint', **({'telephone': SCHEMA_PHONE} if NUMBER else {}), 'email': 'waterdamagerestorationsocttdal@gmail.com', 'contactType': 'customer service', 'areaServed': 'Scottsdale, AZ', 'availableLanguage': 'English', 'hoursAvailable': PROVIDER['openingHoursSpecification']}}
     graph = [
         {'@type': 'ContactPage', '@id': f'{SITE}/{slug}/#page', 'name': 'Contact Water Damage Restoration in Scottsdale, AZ', 'description': p['desc'], 'url': f'{SITE}/{slug}/', 'inLanguage': 'en-US', 'mainEntity': {'@id': f'{SITE}/#business'}, 'breadcrumb': {'@id': f'{SITE}/{slug}/#breadcrumb'}},
         business,
