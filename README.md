@@ -1,6 +1,6 @@
 # Water Damage Restoration Scottsdale
 
-Website for waterdamagerestorationinscottsdaleaz.com. Plain HTML, CSS and JavaScript. The homepage is edited by hand. The service pages, area pages, pricing page and `sitemap.xml` are generated.
+Website for waterdamagerestorationinscottsdaleaz.com. Plain HTML, CSS and JavaScript. The homepage is edited by hand. The service pages, area pages, pricing page, FAQ page and `sitemap.xml` are generated.
 
 Preview: `python3 -m http.server 8000`, then open http://localhost:8000
 
@@ -65,6 +65,18 @@ Text for the 15 area pages lives in `_build/areas/*.txt`, and the questions on `
 `photos:` lists the six photos in page order (hero, about, process, three situations). They are service photos, named `<service key>/<spot>`, so the alt text comes from that service. `related:` lists nearby areas by key. `place:` overrides the place name in the title and main heading. The `offer` section is optional.
 
 Keep every area page different: local buildings, water supply, flood history and contacts. City figures and project dates in these pages were checked in December 2026 and need a yearly look.
+
+## FAQ page
+
+Questions and answers for `/faq/` live in `_build/main/faq.txt`. The build writes both the page and its schema from that file, and stops if a question appears twice. A new topic also needs its key in `FAQ_TOPICS` in `_build/build.py`. Keep answers different from the homepage FAQ. Checked on 2026-12-23, recheck yearly:
+
+- Mold: EPA "A Brief Guide to Mold, Moisture and Your Home", CDC facts about Stachybotrys, CDC mold cleanup guide.
+- Water categories: Northern Arizona University water damage guideline and Restoration & Remediation Magazine, both explaining IICRC S500.
+- Drywall and floors: Gypsum Association (via Walls & Ceilings), Wood Floor Business, Pacific Northwest National Laboratory flood drying guide.
+- Asbestos: Maricopa County asbestos pamphlet. Contractor license threshold: Arizona Registrar of Contractors.
+- Pressure, freezing, shut-off valve, meter test, sewer line: City of Scottsdale. Water heater life: Rheem. Air mover power use: Jon-Don.
+- Insurance: Arizona Department of Insurance and Financial Institutions (homeowners FAQ, storm and repair handouts), FEMA flood insurance fact sheet, United Policyholders and Texas Department of Insurance (CLUE).
+- Home sales: Nolo on Arizona seller disclosure, Arizona Realtors seller disclosure form. Costs: see the pricing page.
 
 ## Pricing page
 
