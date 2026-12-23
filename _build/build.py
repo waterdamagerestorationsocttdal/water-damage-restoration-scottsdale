@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the service pages, the services hub and sitemap.xml from _build/pages.
+"""Builds the service and area pages, their hubs and sitemap.xml from _build/pages and _build/areas.
 
 Run from anywhere: python3 _build/build.py
 Header, footer and call bar are copied from index.html, so edit them there.
@@ -84,6 +84,27 @@ def parse(path):
 
 PAGES = [p for f in sorted((HERE / 'pages').glob('*.txt')) for p in parse(f)]
 BY_KEY = {p['key']: p for p in PAGES}
+*AREAS, AREA_HUB = [p for f in sorted((HERE / 'areas').glob('*.txt')) for p in parse(f)]
+AREA_BY_KEY = {p['key']: p for p in AREAS}
+AREA_GROUPS = [
+    ('Scottsdale neighborhoods', 'Seven parts of the city, from downtown condos to desert homes below Pinnacle Peak.', 'oldtown mccormick gainey dcranch grayhawk troon north'),
+    ('Nearby cities and towns', 'Five neighbors with their own housing, water systems and flood history.', 'paradise phoenix mesa tempe fountain'),
+]
+CITIES = AREA_GROUPS[1][2].split()
+AREA_WATCH = [
+    ('oldtown', 'Leaks between attached homes, flat roofs, very hard water'),
+    ('mccormick', 'Slab leaks and worn shower pans in 1970s and 80s homes'),
+    ('gainey', 'Second-floor bathrooms, laundry and attic AC drains'),
+    ('dcranch', 'Reata Wash floodplain and first-generation water heaters'),
+    ('grayhawk', 'Aging roof underlayment and shared condo plumbing'),
+    ('troon', 'Long leaks in seasonal homes, desert washes'),
+    ('north', 'Sheet flow, mapped floodplains and long private water lines'),
+    ('paradise', 'Hillside runoff and unseen leaks in large homes'),
+    ('phoenix', 'Old steel and cast-iron pipe, sewer blockages, rooftop AC'),
+    ('mesa', 'Street flooding, flood irrigation and manufactured-home leaks'),
+    ('tempe', 'Orangeburg sewer pipe, rentals and storm-damaged roofs'),
+    ('fountain', 'Runoff on slopes and damp lower levels'),
+]
 # Published pages. To hold one back, list the published keys here instead. The services hub needs all of them.
 LIVE = set(BY_KEY)
 if '--all' in sys.argv:  # local preview of everything, never commit the result
@@ -101,7 +122,8 @@ FILLERS = [
 def url(target):
     if target == 'home':
         return '/'
-    return f"/{BY_KEY[target]['slug']}/" if target in BY_KEY else target
+    page = BY_KEY.get(target) or AREA_BY_KEY.get(target)
+    return f"/{page['slug']}/" if page else target
 
 
 def esc(text):
@@ -165,6 +187,9 @@ def shell():
 
 
 HEAD_LINKS, TOP, END = shell()
+PROVIDER = {'@type': 'LocalBusiness', '@id': f'{SITE}/#business', 'name': BRAND, 'url': f'{SITE}/', 'telephone': '+1-877-492-3974', 'image': f'{SITE}/assets/img/og-water-damage-restoration-scottsdale.jpg',
+            'address': {'@type': 'PostalAddress', 'addressLocality': 'Scottsdale', 'addressRegion': 'AZ', 'addressCountry': 'US'},
+            'openingHoursSpecification': {'@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], 'opens': '00:00', 'closes': '23:59'}}
 
 
 def form(selected, band):
@@ -383,9 +408,7 @@ def service_page(p):
     graph = [
         {'@type': 'Service', '@id': f'{SITE}/{slug}/#service', 'name': f'{name} in Scottsdale, AZ', 'serviceType': name, 'description': p['desc'], 'url': f'{SITE}/{slug}/',
          'areaServed': {'@type': 'City', 'name': 'Scottsdale', 'containedInPlace': {'@type': 'State', 'name': 'Arizona'}},
-         'provider': {'@type': 'LocalBusiness', '@id': f'{SITE}/#business', 'name': BRAND, 'url': f'{SITE}/', 'telephone': '+1-877-492-3974', 'image': f'{SITE}/assets/img/og-water-damage-restoration-scottsdale.jpg',
-                      'address': {'@type': 'PostalAddress', 'addressLocality': 'Scottsdale', 'addressRegion': 'AZ', 'addressCountry': 'US'},
-                      'openingHoursSpecification': {'@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], 'opens': '00:00', 'closes': '23:59'}}},
+         'provider': PROVIDER},
         crumbs_schema(slug, [('Home', '/'), ('Services', HUB), (name, f'/{slug}/')]),
         {'@type': 'FAQPage', '@id': f'{SITE}/{slug}/#faq', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': plain(x)}} for q, x in faq['items']]},
     ]
@@ -424,14 +447,229 @@ def hub():
     document('services', f'Water Damage Services Scottsdale, AZ | 24/7 | {BRAND}', 'All 17 water damage services for Scottsdale homes and businesses: extraction, drying, mold, sewage, flood, fire, contents and rebuilding. Find yours fast.', graph, main)
 
 
+def area_photo(ref):
+    """An area page reuses a service photo, named as <service key>/<spot>, with that photo's alt text."""
+    key, _, spot = ref.partition('/')
+    return image(BY_KEY[key], spot)
+
+
+def area_hero(key):
+    if key == 'aerial':
+        base = '/assets/img/desert-neighborhood-lakes-aerial'
+        return f'<img class="hero-art own" src="{base}-1400.webp" srcset="{base}-800.webp 800w, {base}-1400.webp 1400w" sizes="100vw" width="1400" height="781" alt="Desert neighborhood with lakes and tile-roofed homes seen from the air" fetchpriority="high">'
+    return hero_image(BY_KEY[key])
+
+
+def area_cards(keys):
+    return '<ul class="rel">' + ''.join(f'<li><a href="{url(k)}"><h3>{esc(AREA_BY_KEY[k]["name"])}</h3><p>{esc(AREA_BY_KEY[k]["card"])}</p></a></li>' for k in keys) + '</ul>'
+
+
+def faq_html(items):
+    return ''.join(f'<details{" open" if i == 0 else ""}><summary>{esc(q)}</summary><p>{rich(x)}</p></details>' for i, (q, x) in enumerate(items))
+
+
+def faq_schema(path, items):
+    return {'@type': 'FAQPage', '@id': f'{SITE}/{path}/#faq', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': plain(x)}} for q, x in items]}
+
+
+def area_page(p):
+    slug, name = p['slug'], p['name']
+    a, facts, risks, pro, cases, needs, who, faq = (p[k] for k in 'about facts risks process cases needs who faq'.split())
+    top, about, process, *shots = p['photos'].split()
+    where = f'{name}, AZ' if p['key'] in CITIES or 'Scottsdale' in name else f'{name}, Scottsdale, AZ'
+    first, *rest = a['items']
+    rows = ''.join(f'<tr><th scope="row">{esc(t)}</th><td>{rich(x)}</td></tr>' for t, x in facts['items'])
+    steps = ''.join(f'<details name="steps" data-get="{html.escape(get)}"{" open" if i == 0 else ""}><summary>{esc(t)}</summary><p>{rich(x)}</p></details>' for i, (t, x, get) in enumerate(pro['items']))
+    situations = ''.join(f'''<article class="case">
+      <div class="shot">{area_photo(ref)}</div>
+      <div><h3>{esc(t)}</h3><p>{rich(x)}</p><p><strong>What it takes:</strong> {rich(y)}</p><a class="more" href="#request">Ask about this<span class="vh">: {esc(t)}</span></a></div>
+    </article>''' for ref, (t, x, y) in zip(shots, cases['items'], strict=True))
+    services = ''
+    for t, x in needs['items']:
+        x, _, to = x.rpartition(' > ')
+        services += f'<li><h3>{esc(t)}</h3><p>{rich(x)}</p><a href="{url(to)}">{esc(BY_KEY[to]["name"])}</a></li>'
+    contacts = ''.join(f'<li><h3>{esc(t)}</h3><p>{rich(x)}</p></li>' for t, x in who['items'])
+    main = f'''{hero(area_hero(top), f'<li><a href="/">Home</a></li><li><a href="/areas-we-serve/">Areas</a></li><li aria-current="page">{esc(name)}</li>', p['eyebrow'], f'Water Damage Restoration in {where}', p['lead'])}
+
+<section class="section paper">
+  <div class="wrap split">
+    <div class="shot">{area_photo(about)}</div>
+    <div>
+      <p class="eyebrow">Water damage in {esc(name)}</p>
+      <h2>{esc(a['title'])}</h2>
+      <p class="first">{rich(first)}</p>
+      {''.join(f'<p>{rich(x)}</p>' for x in rest)}
+      <ul class="ticks">{''.join(f'<li>{esc(x)}</li>' for x in p['checks'])}</ul>
+      {PHONE}
+    </div>
+  </div>
+</section>
+
+<section class="section ice">
+  <div class="wrap split pick-row">
+    <div>
+      <p class="eyebrow">Local facts</p>
+      <h2>{esc(facts['title'])}</h2>
+      <p>{rich(facts['sub'])}</p>
+      {PHONE}
+    </div>
+    <div class="table-wrap"><table class="pick"><tbody>{rows}</tbody></table></div>
+  </div>
+</section>
+
+<section class="section paper">
+  <div class="wrap">
+    {intro('Common causes', risks)}
+    {cards(risks['items'])}
+  </div>
+</section>
+
+<section class="section frost">
+  <div class="wrap proc">
+    <div class="proc-media"><div class="shot">
+      {area_photo(process)}
+      <div class="step-card" aria-hidden="true"><small>Step 1 of 5: you get</small><strong>{esc(pro['items'][0][2])}</strong><i style="width:20%"></i></div>
+    </div></div>
+    <div>
+      <p class="eyebrow">How it works</p>
+      <h2>{esc(pro['title'])}</h2>
+      <div class="qa steps-list">{steps}</div>
+    </div>
+  </div>
+</section>
+
+<section class="section ice">
+  <div class="wrap">
+    {intro('Common situations', cases)}
+    {situations}
+  </div>
+</section>
+
+<section class="section navy">
+  <div class="wrap probs">
+    <div>
+      <p class="eyebrow">Services in {esc(name)}</p>
+      <h2>{esc(needs['title'])}</h2>
+      <p>{rich(needs['sub'])} See <a href="{HUB}">all 17 services</a>.</p>
+      {PHONE}
+    </div>
+    <ol>{services}</ol>
+  </div>
+</section>
+
+<section class="section frost">
+  <div class="wrap">
+    {intro('Good to know', who)}
+    <ul class="proof">{contacts}</ul>
+  </div>
+</section>
+
+<section class="section paper">
+  <div class="wrap faq">
+    <div>
+      <p class="eyebrow">Good questions</p>
+      <h2>{esc(faq['title'])}</h2>
+      <p>More on <a href="/#cost">typical costs</a> and <a href="/#insurance">insurance</a>.</p>
+      {PHONE}
+    </div>
+    <div class="qa">{faq_html(faq['items'])}</div>
+  </div>
+</section>
+
+<section class="section ice">
+  <div class="wrap">
+    <div class="intro"><p class="eyebrow">Nearby areas</p><h2>We also serve these areas</h2><p>Part of our <a href="/">water damage restoration in Scottsdale</a> and nearby cities. See <a href="/areas-we-serve/">all areas</a>.</p></div>
+    {area_cards(p['related'])}
+  </div>
+</section>
+
+{form(None, p['band'])}'''
+    city = p['key'] in CITIES
+    place = {'@type': 'City' if city else 'Place', 'name': name, 'containedInPlace': {'@type': 'State', 'name': 'Arizona'} if city else {'@type': 'City', 'name': 'Scottsdale'}}
+    title = f'Water Damage Restoration {where} | 24/7'
+    graph = [
+        {'@type': 'Service', '@id': f'{SITE}/{slug}/#service', 'name': f'Water Damage Restoration in {where}', 'serviceType': 'Water Damage Restoration', 'description': p['desc'], 'url': f'{SITE}/{slug}/', 'areaServed': place, 'provider': PROVIDER},
+        crumbs_schema(slug, [('Home', '/'), ('Areas We Serve', '/areas-we-serve/'), (name, f'/{slug}/')]),
+        faq_schema(slug, faq['items']),
+    ]
+    document(slug, title, p['desc'], graph, main)
+
+
+def area_hub():
+    p = AREA_HUB
+    src = (ROOT / 'index.html').read_text()
+    start = src.index('<svg class="map"')
+    area_map = src[start:src.index('</svg>', start) + 6]
+    zips = re.search(r'<ul class="zips">.*?</ul>', src)[0]
+    assert sorted(k for g in AREA_GROUPS for k in g[2].split()) == sorted(AREA_BY_KEY) == sorted(k for k, _ in AREA_WATCH)
+    groups = ''.join(f'<div class="group"><div><h2>{t}</h2><p>{s}</p></div>{area_cards(k.split())}</div>' for t, s, k in AREA_GROUPS)
+    rows = ''.join(f'<tr><th scope="row"><a href="{url(k)}">{esc(AREA_BY_KEY[k]["name"])}</a></th><td>{esc(x)}</td></tr>' for k, x in AREA_WATCH)
+    photo = f'<img class="hero-art whole" src="{HERO_PHOTO}-1553.webp" srcset="{HERO_PHOTO}-900.webp 900w, {HERO_PHOTO}-1553.webp 1553w" sizes="100vw" width="1553" height="1013" alt="{HERO_ALT}" fetchpriority="high">'
+    main = f'''{hero(photo, '<li><a href="/">Home</a></li><li aria-current="page">Areas</li>', 'Scottsdale and nearby cities', 'Water Damage Restoration Areas in and Around Scottsdale', 'Seven Scottsdale neighborhoods and five nearby cities. Open yours to see what usually goes wrong there, how the work runs and who else to call.')}
+
+<section class="section ice">
+  <div class="wrap">{groups}</div>
+</section>
+
+<section class="section paper">
+  <div class="wrap split pick-row">
+    <div>
+      <p class="eyebrow">Compare areas</p>
+      <h2>What to watch for where you live</h2>
+      <p>Building age, ground and pipe type change from one area to the next. This is the short version of each page.</p>
+      {PHONE}
+    </div>
+    <div class="table-wrap"><table class="pick"><thead><tr><th scope="col">Area</th><th scope="col">Look here first</th></tr></thead><tbody>{rows}</tbody></table></div>
+  </div>
+</section>
+
+<section class="section navy grain areas-sec">
+  <div class="wrap">
+    <div class="intro"><p class="eyebrow">Map and ZIP codes</p><h2>Our service area</h2></div>
+    <div class="areas">
+      {area_map}
+      <div>
+        <h3>Scottsdale ZIP codes</h3>
+        {zips}
+        <p class="unsure">Paradise Valley is 85253 and Fountain Hills is 85268. Not sure if we reach you? <a href="tel:+18774923974">Call (877) 492-3974</a> and give us your ZIP.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section frost">
+  <div class="wrap faq">
+    <div>
+      <p class="eyebrow">Good questions</p>
+      <h2>{esc(p['faq']['title'])}</h2>
+      <p>Looking for a type of work instead? See <a href="{HUB}">all services</a>.</p>
+      {PHONE}
+    </div>
+    <div class="qa">{faq_html(p['faq']['items'])}</div>
+  </div>
+</section>
+
+{form(None, 'Water damage in your area?')}'''
+    graph = [
+        {'@type': 'CollectionPage', '@id': f'{SITE}/{p["slug"]}/#page', 'name': 'Water damage restoration areas in and around Scottsdale, AZ', 'url': f'{SITE}/{p["slug"]}/', 'about': {'@id': f'{SITE}/#business'}},
+        crumbs_schema(p['slug'], [('Home', '/'), ('Areas We Serve', f'/{p["slug"]}/')]),
+        {'@type': 'ItemList', '@id': f'{SITE}/{p["slug"]}/#list', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': x['name'], 'url': f"{SITE}/{x['slug']}/"} for i, x in enumerate(AREAS, 1)]},
+        faq_schema(p['slug'], p['faq']['items']),
+    ]
+    document(p['slug'], 'Water Damage Restoration Areas We Serve | Scottsdale, AZ', 'Water damage restoration across Scottsdale, Paradise Valley, Phoenix, Mesa, Tempe and Fountain Hills. Find your area and its common causes of damage.', graph, main)
+
+
 if __name__ == '__main__':
     live = [p for p in PAGES if p['key'] in LIVE]
     for page in live:
         service_page(page)
     if HUB == '/services/':
         hub()
+    for page in AREAS:
+        area_page(page)
+    area_hub()
     today = datetime.date.today().isoformat()
-    urls = ['/'] + (['/services/'] if HUB == '/services/' else []) + [f"/{p['slug']}/" for p in live]
+    urls = ['/'] + (['/services/'] if HUB == '/services/' else []) + [f"/{p['slug']}/" for p in live] + ['/areas-we-serve/'] + [f"/{p['slug']}/" for p in AREAS]
     (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod></url>\n' for u in urls) + '</urlset>\n')
     (ROOT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
-    print(f'{len(live)} of {len(PAGES)} service pages built')
+    print(f'{len(live)} of {len(PAGES)} service pages and {len(AREAS)} area pages built')
