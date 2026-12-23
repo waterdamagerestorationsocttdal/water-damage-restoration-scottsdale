@@ -1,5 +1,6 @@
 === basement | basement-water-damage-repair-scottsdale | Basement Water Damage Repair
-desc: Basement water damage repair in Scottsdale homes: window wells, wall seepage, sump failures and finished rooms. Causes, drying and what insurance covers.
+title: Basement Water Damage Repair Scottsdale, AZ | Open 24/7
+desc: Basement water damage repair in Scottsdale for window wells, wall seepage, sump failures and finished rooms. Pumping, drying, repairs. Call (877) 492-3974.
 eyebrow: For the homes that have one
 lead: Basement water damage repair in Scottsdale is its own kind of job: few homes here have a basement, so few people know what a wet one needs. We remove the water, find how it got in, dry the walls and repair the finished space.
 hero: photo
@@ -53,7 +54,8 @@ band: Water at the bottom of the stairs?
 related: flood dehu drying extraction moldinsp rebuild
 
 === residential | residential-water-damage-restoration-scottsdale | Residential Water Damage Restoration
-desc: Residential water damage restoration for Scottsdale houses, condos and second homes. What to expect with family, pets, HOAs and insurance.
+title: Residential Water Damage Restoration Scottsdale, AZ | 24/7
+desc: Residential water damage restoration in Scottsdale for houses, condos and second homes, planned around your family, pets and HOA. Call (877) 492-3974.
 eyebrow: Houses, condos and second homes
 lead: Residential water damage restoration in Scottsdale happens in your home, not on a job site. We dry and repair it while keeping your family, pets and routine in mind, and we explain each step in plain words before it happens.
 hero: photo
@@ -107,7 +109,8 @@ band: Is your home taking on water?
 related: extraction drying contents rebuild moldinsp commercial
 
 === commercial | commercial-water-damage-restoration-scottsdale | Commercial Water Damage Restoration
-desc: Commercial water damage restoration in Scottsdale for offices, shops, restaurants, hotels and HOA buildings. Work planned around your opening hours.
+title: Commercial Water Damage Restoration Scottsdale, AZ | 24/7
+desc: Commercial water damage restoration in Scottsdale for offices, shops, restaurants, hotels and HOA buildings, done around your hours. Call (877) 492-3974.
 eyebrow: Offices, shops, restaurants and HOAs
 lead: Commercial water damage restoration in Scottsdale has to save more than the building, because every closed day costs you too. We plan extraction and drying around your hours, keep safe areas open and give each party the records they need.
 hero: photo
@@ -161,7 +164,8 @@ band: Water in your business?
 related: extraction drying mitigation contents sewage residential
 
 === sewage | sewage-cleanup-scottsdale | Sewage Cleanup
-desc: Sewage cleanup in Scottsdale for toilet overflows, drain backups and sewer line failures. Safety steps, what must go and who pays for the line.
+title: Sewage Cleanup Scottsdale, AZ | 24/7 Sewer Backup Help
+desc: Sewage cleanup in Scottsdale for toilet overflows, drain backups and sewer line failures. Safe removal and disinfection, 24/7. Call (877) 492-3974.
 eyebrow: Contaminated water, handled safely
 lead: Sewage cleanup starts with two rules: keep people and pets out, and stop using the drains. We remove the sewage, take out what it soaked, wash and disinfect what stays, then dry the area so it is safe to use again.
 hero: photo

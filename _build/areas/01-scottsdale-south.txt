@@ -1,5 +1,6 @@
 === oldtown | water-damage-restoration-old-town-scottsdale | Old Town Scottsdale
-desc: Water damage restoration in Old Town Scottsdale, 85251. Help for condos, townhomes, restaurants and rentals, day or night. Call (877) 492-3974.
+title: Water Damage Restoration Old Town Scottsdale, AZ | 24/7
+desc: Water damage restoration in Old Town Scottsdale, 85251. Help for condos, townhomes, restaurants and vacation rentals, day or night. Call (877) 492-3974.
 eyebrow: ZIP 85251, open 24/7
 lead: Water damage restoration in Old Town Scottsdale often involves more than one address. We extract the water, trace it through shared walls and ceilings, dry the building and repair the rooms it reached.
 photos: drying removal/about rebuild/process basement/case-2 rebuild/case-2 residential/case-2
@@ -48,7 +49,8 @@ band: Water coming through an Old Town ceiling?
 related: south central mccormick paradise tempe gainey
 
 === mccormick | water-damage-restoration-mccormick-ranch | McCormick Ranch
-desc: Water damage restoration in McCormick Ranch, 85258. Slab leaks, aging pipes, lakeside humidity and wash flooding explained. Call (877) 492-3974, 24/7.
+title: Water Damage Restoration McCormick Ranch Scottsdale | 24/7
+desc: Water damage restoration in McCormick Ranch, 85258. Slab leaks, aging pipes, lakeside humidity and wash flooding, handled 24/7. Call (877) 492-3974.
 eyebrow: ZIP 85258, open 24/7
 lead: Water damage restoration in McCormick Ranch often means working around plumbing that is more than 40 years old. We find where the water went under tile and behind older walls, dry it out and put the room back.
 photos: aerial residential/about drying/process removal/case-2 mold/case-2 rebuild/case-1
@@ -97,7 +99,8 @@ band: Warm floor or damp wall in McCormick Ranch?
 related: gainey central oldtown paradise talkingstick north
 
 === gainey | water-damage-restoration-gainey-ranch | Gainey Ranch
-desc: Water damage restoration in Gainey Ranch, 85258. Drying and repair for two-story homes, villas and condos behind the gate. Call (877) 492-3974, 24/7.
+title: Water Damage Restoration Gainey Ranch, Scottsdale, AZ | 24/7
+desc: Water damage restoration in Gainey Ranch, 85258. Drying and repair for two-story homes, villas and condos behind the gate, 24/7. Call (877) 492-3974.
 eyebrow: ZIP 85258, open 24/7
 lead: Water damage restoration in Gainey Ranch often starts upstairs. A second-floor leak can reach the ceiling, the wall and the wood floor below before anyone notices. We stop the spread, dry each level and restore the finishes.
 photos: extraction contents/about storm/process removal/case-3 drying/case-1 dehu/case-2
