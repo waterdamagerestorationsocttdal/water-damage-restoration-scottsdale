@@ -429,7 +429,7 @@ def hub():
     groups = ''.join(f'<div class="group"><div><h2>{t}</h2><p>{s}</p></div>{related(k.split())}</div>' for t, s, k in GROUPS)
     assert sorted(k for g in GROUPS for k in g[2].split()) == sorted(BY_KEY)
     rows = ''.join(f'<tr><th scope="row">{esc(s)}</th><td><a href="{url(k)}">{esc(BY_KEY[k]["name"])}</a></td></tr>' for s, k in SYMPTOMS)
-    main = f'''{hero(photo, '<li><a href="/">Home</a></li><li aria-current="page">Services</li>', 'All 17 services', 'Water Damage Restoration Services in Scottsdale, AZ', 'From the first pump to the last coat of paint. Find your situation below, or call and describe it, and we will point you to the right starting place.')}
+    main = f'''{hero(photo, '<li><a href="/">Home</a></li><li aria-current="page">Services</li>', 'All 17 services', 'Water Damage Restoration Services in Scottsdale, AZ', 'Water damage restoration services in Scottsdale run from the first pump to the last coat of paint. Find your situation below, or call and describe it, and we will point you to the right starting place.')}
 
 <section class="section ice">
   <div class="wrap split pick-row">
@@ -453,7 +453,7 @@ def hub():
         crumbs_schema('services', [('Home', '/'), ('Services', '/services/')]),
         {'@type': 'ItemList', '@id': f'{SITE}/services/#list', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': p['name'], 'url': f"{SITE}/{p['slug']}/"} for i, p in enumerate(PAGES, 1)]},
     ]
-    document('services', f'Water Damage Services Scottsdale, AZ | 24/7 | {BRAND}', 'All 17 water damage services for Scottsdale homes and businesses: extraction, drying, mold, sewage, flood, fire, contents and rebuilding. Find yours fast.', graph, main)
+    document('services', f'Water Damage Services Scottsdale, AZ | 24/7 | {BRAND}', 'Water damage restoration services in Scottsdale for homes and businesses: extraction, drying, mold, sewage, flood, fire, contents and rebuilding.', graph, main)
 
 
 def area_photo(ref):
@@ -622,7 +622,7 @@ def area_hub():
     groups = ''.join(f'<div class="group"><div><h2>{t}</h2><p>{s}</p></div>{area_cards(k.split())}</div>' for t, s, k in AREA_GROUPS)
     rows = ''.join(f'<tr><th scope="row"><a href="{url(k)}">{esc(AREA_BY_KEY[k]["name"])}</a></th><td>{esc(x)}</td></tr>' for k, x in AREA_WATCH)
     photo = f'<img class="hero-art whole" src="{HERO_PHOTO}-1553.webp" srcset="{HERO_PHOTO}-900.webp 900w, {HERO_PHOTO}-1553.webp 1553w" sizes="100vw" width="1553" height="1013" alt="{HERO_ALT}" fetchpriority="high">'
-    main = f'''{hero(photo, '<li><a href="/">Home</a></li><li aria-current="page">Areas</li>', 'Scottsdale and nearby cities', 'Water Damage Restoration Areas in and Around Scottsdale', 'Nine Scottsdale neighborhoods and six nearby communities. Open yours to see what usually goes wrong there, how the work runs and who else to call.')}
+    main = f'''{hero(photo, '<li><a href="/">Home</a></li><li aria-current="page">Areas</li>', 'Scottsdale and nearby cities', 'Water Damage Restoration Areas in and Around Scottsdale', 'Water damage restoration in Scottsdale and nearby cities, sorted by area: nine neighborhoods and six communities. Open yours to see what usually goes wrong there, how the work runs and who else to call.')}
 
 <section class="section ice">
   <div class="wrap">{groups}</div>
@@ -847,7 +847,7 @@ def faq_page():
     <div class="qa">{qa}</div>
   </div>
 </section>'''
-    main = f'''{hero(hero_image(BY_KEY[p['hero']]), '<li><a href="/">Home</a></li><li aria-current="page">FAQ</li>', p['eyebrow'], 'Water Damage Questions, Answered for Scottsdale', p['lead'])}
+    main = f'''{hero(hero_image(BY_KEY[p['hero']]), '<li><a href="/">Home</a></li><li aria-current="page">FAQ</li>', p['eyebrow'], 'Water Damage Restoration FAQ in Scottsdale, AZ', p['lead'])}
 
 <section class="section paper">
   <div class="wrap split pick-row">

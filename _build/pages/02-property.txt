@@ -1,7 +1,7 @@
 === basement | basement-water-damage-repair-scottsdale | Basement Water Damage Repair
 desc: Basement water damage repair in Scottsdale homes: window wells, wall seepage, sump failures and finished rooms. Causes, drying and what insurance covers.
 eyebrow: For the homes that have one
-lead: Basements are uncommon here, and that is part of the problem: few people know what a wet one needs. We remove the water, find how it got in, dry the walls and repair the finished space.
+lead: Basement water damage repair in Scottsdale is its own kind of job: few homes here have a basement, so few people know what a wet one needs. We remove the water, find how it got in, dry the walls and repair the finished space.
 hero: photo
 heroalt: Basement after a water loss: the bottom of the drywall is cut away along the wall and the concrete floor is bare beside the stairs
 card: Window wells, sump failures and wet finished basements.
@@ -55,7 +55,7 @@ related: flood dehu drying extraction moldinsp rebuild
 === residential | residential-water-damage-restoration-scottsdale | Residential Water Damage Restoration
 desc: Residential water damage restoration for Scottsdale houses, condos and second homes. What to expect with family, pets, HOAs and insurance.
 eyebrow: Houses, condos and second homes
-lead: This is your home, not a job site. We dry and repair it while keeping your family, pets and routine in mind, and we explain each step in plain words before it happens.
+lead: Residential water damage restoration in Scottsdale happens in your home, not on a job site. We dry and repair it while keeping your family, pets and routine in mind, and we explain each step in plain words before it happens.
 hero: photo
 heroalt: Residential water damage restoration: a technician extracts water from a rug on a wet hardwood living room floor beside air movers and a dehumidifier
 card: Whole-home help for houses, condos and second homes.
@@ -109,7 +109,7 @@ related: extraction drying contents rebuild moldinsp commercial
 === commercial | commercial-water-damage-restoration-scottsdale | Commercial Water Damage Restoration
 desc: Commercial water damage restoration in Scottsdale for offices, shops, restaurants, hotels and HOA buildings. Work planned around your opening hours.
 eyebrow: Offices, shops, restaurants and HOAs
-lead: For a business, the building is only half the loss. Every closed day costs you too. We plan extraction and drying around your hours, keep safe areas open and give each party the records they need.
+lead: Commercial water damage restoration in Scottsdale has to save more than the building, because every closed day costs you too. We plan extraction and drying around your hours, keep safe areas open and give each party the records they need.
 hero: photo
 heroalt: Commercial water damage restoration in an office lobby: one technician sets up a dehumidifier and air mover while another extracts water beside a damaged reception desk
 card: Drying for offices, shops, restaurants and HOA buildings.
@@ -163,7 +163,7 @@ related: extraction drying mitigation contents sewage residential
 === sewage | sewage-cleanup-scottsdale | Sewage Cleanup
 desc: Sewage cleanup in Scottsdale for toilet overflows, drain backups and sewer line failures. Safety steps, what must go and who pays for the line.
 eyebrow: Contaminated water, handled safely
-lead: Keep people and pets out and stop using the drains. We remove the sewage, take out what it soaked, wash and disinfect what stays, then dry the area so it is safe to use again.
+lead: Sewage cleanup starts with two rules: keep people and pets out, and stop using the drains. We remove the sewage, take out what it soaked, wash and disinfect what stays, then dry the area so it is safe to use again.
 hero: photo
 heroalt: Two workers in orange safety gear lower a suction hose into an open sewer manhole
 card: Contaminated material out, hard surfaces sanitized.

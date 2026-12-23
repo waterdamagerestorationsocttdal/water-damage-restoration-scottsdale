@@ -2,7 +2,7 @@
 place: South Scottsdale, AZ 85257
 desc: Water damage restoration in South Scottsdale, 85257. Old drains, worn pipes and slab leaks in 1950s to 70s homes. Free inspection. Call (877) 492-3974.
 eyebrow: ZIP 85257, open 24/7
-lead: Nearly half the homes in 85257 were built before 1970, and many still drain through the original pipe. If water is coming up, down or through a wall, call now. We extract it, dry the house and repair the damage.
+lead: Water damage restoration in South Scottsdale often leads back to an original drain, since nearly half the homes in 85257 were built before 1970. If water is coming up, down or through a wall, call now. We extract it, dry the house and repair the damage.
 photos: basement removal/about mitigation/process sewage/case-3 drying/case-2 contents/case-1
 card: 1950s to 70s ranch homes with aging drains. ZIP 85257.
 -- about: In an older home, the first leak is rarely the only weak spot
@@ -59,7 +59,7 @@ related: oldtown central tempe talkingstick mccormick phoenix
 place: Central Scottsdale, AZ 85250
 desc: Water damage restoration in Central Scottsdale, 85250. Patio home leaks, HOA questions and greenbelt flooding, 24/7. Free inspection. Call (877) 492-3974.
 eyebrow: ZIP 85250, open 24/7
-lead: A third of the homes in 85250 share a wall with a neighbor, and Indian Bend Wash runs past many of the rest. Call for a free inspection. We will find the water, dry it and sort out the paperwork with you.
+lead: Water damage restoration in Central Scottsdale often involves a neighbor, because a third of the homes in 85250 share a wall. Indian Bend Wash runs past many of the rest. Call for a free inspection. We will find the water, dry it and sort out the paperwork with you.
 photos: residential drying/about storm/process residential/case-2 mitigation/case-1 flood/case-1
 card: Patio homes, townhomes and the Indian Bend greenbelt. ZIP 85250.
 -- about: One-story patio homes, shared walls and a park built to flood
@@ -114,9 +114,9 @@ related: mccormick oldtown gainey paradise south talkingstick
 
 === talkingstick | water-damage-restoration-talking-stick | Talking Stick
 place: Talking Stick, AZ 85256
-desc: Water damage help near Talking Stick, AZ 85256, for hotels, restaurants, offices, shops and homes along the Loop 101. Call (877) 492-3974, 24/7.
+desc: Water damage restoration near Talking Stick, AZ 85256, for hotels, restaurants, offices, shops and homes along the Loop 101. Call (877) 492-3974, 24/7.
 eyebrow: ZIP 85256, call 24/7
-lead: A wet hotel corridor, office suite or dining room costs you more every hour it stays closed. Call with your address in 85256, and we will confirm coverage and access rules first, then plan the drying around your guests and staff.
+lead: Water damage restoration near Talking Stick is a race to reopen, because a wet hotel corridor, office suite or dining room costs you more every hour. Call with your address in 85256, and we will confirm coverage and access rules first, then plan the drying around your guests and staff.
 photos: commercial commercial/about commercial/process commercial/case-2 rebuild/case-1 commercial/case-1
 card: Hotels, restaurants, offices and homes east of the 101. ZIP 85256.
 -- about: Water damage where the business cannot simply close
