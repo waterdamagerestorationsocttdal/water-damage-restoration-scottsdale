@@ -37,7 +37,7 @@ Header, footer, call bar and the CSS version come from the homepage, so run the 
 
 All 17 pages and the `/services/` hub are published. To hold a page back, set `LIVE` in `_build/build.py` to the keys that should be published; links to the others are then left out of page content, and the hub is not rebuilt.
 
-Do not link to other websites. The one exception is the Instagram profile in the footer. Name a source in plain text instead. The build stops if a page text contains an outside link.
+Do not link to other websites. The only exceptions are the Instagram and Facebook logos in the footer. Name a source in plain text instead. The build stops if a page text contains an outside link.
 
 In the text files, `[label](mold)` links to another service by its key, `> mold` at the end of a problem row sets its link, and ` :: ` separates title and text.
 
