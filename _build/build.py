@@ -880,7 +880,7 @@ def faq_page():
     names = [q for q, _ in everything]
     assert len(names) == len(set(names)), 'A question appears twice'
     graph = [
-        {**faq_schema(slug, everything), 'name': 'Water damage questions and answers for Scottsdale, AZ', 'url': f'{SITE}/{slug}/', 'about': {'@id': f'{SITE}/#business'}, 'breadcrumb': {'@id': f'{SITE}/{slug}/#breadcrumb'}},
+        {**faq_schema(slug, everything), 'name': 'Water damage restoration questions and answers for Scottsdale, AZ', 'description': p['desc'], 'url': f'{SITE}/{slug}/', 'about': {'@id': f'{SITE}/#business'}, 'breadcrumb': {'@id': f'{SITE}/{slug}/#breadcrumb'}},
         crumbs_schema(slug, [('Home', '/'), ('FAQ', f'/{slug}/')]),
     ]
     document(slug, p['title'], p['desc'], graph, main)

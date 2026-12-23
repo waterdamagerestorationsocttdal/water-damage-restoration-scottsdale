@@ -1,8 +1,8 @@
 === faq | faq | FAQ
-title: Water Damage FAQ Scottsdale, AZ | Straight Answers
-desc: Straight answers for Scottsdale homeowners on water damage: first steps, drying time, mold, floors, ceilings, sewage, cost, insurance and repairs.
+title: Water Damage Restoration FAQ | Scottsdale, AZ
+desc: Water damage restoration in Scottsdale, AZ: 72 straight answers on first steps, drying time, mold, floors, ceilings, sewage, cost and insurance.
 eyebrow: 12 topics, open 24 hours
-lead: Find your problem, read the short answer, and know what to do next. If water is still running, shut it off and call before you read.
+lead: Water damage restoration in Scottsdale raises a lot of questions, usually in a hurry. Find your problem below and read the short answer. If water is still running, shut it off and call us first.
 hero: drying
 band: Still have a question?
 related: extraction drying mold sewage flood rebuild
