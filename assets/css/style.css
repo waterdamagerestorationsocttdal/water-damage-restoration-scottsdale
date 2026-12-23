@@ -131,6 +131,9 @@ main p a,main dd a{text-decoration-color:var(--accent);text-decoration-thickness
   .drop-wide .drop-all{display:flex;align-items:flex-end;margin:0;padding:22px 20px;font-size:17px}
   .drop-wide .drop-all::after{content:"";position:absolute;right:-50px;top:-50px;width:230px;height:230px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,122,31,.35),transparent)}
 }
+@media (min-width:1100px) and (max-width:1199px){
+  #menu-services{left:calc(50% + 70px)}
+}
 @media (max-width:1099px){
   .header-call{display:none}
   .menu-btn{position:relative;z-index:3;flex:none;display:flex;align-items:center;justify-content:center;width:48px;height:48px;margin-left:auto;padding:0;border:0;border-radius:50%;background:var(--paper);color:var(--ink);cursor:pointer;font-size:0}
