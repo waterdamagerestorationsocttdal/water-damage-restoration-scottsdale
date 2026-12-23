@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the service, area, pricing and FAQ pages, the hubs and sitemap.xml from _build/pages, _build/areas and _build/main.
+"""Builds the service, area, pricing, FAQ and contact pages, the hubs and sitemap.xml from _build/pages, _build/areas and _build/main.
 
 Run from anywhere: python3 _build/build.py
 Header, footer and call bar are copied from index.html, so edit them there.
@@ -91,6 +91,7 @@ BY_KEY = {p['key']: p for p in PAGES}
 AREA_BY_KEY = {p['key']: p for p in AREAS}
 PRICING, = parse(HERE / 'main' / 'pricing.txt')
 FAQ, = parse(HERE / 'main' / 'faq.txt')
+CONTACT, = parse(HERE / 'main' / 'contact.txt')
 FAQ_TOPICS = 'emergency basics drying mold walls floors pipes floods cost insurance repairs working'.split()
 AREA_GROUPS = [
     ('Scottsdale neighborhoods', 'Nine parts of the city, from 1950s ranch homes to desert houses below Pinnacle Peak.', 'oldtown south central mccormick gainey dcranch grayhawk troon north'),
@@ -145,7 +146,7 @@ def rich(text):
         if m[2] in BY_KEY and m[2] not in LIVE:
             return m[1]
         href = url(m[2])
-        if not re.match(r'tel:|/(?!/)', href):
+        if not re.match(r'tel:|mailto:|/(?!/)', href):
             raise SystemExit(f'Unknown link target: {m[2]}')
         return f'<a href="{html.escape(href)}">{m[1]}</a>'
     return re.sub(r'\[([^\]]+)\]\((\S+?)\)(?=\W|$)', link, esc(text))
@@ -613,12 +614,29 @@ def area_page(p):
     document(slug, p['title'], p['desc'], graph, main)
 
 
-def area_hub():
-    p = AREA_HUB
+def map_section():
+    """The map and ZIP codes, taken from the homepage."""
     src = (ROOT / 'index.html').read_text()
     start = src.index('<svg class="map"')
     area_map = src[start:src.index('</svg>', start) + 6]
     zips = re.search(r'<ul class="zips">.*?</ul>', src)[0]
+    return f'''<section class="section navy grain areas-sec">
+  <div class="wrap">
+    <div class="intro"><p class="eyebrow">Map and ZIP codes</p><h2>Our service area</h2></div>
+    <div class="areas">
+      {area_map}
+      <div>
+        <h3>ZIP codes</h3>
+        {zips}
+        <p class="unsure">We also serve Paradise Valley, 85253, and Fountain Hills, 85268. In 85256, call first to confirm coverage. Not sure if we reach you? <a href="tel:+18774923974">Call (877) 492-3974</a> and give us your ZIP.</p>
+      </div>
+    </div>
+  </div>
+</section>'''
+
+
+def area_hub():
+    p = AREA_HUB
     assert sorted(k for g in AREA_GROUPS for k in g[2].split()) == sorted(AREA_BY_KEY) == sorted(k for k, _ in AREA_WATCH)
     groups = ''.join(f'<div class="group"><div><h2>{t}</h2><p>{s}</p></div>{area_cards(k.split())}</div>' for t, s, k in AREA_GROUPS)
     rows = ''.join(f'<tr><th scope="row"><a href="{url(k)}">{esc(AREA_BY_KEY[k]["name"])}</a></th><td>{esc(x)}</td></tr>' for k, x in AREA_WATCH)
@@ -641,19 +659,7 @@ def area_hub():
   </div>
 </section>
 
-<section class="section navy grain areas-sec">
-  <div class="wrap">
-    <div class="intro"><p class="eyebrow">Map and ZIP codes</p><h2>Our service area</h2></div>
-    <div class="areas">
-      {area_map}
-      <div>
-        <h3>ZIP codes</h3>
-        {zips}
-        <p class="unsure">We also serve Paradise Valley, 85253, and Fountain Hills, 85268. In 85256, call first to confirm coverage. Not sure if we reach you? <a href="tel:+18774923974">Call (877) 492-3974</a> and give us your ZIP.</p>
-      </div>
-    </div>
-  </div>
-</section>
+{map_section()}
 
 <section class="section frost">
   <div class="wrap faq">
@@ -887,6 +893,88 @@ def faq_page():
     document(slug, p['title'], p['desc'], graph, main)
 
 
+def contact_page():
+    p = CONTACT
+    slug = p['slug']
+    ways, ready, steps, others, faq = (p[k] for k in 'ways ready steps others faq'.split())
+    rows = ''.join(f'<tr><th scope="row">{esc(t)}</th><td>{rich(x)}</td></tr>' for t, x in ways['items'])
+    step_list = ''.join(f'<details name="steps" data-get="{html.escape(get)}"{" open" if i == 0 else ""}><summary>{esc(t)}</summary><p>{rich(x)}</p></details>' for i, (t, x, get) in enumerate(steps['items']))
+    numbers = ''.join(f'<li><h3>{esc(t)}</h3><p>{rich(x)}</p></li>' for t, x in others['items'])
+    main = f'''{hero(hero_image(BY_KEY[p['hero']]), '<li><a href="/">Home</a></li><li aria-current="page">Contact</li>', p['eyebrow'], 'Contact Water Damage Restoration in Scottsdale, AZ', p['lead'])}
+
+{form(None, p['band'])}
+
+<section class="section paper">
+  <div class="wrap split pick-row">
+    <div>
+      <p class="eyebrow">Which one to use</p>
+      <h2>{esc(ways['title'])}</h2>
+      <p>{rich(ways['sub'])}</p>
+      {PHONE}
+    </div>
+    <div class="table-wrap"><table class="pick"><thead><tr><th scope="col">What is going on</th><th scope="col">Best way to reach us</th></tr></thead><tbody>{rows}</tbody></table></div>
+  </div>
+</section>
+
+<section class="section ice">
+  <div class="wrap">
+    {intro('Before you call', ready)}
+    {cards(ready['items'], ' tick')}
+  </div>
+</section>
+
+<section class="section frost">
+  <div class="wrap proc">
+    <div class="proc-media"><div class="shot">
+      {area_photo(p['photo'])}
+      <div class="step-card" aria-hidden="true"><small>Step 1 of {len(steps['items'])}: you get</small><strong>{esc(steps['items'][0][2])}</strong><i style="width:20%"></i></div>
+    </div></div>
+    <div>
+      <p class="eyebrow">What to expect</p>
+      <h2>{esc(steps['title'])}</h2>
+      <div class="qa steps-list">{step_list}</div>
+    </div>
+  </div>
+</section>
+
+<section class="section paper">
+  <div class="wrap">
+    {intro('Other useful numbers', others)}
+    <ul class="proof">{numbers}</ul>
+  </div>
+</section>
+
+{map_section()}
+
+<section class="section frost" id="faq">
+  <div class="wrap faq">
+    <div>
+      <p class="eyebrow">Good questions</p>
+      <h2>{esc(faq['title'])}</h2>
+      <p>Looking for something else? See the <a href="/faq/">full FAQ</a>.</p>
+      {PHONE}
+    </div>
+    <div class="qa">{faq_html(faq['items'])}</div>
+  </div>
+</section>
+
+<section class="section ice">
+  <div class="wrap">
+    <div class="intro"><p class="eyebrow">What people call about</p><h2>Services you can ask for</h2><p>All part of our <a href="/">water damage restoration in Scottsdale</a>. See <a href="{HUB}">all services</a>.</p></div>
+    {related(p['related'].split())}
+  </div>
+</section>'''
+    business = {**PROVIDER, 'email': 'waterdamagerestorationsocttdal@gmail.com', 'contactPoint': {
+        '@type': 'ContactPoint', 'telephone': PROVIDER['telephone'], 'email': 'waterdamagerestorationsocttdal@gmail.com', 'contactType': 'customer service', 'areaServed': 'Scottsdale, AZ', 'availableLanguage': 'English', 'hoursAvailable': PROVIDER['openingHoursSpecification']}}
+    graph = [
+        {'@type': 'ContactPage', '@id': f'{SITE}/{slug}/#page', 'name': 'Contact Water Damage Restoration in Scottsdale, AZ', 'description': p['desc'], 'url': f'{SITE}/{slug}/', 'inLanguage': 'en-US', 'mainEntity': {'@id': f'{SITE}/#business'}, 'breadcrumb': {'@id': f'{SITE}/{slug}/#breadcrumb'}},
+        business,
+        crumbs_schema(slug, [('Home', '/'), ('Contact', f'/{slug}/')]),
+        faq_schema(slug, faq['items']),
+    ]
+    document(slug, p['title'], p['desc'], graph, main)
+
+
 if __name__ == '__main__':
     live = [p for p in PAGES if p['key'] in LIVE]
     for page in live:
@@ -898,8 +986,9 @@ if __name__ == '__main__':
     area_hub()
     pricing_page()
     faq_page()
+    contact_page()
     today = datetime.date.today().isoformat()
-    urls = ['/'] + (['/services/'] if HUB == '/services/' else []) + [f"/{p['slug']}/" for p in live] + [f"/{PRICING['slug']}/", f"/{FAQ['slug']}/", '/areas-we-serve/'] + [f"/{p['slug']}/" for p in AREAS]
+    urls = ['/'] + (['/services/'] if HUB == '/services/' else []) + [f"/{p['slug']}/" for p in live] + [f"/{PRICING['slug']}/", f"/{FAQ['slug']}/", f"/{CONTACT['slug']}/", '/areas-we-serve/'] + [f"/{p['slug']}/" for p in AREAS]
     (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod></url>\n' for u in urls) + '</urlset>\n')
     (ROOT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
     print(f'{len(live)} of {len(PAGES)} service pages and {len(AREAS)} area pages built')

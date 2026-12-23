@@ -1,6 +1,6 @@
 # Water Damage Restoration Scottsdale
 
-Website for waterdamagerestorationinscottsdaleaz.com. Plain HTML, CSS and JavaScript. The homepage is edited by hand. The service pages, area pages, pricing page, FAQ page and `sitemap.xml` are generated.
+Website for waterdamagerestorationinscottsdaleaz.com. Plain HTML, CSS and JavaScript. The homepage is edited by hand. The service pages, area pages, pricing page, FAQ page, contact page and `sitemap.xml` are generated.
 
 Preview: `python3 -m http.server 8000`, then open http://localhost:8000
 
@@ -79,6 +79,10 @@ Questions and answers for `/faq/` live in `_build/main/faq.txt`. The build write
 - Pressure, freezing, shut-off valve, meter test, sewer line: City of Scottsdale. Water heater life: Rheem. Air mover power use: Jon-Don.
 - Insurance: Arizona Department of Insurance and Financial Institutions (homeowners FAQ, storm and repair handouts), FEMA flood insurance fact sheet, United Policyholders and Texas Department of Insurance (CLUE).
 - Home sales: Nolo on Arizona seller disclosure, Arizona Realtors seller disclosure form. Costs: see the pricing page.
+
+## Contact page
+
+Text for `/contact-us/` lives in `_build/main/contact.txt`. The form is the same one as on the other pages, and the map and ZIP codes come from the homepage. Checked on 2026-12-23, recheck yearly: Scottsdale Water 480-312-5650 (City of Scottsdale), Southwest Gas 877-860-6020 (Southwest Gas safety page).
 
 ## Pricing page
 
