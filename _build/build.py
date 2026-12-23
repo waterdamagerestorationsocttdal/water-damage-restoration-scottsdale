@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the service and area pages, their hubs and sitemap.xml from _build/pages and _build/areas.
+"""Builds the service, area and pricing pages, the hubs and sitemap.xml from _build/pages, _build/areas and _build/main.
 
 Run from anywhere: python3 _build/build.py
 Header, footer and call bar are copied from index.html, so edit them there.
@@ -72,6 +72,9 @@ def parse(path):
                 page['checks'] = [x.strip() for x in line[8:].split('|')]
             elif sec == 'about':
                 page[sec]['items'].append(line)
+            elif re.match(r'note: |source: ', line):
+                k, _, v = line.partition(': ')
+                page[sec][k] = v
             elif re.match(r'band: |related: ', line):
                 k, _, v = line.partition(': ')
                 page[k] = v.split() if k == 'related' else v
@@ -86,6 +89,7 @@ PAGES = [p for f in sorted((HERE / 'pages').glob('*.txt')) for p in parse(f)]
 BY_KEY = {p['key']: p for p in PAGES}
 *AREAS, AREA_HUB = [p for f in sorted((HERE / 'areas').glob('*.txt')) for p in parse(f)]
 AREA_BY_KEY = {p['key']: p for p in AREAS}
+PRICING, = parse(HERE / 'main' / 'pricing.txt')
 AREA_GROUPS = [
     ('Scottsdale neighborhoods', 'Nine parts of the city, from 1950s ranch homes to desert houses below Pinnacle Peak.', 'oldtown south central mccormick gainey dcranch grayhawk troon north'),
     ('Nearby cities and communities', 'Six neighbors with their own housing, water systems and local rules.', 'paradise talkingstick phoenix mesa tempe fountain'),
@@ -670,6 +674,153 @@ def area_hub():
     document(p['slug'], 'Water Damage Restoration Areas We Serve | Scottsdale, AZ', 'Water damage restoration across Scottsdale, Paradise Valley, Phoenix, Mesa, Tempe and Fountain Hills. Find your area and its common causes of damage.', graph, main)
 
 
+def price_table(sec, heads, caption=''):
+    """Rows are label :: small print :: one or more prices."""
+    head = ''.join(f'<th scope="col">{esc(h)}</th>' for h in heads)
+    rows = ''.join(f'<tr><th scope="row">{esc(t)}<small>{esc(x)}</small></th>' + ''.join(f'<td>{esc(c)}</td>' for c in prices) + '</tr>' for t, x, *prices in sec['items'])
+    cap = f'<caption>{esc(caption)}</caption>' if caption else ''
+    return f'<div class="table-wrap" tabindex="0" role="region" aria-label="{html.escape(caption or sec["title"])}"><table>{cap}<thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
+
+
+def after(sec):
+    """The explanation and the source line under a table."""
+    return (f'<p class="price-note">{rich(sec["note"])}</p>' if 'note' in sec else '') + (f'<p class="source">{esc(sec["source"])}</p>' if 'source' in sec else '')
+
+
+def low_high(price):
+    """'$4 to $6' -> (4, 6)"""
+    return [float(x) for x in re.findall(r'\$([\d.]+)', price)]
+
+
+def pricing_page():
+    p = PRICING
+    slug = p['slug']
+    answer, quick, size, water, area, rooms, repairs, equipment, save, estimate, insurance, faq = (
+        p[k] for k in 'about quick size water area rooms repairs equipment save estimate insurance faq'.split())
+    first, *rest = answer['items']
+    national = [low_high(r[3]) for r in water['items']]
+    area_rows = {**area, 'items': [[t, x] + [f'${lo * int(n):,.0f} to ${hi * int(n):,.0f}' for lo, hi in national] for t, x, n in area['items']]}
+    room_rows = ''.join(f'<tr><th scope="row">{esc(t)}</th><td>{esc(x)}</td></tr>' for t, x in rooms['items'])
+    claims = ''.join(f'<div><h3>{esc(t)}</h3><p>{rich(x)}</p></div>' for t, x in insurance['items'])
+    main = f'''{hero(hero_image(BY_KEY[p['hero']]), '<li><a href="/">Home</a></li><li aria-current="page">Pricing</li>', p['eyebrow'], 'Water Damage Restoration Cost in Scottsdale, AZ', p['lead'])}
+
+<section class="section paper">
+  <div class="wrap split pick-row">
+    <div>
+      <p class="eyebrow">Short answer</p>
+      <h2>{esc(answer['title'])}</h2>
+      <p class="first">{rich(first)}</p>
+      {''.join(f'<p>{rich(x)}</p>' for x in rest)}
+      {PHONE}
+    </div>
+    {price_table(quick, ('Benchmark', 'Published range'))}
+  </div>
+</section>
+
+<section class="section ice" id="job-size">
+  <div class="wrap">
+    {intro('By job size', size)}
+    {price_table(size, ('Type of job', 'Published range'), 'Phoenix-area published prices, 2026')}
+    {after(size)}
+  </div>
+</section>
+
+<section class="section frost" id="water-type">
+  <div class="wrap">
+    {intro('By water type', water)}
+    {price_table(water, ('Water', 'Phoenix area / sq ft', 'National / sq ft'))}
+    {after(water)}
+    <h3 class="more-title">{esc(area['title'])}</h3>
+    <p class="price-note">{esc(area['sub'])}</p>
+    {price_table(area_rows, ('Wet area', 'Clean', 'Gray', 'Black'))}
+    {after(area)}
+  </div>
+</section>
+
+<section class="section paper" id="rooms">
+  <div class="wrap split pick-row">
+    <div>
+      <p class="eyebrow">By room</p>
+      <h2>{esc(rooms['title'])}</h2>
+      <p>{rich(rooms['sub'])}</p>
+      <div class="table-wrap"><table><thead><tr><th scope="col">Room</th><th scope="col">National range</th></tr></thead><tbody>{room_rows}</tbody></table></div>
+      {after(rooms)}
+    </div>
+    <div class="shot">{area_photo(p['photo'])}</div>
+  </div>
+</section>
+
+<section class="section ice" id="repairs">
+  <div class="wrap">
+    {intro('After the drying', repairs)}
+    {price_table(repairs, ('Work', 'National range'))}
+    {after(repairs)}
+  </div>
+</section>
+
+<section class="section frost" id="equipment">
+  <div class="wrap">
+    {intro('The daily charges', equipment)}
+    {price_table(equipment, ('Machine', 'Published rate'))}
+    {after(equipment)}
+  </div>
+</section>
+
+<section class="section navy" id="save">
+  <div class="wrap probs">
+    <div>
+      <p class="eyebrow">Spend less</p>
+      <h2>{esc(save['title'])}</h2>
+      <p>{rich(save['sub'])}</p>
+      {PHONE}
+    </div>
+    <ol>{''.join(f'<li><h3>{esc(t)}</h3><p>{rich(x)}</p></li>' for t, x in save['items'])}</ol>
+  </div>
+</section>
+
+<section class="section paper" id="estimate">
+  <div class="wrap">
+    {intro('Before you sign', estimate)}
+    <ul class="proof">{''.join(f'<li><h3>{esc(t)}</h3><p>{rich(x)}</p></li>' for t, x in estimate['items'])}</ul>
+  </div>
+</section>
+
+<section class="section ice" id="insurance">
+  <div class="wrap">
+    {intro('Insurance', insurance)}
+    <div class="cover claims">{claims}</div>
+    {after(insurance)}
+  </div>
+</section>
+
+<section class="section frost" id="faq">
+  <div class="wrap faq">
+    <div>
+      <p class="eyebrow">Good questions</p>
+      <h2>{esc(faq['title'])}</h2>
+      <p>Not sure what your home needs? See <a href="{HUB}">all services</a>.</p>
+      {PHONE}
+    </div>
+    <div class="qa">{faq_html(faq['items'])}</div>
+  </div>
+</section>
+
+<section class="section paper">
+  <div class="wrap">
+    <div class="intro"><p class="eyebrow">What you are paying for</p><h2>The services behind the price</h2><p>Each page explains the work, step by step. They are all part of our <a href="/">water damage restoration in Scottsdale</a>.</p></div>
+    {related(p['related'].split())}
+  </div>
+</section>
+
+{form(None, p['band'])}'''
+    graph = [
+        {'@type': 'WebPage', '@id': f'{SITE}/{slug}/#page', 'name': 'Water Damage Restoration Cost in Scottsdale, AZ', 'description': p['desc'], 'url': f'{SITE}/{slug}/', 'about': {'@id': f'{SITE}/#business'}, 'breadcrumb': {'@id': f'{SITE}/{slug}/#breadcrumb'}},
+        crumbs_schema(slug, [('Home', '/'), ('Pricing', f'/{slug}/')]),
+        faq_schema(slug, faq['items']),
+    ]
+    document(slug, p['title'], p['desc'], graph, main)
+
+
 if __name__ == '__main__':
     live = [p for p in PAGES if p['key'] in LIVE]
     for page in live:
@@ -679,8 +830,9 @@ if __name__ == '__main__':
     for page in AREAS:
         area_page(page)
     area_hub()
+    pricing_page()
     today = datetime.date.today().isoformat()
-    urls = ['/'] + (['/services/'] if HUB == '/services/' else []) + [f"/{p['slug']}/" for p in live] + ['/areas-we-serve/'] + [f"/{p['slug']}/" for p in AREAS]
+    urls = ['/'] + (['/services/'] if HUB == '/services/' else []) + [f"/{p['slug']}/" for p in live] + [f"/{PRICING['slug']}/", '/areas-we-serve/'] + [f"/{p['slug']}/" for p in AREAS]
     (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod></url>\n' for u in urls) + '</urlset>\n')
     (ROOT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
     print(f'{len(live)} of {len(PAGES)} service pages and {len(AREAS)} area pages built')

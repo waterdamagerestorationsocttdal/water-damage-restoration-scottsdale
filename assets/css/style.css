@@ -590,3 +590,11 @@ details[open]::details-content{block-size:auto}
   @view-transition{navigation:none}
 }
 .pick-row .btn{margin-top:24px}
+
+/* Pricing page */
+.price-note{max-width:70ch;margin-top:22px;color:#24364B}
+.more-title+.price-note{margin:-8px 0 20px}
+.split>div>.table-wrap{margin-top:28px}
+.split p.source{font-size:15px;color:var(--slate)!important}
+.claims p{margin-top:14px;font-size:16.5px;color:var(--slate)}
+@media (max-width:767px){table:has(td:nth-of-type(3)) :is(th,td){padding-inline:9px}}

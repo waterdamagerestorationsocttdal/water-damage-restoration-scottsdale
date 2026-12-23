@@ -1,0 +1,84 @@
+=== pricing | water-damage-restoration-cost-scottsdale | Pricing
+title: Water Damage Restoration Cost Scottsdale, AZ | 2026 Prices
+desc: What water damage restoration costs in Scottsdale: published 2026 prices by job size, water type, room and repair, plus how to read an estimate.
+eyebrow: Published prices, checked December 2026
+lead: See what Phoenix-area restorers and national cost guides publish, by job size, water type and room. Then get a free inspection for the number that matters, the one for your home.
+hero: mitigation
+photo: residential/process
+band: Want a real number for your home?
+related: extraction drying mitigation mold sewage rebuild
+-- about: How much does water damage restoration cost in Scottsdale?
+Most published ranges put a typical home water damage job between about $1,400 and $6,400. A small clean-water leak can stay under $1,500. Several wet rooms, sewage or a large rebuild can pass $15,000.
+There is no official Scottsdale price list. The figures on this page come from Phoenix-area restorers and national cost guides, so use them to judge a quote. They are not our prices. We inspect for free and put your price in writing before work starts.
+-- quick: Four numbers to compare
+Typical project, national :: Average $3,904, HomeAdvisor 2026 :: $1,409 to $6,400
+Typical home job, Phoenix area :: One local restorer’s published range :: $1,800 to $6,000
+Average project, national :: HomeGuide, February 2026 :: $2,000 to $6,000
+Full span, national :: From a small leak to a major loss, Angi :: $450 to $16,000
+-- size: Cost by size of the job | Find the row that sounds like your home. These are ranges that five Phoenix-area restorers publish on their own websites.
+Small clean-water leak :: One spot, caught early. Often 1 to 2 days of drying :: $450 to $1,500
+One wet room :: A supply line, dishwasher or water heater. Often 3 to 4 days :: $1,500 to $4,500
+Several rooms :: Water crossed a hallway or came through a ceiling. Often 4 to 6 days or more :: $4,000 to $15,000
+Large loss with floors and drywall removed :: Drying, demolition and more disposal :: $8,000 to $25,000+
+Sewage, high-end finishes or a major rebuild :: Stone, custom cabinets and wide-plank wood raise the total quickly :: $25,000 to $75,000+
+source: Ranges combine prices published by five Phoenix-area restorers, checked December 23, 2026. They define a job differently and do not all say if rebuilding is included, so the rows overlap.
+-- water: Cost per square foot by type of water | Dirty water costs more because more material is thrown away, and crews need protective gear and disinfectant. These rates cover extraction and drying, not rebuilding.
+Clean water (Category 1) :: Supply line, water heater, ice maker :: $3 to $4.50 :: $4 to $6
+Gray water (Category 2) :: Washing machine or dishwasher :: $4.50 to $7 :: $6 to $9
+Black water (Category 3) :: Sewage or flood water :: $7 to $10+ :: $9 to $12
+source: Phoenix-area column: one local restorer’s published 2026 rates. National column: HomeGuide, February 2026.
+-- area: What that means for your floor | Our arithmetic from the national rates above, for extraction and drying only.
+100 sq ft :: Small bathroom or laundry :: 100
+200 sq ft :: One bedroom :: 200
+500 sq ft :: Living room and hallway :: 500
+1,000 sq ft :: Most of one floor :: 1000
+note: Small jobs often cost more than this math suggests. Many restorers have a minimum charge, and equipment has to run for days even in a small room. Count wet walls too, not only the floor, and ask how the quote measured the area.
+-- rooms: Cost by room | Kitchens and laundry rooms cost more because cabinets and appliances sit on top of the water.
+Bathroom :: $500 to $4,500
+Laundry room :: $1,000 to $5,500
+Living room :: $1,500 to $6,000
+Kitchen :: $1,750 to $8,000
+source: National ranges from Fixr, January 2025, the latest version we found. Expect some increase since then.
+-- repairs: Cost of repairs, mold and sewage | Drying stops the damage. These are the items that can come after it, often as separate lines or a separate contract.
+Water-damaged ceiling :: Includes fixing the leak and replacing drywall :: $500 to $2,500
+Drywall :: Labor and materials :: $1.50 to $3.50 / sq ft
+Carpet replacement :: Labor and materials :: $2 to $8 / sq ft
+Hardwood flooring :: Labor and materials :: $7 to $25 / sq ft
+Mold inspection :: Before any removal :: $300 to $650
+Mold remediation :: Average total $1,500 to $6,000 :: $15 to $30 / sq ft
+Sewage cleanup, one room :: Before major repairs :: $2,000 to $3,000
+Sewage cleanup, several rooms :: Before major repairs :: $3,000 to $7,000
+source: National ranges from HomeGuide, August 2025 to February 2026.
+-- equipment: How drying equipment is billed | Equipment is usually charged per machine, per day. This is the line people question most, so check it first.
+Air mover :: Blows dry air across wet surfaces :: $22 to $35 / day
+Dehumidifier :: Pulls that moisture out of the air :: $85 to $145 / day
+Air scrubber :: Filters the air during mold or sewage work :: $80 to $140 / day
+note: Example: four air movers and one dehumidifier for four days comes to about $690 to $1,140 before labor. If a quote lists equipment, multiply machines by days and see if it matches. Then ask for the daily moisture readings, because they show whether another day is needed.
+source: Rates from the price lists of two restorers in Iowa and Michigan, as reported by WaterDamageRepair.Now in December 2026. We found no published Scottsdale list, so local rates may differ.
+-- save: How to keep the bill down | Five things you control, even in the middle of an emergency.
+Stop the water first :: Close the main valve. Every extra wet room adds floor area, equipment and days to the bill.
+Start drying the same day :: The EPA says to dry wet areas within 24 to 48 hours to prevent mold. [Mold remediation](mold) is a cost you can often avoid.
+Take photos before you move things :: Wide shots, close-ups and the water line. Clear records make an insurance claim easier to support.
+Ask what can be dried in place :: Clean water caught early may not mean new floors. Ask the reason for each item marked for removal.
+Compare the same scope :: One quote may include rebuilding and another may stop at drying. Line them up item by item before you compare totals.
+-- estimate: What a fair estimate shows | Ask for these in writing from any restorer, including us.
+Rooms and measurements :: Each wet room, with the area of floor and wall being treated.
+Water category :: Clean, gray or black, and the reason. It changes the rate and what must be removed.
+Equipment by the day :: The number of machines, the daily rate and the expected days.
+What is not included :: Plumbing, mold work, disposal and rebuilding are often separate. Ask who does each one.
+Changes to the price :: What happens if more wet material turns up behind a wall, and who approves it.
+A proper contract :: Arizona law (A.R.S. 32-1158) says a contract over $1,000 with a contractor must state the total price, the work, the dates, any deposit and the license number.
+-- insurance: What you pay and what insurance may pay | If the cause is covered, you usually pay your deductible and the policy pays the rest, up to its limits.
+Below your deductible :: A $1,200 repair with a $2,500 deductible is yours to pay. Filing brings no payment.
+Close to your deductible :: On a $3,000 repair with a $2,500 deductible, a claim pays about $500. Arizona’s insurance department warns that a claim near the deductible can raise your premium at renewal.
+Well above your deductible :: On an $8,000 covered repair with a $2,500 deductible, a claim pays about $5,500. The average US claim for water damage and freezing was $17,240 for 2020 to 2024, according to the Insurance Information Institute.
+note: These are examples, and your policy decides. Slow leaks and flood water are often excluded. We bill insurance directly when a loss is covered. See [what is often covered](/#insurance).
+-- faq: Water damage cost questions
+Can I get a price over the phone? :: You can get a rough idea, not a firm price. Tell us the source of the water, how many rooms are wet and when it started. The firm number comes after we measure moisture in the floors and walls, because water spreads further than it looks.
+Is the inspection free? :: Yes. We look at the damage, measure how far the water went and explain what needs drying, what needs removing and what can stay.
+How much does it cost to repair a ceiling with water damage? :: HomeGuide’s national range is $500 to $2,500 when the leak has to be fixed and the drywall replaced. A small patch and paint after the leak is fixed runs $200 to $500. A stain that keeps growing means the leak is still active, so fix that first.
+Does homeowners insurance cover water damage restoration? :: Often yes when the cause is sudden, such as a burst pipe. Often no when a leak went on for weeks or when flood water came in from outside. Flood needs its own policy. Sewer backup is often an optional add-on, so check yours.
+Will water damage go away on its own? :: No. A surface can look dry while the wall, pad or subfloor behind it is still wet. Trapped moisture can lead to mold, swollen wood and loose flooring, and those cost more than drying.
+How can I tell if water damage is permanent? :: Dry it first, then check. Stains and slight cupping in wood can often be repaired. Drywall that crumbles, particleboard that has swollen and flooring that has delaminated usually need replacing. Anything porous that soaked up sewage should go.
+Why are two quotes for the same damage so different? :: Usually the scope is different. One may cover drying only while the other includes removal, disposal and rebuilding. The number of machines and days also varies. Ask both for the same itemized list.
+Does the price include rebuilding? :: Not always. Drying and [rebuilding](rebuild) are often quoted separately, and the plumbing repair is usually a third bill. Ask before you sign, so the first number is not mistaken for the full cost.
