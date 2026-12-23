@@ -1,5 +1,6 @@
 === mold | mold-remediation-scottsdale | Mold Remediation
-desc: Mold remediation in Scottsdale: containment, safe removal and fixing the moisture that caused it. Signs, steps, EPA guidance and typical cost ranges.
+title: Mold Remediation Scottsdale, AZ | Safe Mold Removal
+desc: Mold remediation in Scottsdale: containment, safe removal and fixing the moisture that caused it. See signs, steps and typical costs. Call (877) 492-3974.
 eyebrow: Remove it, and the reason it grew
 lead: Mold remediation in Scottsdale homes goes further than painting over a stain, which hides it for a few weeks. We contain the area, remove the affected material, clean what stays and deal with the moisture, because without water it has no way back.
 hero: photo
@@ -53,7 +54,8 @@ band: Found mold, or smell it?
 related: moldinsp drying removal dehu rebuild sewage
 
 === moldinsp | mold-inspection-scottsdale | Mold Inspection
-desc: Mold inspection in Scottsdale: finding hidden moisture and growth with cameras and meters. When testing helps, when it does not, and what it costs.
+title: Mold Inspection Scottsdale, AZ | Find Hidden Moisture
+desc: Mold inspection in Scottsdale: cameras and meters find hidden moisture and growth. Learn when testing helps and what it usually costs. Call (877) 492-3974.
 eyebrow: Find the cause of the smell
 lead: Mold inspection in Scottsdale usually begins with a musty room, a stain that keeps returning, or symptoms that ease when you go away. The inspection finds out whether mold is there, how far it goes and what is keeping it wet.
 hero: photo
@@ -107,7 +109,8 @@ band: Something smells damp?
 related: mold drying removal dehu residential basement
 
 === contents | content-cleaning-and-restoration-scottsdale | Content Cleaning and Restoration
-desc: Content cleaning and restoration in Scottsdale for furniture, rugs, clothing, photos and electronics after water or smoke. What can be saved and how.
+title: Content Cleaning and Restoration Scottsdale, AZ | 24/7
+desc: Content cleaning and restoration in Scottsdale for furniture, rugs, clothing, photos and electronics after water or smoke damage. Call (877) 492-3974.
 eyebrow: The things inside the house
 lead: Content cleaning and restoration is for the things a new wall cannot replace, like your grandmother’s photos. We sort, pack, clean and dry belongings after water or smoke, and help you decide what is worth restoring and what is not.
 hero: plain wood | rack@66*1.7 boxes@88*1.2 frames@44 :: Belongings sorted on a rack with packed boxes
@@ -160,7 +163,8 @@ band: Belongings getting wet?
 related: removal fire drying dehu residential rebuild
 
 === rebuild | reconstruction-after-water-damage-scottsdale | Reconstruction After Water Damage
-desc: Reconstruction after water damage in Scottsdale: drywall, flooring, cabinets and paint, done once the structure is dry. Order of work, permits and costs.
+title: Reconstruction After Water Damage Scottsdale, AZ | Repairs
+desc: Reconstruction after water damage in Scottsdale: drywall, flooring, cabinets and paint, put back in order once the structure is dry. Call (877) 492-3974.
 eyebrow: Putting the rooms back
 lead: Reconstruction after water damage begins when the equipment is gone and you are left with bare studs and half a kitchen. We rebuild walls, floors, cabinets and finishes in the right order, and only after the readings show it is dry.
 hero: photo
@@ -214,7 +218,8 @@ band: Dry, but still in pieces?
 related: drying mitigation contents mold residential fire
 
 === fire | fire-and-smoke-damage-restoration-scottsdale | Fire and Smoke Damage Restoration
-desc: Fire and smoke damage restoration in Scottsdale: securing the home, drying hose water, removing soot and odor, and rebuilding. First steps and costs.
+title: Fire and Smoke Damage Restoration Scottsdale, AZ | 24/7
+desc: Fire and smoke damage restoration in Scottsdale: securing the home, drying hose water, removing soot and odor, then rebuilding. Call (877) 492-3974.
 eyebrow: After the fire department leaves
 lead: Fire and smoke damage restoration covers three kinds of damage: burned material, soot on everything else, and the water used to put the fire out. We secure the home, dry it, clean the smoke and rebuild what was lost.
 hero: soot concrete+water | sootmark@66*1.3 suit@85*1.2 :: Fire-damaged room with soot on the walls and water on the floor
@@ -267,7 +272,8 @@ band: Need help after a fire?
 related: contents drying rebuild storm biohazard mold
 
 === biohazard | biohazard-cleanup-scottsdale | Biohazard Cleanup
-desc: Biohazard cleanup in Scottsdale for trauma scenes, unattended deaths, hoarding and bodily fluids. Discreet, careful work and guidance on what to do first.
+title: Biohazard Cleanup Scottsdale, AZ | Discreet Help 24/7
+desc: Biohazard cleanup in Scottsdale for trauma scenes, unattended deaths, hoarding and bodily fluids. Discreet, careful help, 24/7. Call (877) 492-3974.
 eyebrow: Careful, private, respectful
 lead: Biohazard cleanup in Scottsdale homes and workplaces should not be left to a family or an employee. We contain the area, remove what is unsafe, disinfect what remains and leave the space fit to use, quietly and without judgment.
 hero: plain tile | zip@60*1.2 suit@80*1.35 bin@94*1.1 :: Worker in full protective gear beside a sealed doorway

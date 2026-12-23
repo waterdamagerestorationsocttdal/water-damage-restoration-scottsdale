@@ -41,6 +41,8 @@ Do not link to other websites. The one exception is the Instagram profile in the
 
 In the text files, `[label](mold)` links to another service by its key, `> mold` at the end of a problem row sets its link, and ` :: ` separates title and text.
 
+`title:` and `desc:` under each page are its meta title (60 characters at most) and meta description (155 at most). Start both with the page’s main keyword. The build stops if one is too long. The services hub keeps its pair in `_build/build.py`, and the homepage in `index.html`.
+
 ### Adding real photos
 
 Every service page has six photo spots, in the same places as the reference design. Until a photo exists the spot shows an illustration. Save the photo as WebP, under 90 KB, with this name, then run the build:
@@ -62,7 +64,7 @@ The "Common situations" rows describe typical jobs. They are not past customers.
 
 Text for the 15 area pages lives in `_build/areas/*.txt`, and the questions on `/areas-we-serve/` in `_build/areas/hub.txt`. The build writes them with the service pages. The map and Scottsdale ZIP codes on `/areas-we-serve/` come from the homepage.
 
-`photos:` lists the six photos in page order (hero, about, process, three situations). They are service photos, named `<service key>/<spot>`, so the alt text comes from that service. `related:` lists nearby areas by key. `place:` overrides the place name in the title and main heading. The `offer` section is optional.
+`photos:` lists the six photos in page order (hero, about, process, three situations). They are service photos, named `<service key>/<spot>`, so the alt text comes from that service. `related:` lists nearby areas by key. `place:` overrides the place name in the main heading. The `offer` section is optional.
 
 Keep every area page different: local buildings, water supply, flood history and contacts. City figures and project dates in these pages were checked in December 2026 and need a yearly look.
 

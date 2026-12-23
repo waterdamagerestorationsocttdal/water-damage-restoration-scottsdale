@@ -234,6 +234,8 @@ def form(selected, band):
 
 
 def document(path, title, desc, graph, main):
+    if len(title) > 60 or len(desc) > 155:
+        raise SystemExit(f'/{path}/: title is {len(title)} of 60 characters, description {len(desc)} of 155')
     img = f'{SITE}/assets/img/og-water-damage-restoration-scottsdale.jpg'
     data = json.dumps({'@context': 'https://schema.org', '@graph': graph}, indent=1, ensure_ascii=False).replace('</', '<\\/')
     q = html.escape
@@ -421,7 +423,7 @@ def service_page(p):
         crumbs_schema(slug, [('Home', '/'), ('Services', HUB), (name, f'/{slug}/')]),
         {'@type': 'FAQPage', '@id': f'{SITE}/{slug}/#faq', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': plain(x)}} for q, x in faq['items']]},
     ]
-    document(slug, f'{name} Scottsdale, AZ | 24/7 | {BRAND}', p['desc'], graph, main)
+    document(slug, p['title'], p['desc'], graph, main)
 
 
 def hub():
@@ -453,7 +455,7 @@ def hub():
         crumbs_schema('services', [('Home', '/'), ('Services', '/services/')]),
         {'@type': 'ItemList', '@id': f'{SITE}/services/#list', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': p['name'], 'url': f"{SITE}/{p['slug']}/"} for i, p in enumerate(PAGES, 1)]},
     ]
-    document('services', f'Water Damage Services Scottsdale, AZ | 24/7 | {BRAND}', 'Water damage restoration services in Scottsdale for homes and businesses: extraction, drying, mold, sewage, flood, fire, contents and rebuilding.', graph, main)
+    document('services', 'Water Damage Restoration Services Scottsdale, AZ | 24/7', 'Water damage restoration services in Scottsdale for homes and businesses: extraction, drying, mold, sewage, flood, fire and repairs. Call (877) 492-3974.', graph, main)
 
 
 def area_photo(ref):
@@ -603,13 +605,12 @@ def area_page(p):
 {form(None, p['band'])}'''
     city = p['key'] in CITIES
     place = {'@type': 'City' if city and p['key'] != 'talkingstick' else 'Place', 'name': name, 'containedInPlace': {'@type': 'State', 'name': 'Arizona'} if city else {'@type': 'City', 'name': 'Scottsdale'}}
-    title = f'Water Damage Restoration {where} | 24/7'
     graph = [
         {'@type': 'Service', '@id': f'{SITE}/{slug}/#service', 'name': f'Water Damage Restoration in {where}', 'serviceType': 'Water Damage Restoration', 'description': p['desc'], 'url': f'{SITE}/{slug}/', 'areaServed': place, 'provider': PROVIDER},
         crumbs_schema(slug, [('Home', '/'), ('Areas We Serve', '/areas-we-serve/'), (name, f'/{slug}/')]),
         faq_schema(slug, faq['items']),
     ]
-    document(slug, title, p['desc'], graph, main)
+    document(slug, p['title'], p['desc'], graph, main)
 
 
 def area_hub():
@@ -673,7 +674,7 @@ def area_hub():
         {'@type': 'ItemList', '@id': f'{SITE}/{p["slug"]}/#list', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': x['name'], 'url': f"{SITE}/{x['slug']}/"} for i, x in enumerate(AREAS, 1)]},
         faq_schema(p['slug'], p['faq']['items']),
     ]
-    document(p['slug'], 'Water Damage Restoration Areas We Serve | Scottsdale, AZ', 'Water damage restoration across Scottsdale, Paradise Valley, Phoenix, Mesa, Tempe and Fountain Hills. Find your area and its common causes of damage.', graph, main)
+    document(p['slug'], p['title'], p['desc'], graph, main)
 
 
 def price_table(sec, heads, caption=''):
