@@ -75,6 +75,15 @@ Text and prices for `/water-damage-restoration-cost-scottsdale/` live in `_build
 - Equipment day rates: waterdamagerepair.now, quoting price lists from Iowa and Michigan.
 - Insurance Information Institute (average claim), Arizona insurance department FAQ, EPA mold guide, A.R.S. 32-1158.
 
+## Homepage facts to recheck
+
+Checked in December 2026, recheck yearly:
+
+- Scottsdale Water, 480-312-5650, answers water emergencies 24 hours; owner's shut-off beside the meter box; sewer main and lateral split (City of Scottsdale). Stormwater office 480-312-2500.
+- June 22, 1972 flood (National Weather Service Phoenix); 1973 bond and 1985 dedication (Scottsdale Progress); 11-mile Greenbelt (City of Scottsdale).
+- What can be saved: EPA mold remediation guide, Table 1 (clean water only). Safety list: EPA and CDC flood cleanup pages.
+- Restaurants: Maricopa County adopted the 2017 FDA Food Code, sections 8-404.11 and 8-404.12. Medical offices: CDC guidance on reopening health facilities.
+
 ## Later pages
 
 The site already links to the cause and main pages in the site structure. Those pages do not exist yet, so the links in the header, footer and homepage return 404 until they are built. Build each page at the URL used in `index.html`.
