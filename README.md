@@ -1,6 +1,6 @@
 # Water Damage Restoration Scottsdale
 
-Website for waterdamagerestorationinscottsdaleaz.com. Plain HTML, CSS and JavaScript. The homepage is edited by hand. The service pages and `sitemap.xml` are generated.
+Website for waterdamagerestorationinscottsdaleaz.com. Plain HTML, CSS and JavaScript. The homepage is edited by hand. The service pages, area pages and `sitemap.xml` are generated.
 
 Preview: `python3 -m http.server 8000`, then open http://localhost:8000
 
@@ -58,9 +58,17 @@ Example: `assets/img/services/mold-remediation-scottsdale-about.webp`. Update th
 
 The "Common situations" rows describe typical jobs. They are not past customers. Replace them with real projects when there are some.
 
+## Area pages
+
+Text for the 12 area pages lives in `_build/areas/*.txt`, and the questions on `/areas-we-serve/` in `_build/areas/hub.txt`. The build writes them with the service pages. The map and Scottsdale ZIP codes on `/areas-we-serve/` come from the homepage.
+
+`photos:` lists the six photos in page order (hero, about, process, three situations). They are service photos, named `<service key>/<spot>`, so the alt text comes from that service. `related:` lists nearby areas by key.
+
+Keep every area page different: local buildings, water supply, flood history and contacts. City figures and project dates in these pages were checked in December 2026 and need a yearly look.
+
 ## Later pages
 
-The site already links to the cause, area, cost and main pages in the site structure. Those pages do not exist yet, so the links in the header, footer and homepage return 404 until they are built. Build each page at the URL used in `index.html`.
+The site already links to the cause, cost and main pages in the site structure. Those pages do not exist yet, so the links in the header, footer and homepage return 404 until they are built. Build each page at the URL used in `index.html`.
 
 ## Fonts
 
