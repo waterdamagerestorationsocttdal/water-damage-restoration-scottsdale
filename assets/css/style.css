@@ -461,6 +461,12 @@ details[open]::details-content{block-size:auto}
 .footer li a:hover,.footer li a:focus-visible{background-size:100% 1.5px}
 .footer .nap{margin-top:14px;color:var(--mist)}
 .footer .two{grid-template-columns:1fr 1fr;column-gap:20px}
+.footer .social{display:flex;gap:12px;margin-top:20px}
+.footer .social a,.footer .social span{display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:12px}
+.footer .social .ig{background:radial-gradient(circle at 30% 107%,#fdf497 0,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
+.footer .social .ig:hover,.footer .social .ig:focus-visible{background-size:auto}
+.footer .social .ig svg{width:26px;fill:#fff}
+.footer .social .fb svg{width:44px;border-radius:50%;background:#fff;fill:#0866ff}
 .foot-brand a{display:inline-block;padding:12px 18px;border-radius:999px;background:#fff}
 .foot-brand img{width:230px}
 .foot-call{display:inline-block;margin-top:20px;font:700 1.7rem/1.2 var(--head);letter-spacing:-.02em;color:var(--accent)}
