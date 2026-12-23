@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the service, area and pricing pages, the hubs and sitemap.xml from _build/pages, _build/areas and _build/main.
+"""Builds the service, area, pricing and FAQ pages, the hubs and sitemap.xml from _build/pages, _build/areas and _build/main.
 
 Run from anywhere: python3 _build/build.py
 Header, footer and call bar are copied from index.html, so edit them there.
@@ -90,6 +90,8 @@ BY_KEY = {p['key']: p for p in PAGES}
 *AREAS, AREA_HUB = [p for f in sorted((HERE / 'areas').glob('*.txt')) for p in parse(f)]
 AREA_BY_KEY = {p['key']: p for p in AREAS}
 PRICING, = parse(HERE / 'main' / 'pricing.txt')
+FAQ, = parse(HERE / 'main' / 'faq.txt')
+FAQ_TOPICS = 'emergency basics drying mold walls floors pipes floods cost insurance repairs working'.split()
 AREA_GROUPS = [
     ('Scottsdale neighborhoods', 'Nine parts of the city, from 1950s ranch homes to desert houses below Pinnacle Peak.', 'oldtown south central mccormick gainey dcranch grayhawk troon north'),
     ('Nearby cities and communities', 'Six neighbors with their own housing, water systems and local rules.', 'paradise talkingstick phoenix mesa tempe fountain'),
@@ -821,6 +823,69 @@ def pricing_page():
     document(slug, p['title'], p['desc'], graph, main)
 
 
+def faq_page():
+    p = FAQ
+    slug = p['slug']
+    topics = [(k, p[k]) for k in FAQ_TOPICS]
+    quick = ''.join(f'<tr><th scope="row">{esc(q)}</th><td>{rich(x)}</td></tr>' for q, x in p['quick']['items'])
+    jump = ''.join(f'<li><a href="#{k}">{esc(t["title"])}</a></li>' for k, t in topics)
+    sections = ''
+    for i, (k, t) in enumerate(topics):
+        qa = faq_html(t['items'])
+        if i:  # only the first answer on the page starts open
+            qa = qa.replace('<details open>', '<details>', 1)
+        sections += f'''
+
+<section class="section tight {('paper', 'ice', 'frost')[i % 3]}" id="{k}">
+  <div class="wrap faq">
+    <div>
+      <p class="eyebrow">Topic {i + 1} of {len(topics)}</p>
+      <h2>{esc(t['title'])}</h2>
+      <p>{rich(t['sub'])}</p>
+      {PHONE if i % 3 == 0 else ''}
+    </div>
+    <div class="qa">{qa}</div>
+  </div>
+</section>'''
+    main = f'''{hero(hero_image(BY_KEY[p['hero']]), '<li><a href="/">Home</a></li><li aria-current="page">FAQ</li>', p['eyebrow'], 'Water Damage Questions, Answered for Scottsdale', p['lead'])}
+
+<section class="section paper">
+  <div class="wrap split pick-row">
+    <div>
+      <p class="eyebrow">Short on time?</p>
+      <h2>{esc(p['quick']['title'])}</h2>
+      <p>{rich(p['quick']['sub'])}</p>
+      {PHONE}
+    </div>
+    <div class="table-wrap"><table class="pick"><thead><tr><th scope="col">Question</th><th scope="col">Short answer</th></tr></thead><tbody>{quick}</tbody></table></div>
+  </div>
+</section>
+
+<section class="section tight frost" id="topics">
+  <div class="wrap">
+    <div class="intro"><p class="eyebrow">Pick a topic</p><h2>What do you need to know?</h2></div>
+    <ul class="links">{jump}</ul>
+  </div>
+</section>{sections}
+
+<section class="section ice">
+  <div class="wrap">
+    <div class="intro"><p class="eyebrow">Go deeper</p><h2>See how each job is done</h2><p>These pages explain the work step by step. They are all part of our <a href="/">water damage restoration in Scottsdale</a>.</p></div>
+    {related(p['related'].split())}
+  </div>
+</section>
+
+{form(None, p['band'])}'''
+    everything = [item for _, t in topics for item in t['items']]
+    names = [q for q, _ in everything]
+    assert len(names) == len(set(names)), 'A question appears twice'
+    graph = [
+        {**faq_schema(slug, everything), 'name': 'Water damage questions and answers for Scottsdale, AZ', 'url': f'{SITE}/{slug}/', 'about': {'@id': f'{SITE}/#business'}, 'breadcrumb': {'@id': f'{SITE}/{slug}/#breadcrumb'}},
+        crumbs_schema(slug, [('Home', '/'), ('FAQ', f'/{slug}/')]),
+    ]
+    document(slug, p['title'], p['desc'], graph, main)
+
+
 if __name__ == '__main__':
     live = [p for p in PAGES if p['key'] in LIVE]
     for page in live:
@@ -831,8 +896,9 @@ if __name__ == '__main__':
         area_page(page)
     area_hub()
     pricing_page()
+    faq_page()
     today = datetime.date.today().isoformat()
-    urls = ['/'] + (['/services/'] if HUB == '/services/' else []) + [f"/{p['slug']}/" for p in live] + [f"/{PRICING['slug']}/", '/areas-we-serve/'] + [f"/{p['slug']}/" for p in AREAS]
+    urls = ['/'] + (['/services/'] if HUB == '/services/' else []) + [f"/{p['slug']}/" for p in live] + [f"/{PRICING['slug']}/", f"/{FAQ['slug']}/", '/areas-we-serve/'] + [f"/{p['slug']}/" for p in AREAS]
     (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod></url>\n' for u in urls) + '</urlset>\n')
     (ROOT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
     print(f'{len(live)} of {len(PAGES)} service pages and {len(AREAS)} area pages built')
