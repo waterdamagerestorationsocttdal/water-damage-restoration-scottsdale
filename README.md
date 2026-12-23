@@ -60,9 +60,9 @@ The "Common situations" rows describe typical jobs. They are not past customers.
 
 ## Area pages
 
-Text for the 12 area pages lives in `_build/areas/*.txt`, and the questions on `/areas-we-serve/` in `_build/areas/hub.txt`. The build writes them with the service pages. The map and Scottsdale ZIP codes on `/areas-we-serve/` come from the homepage.
+Text for the 15 area pages lives in `_build/areas/*.txt`, and the questions on `/areas-we-serve/` in `_build/areas/hub.txt`. The build writes them with the service pages. The map and Scottsdale ZIP codes on `/areas-we-serve/` come from the homepage.
 
-`photos:` lists the six photos in page order (hero, about, process, three situations). They are service photos, named `<service key>/<spot>`, so the alt text comes from that service. `related:` lists nearby areas by key.
+`photos:` lists the six photos in page order (hero, about, process, three situations). They are service photos, named `<service key>/<spot>`, so the alt text comes from that service. `related:` lists nearby areas by key. `place:` overrides the place name in the title and main heading. The `offer` section is optional.
 
 Keep every area page different: local buildings, water supply, flood history and contacts. City figures and project dates in these pages were checked in December 2026 and need a yearly look.
 

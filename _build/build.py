@@ -87,12 +87,14 @@ BY_KEY = {p['key']: p for p in PAGES}
 *AREAS, AREA_HUB = [p for f in sorted((HERE / 'areas').glob('*.txt')) for p in parse(f)]
 AREA_BY_KEY = {p['key']: p for p in AREAS}
 AREA_GROUPS = [
-    ('Scottsdale neighborhoods', 'Seven parts of the city, from downtown condos to desert homes below Pinnacle Peak.', 'oldtown mccormick gainey dcranch grayhawk troon north'),
-    ('Nearby cities and towns', 'Five neighbors with their own housing, water systems and flood history.', 'paradise phoenix mesa tempe fountain'),
+    ('Scottsdale neighborhoods', 'Nine parts of the city, from 1950s ranch homes to desert houses below Pinnacle Peak.', 'oldtown south central mccormick gainey dcranch grayhawk troon north'),
+    ('Nearby cities and communities', 'Six neighbors with their own housing, water systems and local rules.', 'paradise talkingstick phoenix mesa tempe fountain'),
 ]
 CITIES = AREA_GROUPS[1][2].split()
 AREA_WATCH = [
     ('oldtown', 'Leaks between attached homes, flat roofs, very hard water'),
+    ('south', 'Cast-iron drains, galvanized pipe and the city’s hardest water'),
+    ('central', 'Low patio-home roofs, shared walls and the greenbelt'),
     ('mccormick', 'Slab leaks and worn shower pans in 1970s and 80s homes'),
     ('gainey', 'Second-floor bathrooms, laundry and attic AC drains'),
     ('dcranch', 'Reata Wash floodplain and first-generation water heaters'),
@@ -100,6 +102,7 @@ AREA_WATCH = [
     ('troon', 'Long leaks in seasonal homes, desert washes'),
     ('north', 'Sheet flow, mapped floodplains and long private water lines'),
     ('paradise', 'Hillside runoff and unseen leaks in large homes'),
+    ('talkingstick', 'Hotel, restaurant and office leaks, tribal permits'),
     ('phoenix', 'Old steel and cast-iron pipe, sewer blockages, rooftop AC'),
     ('mesa', 'Street flooding, flood irrigation and manufactured-home leaks'),
     ('tempe', 'Orangeburg sewer pipe, rentals and storm-damaged roofs'),
@@ -476,7 +479,7 @@ def area_page(p):
     slug, name = p['slug'], p['name']
     a, facts, risks, pro, cases, needs, who, faq = (p[k] for k in 'about facts risks process cases needs who faq'.split())
     top, about, process, *shots = p['photos'].split()
-    where = f'{name}, AZ' if p['key'] in CITIES or 'Scottsdale' in name else f'{name}, Scottsdale, AZ'
+    where = p.get('place') or (f'{name}, AZ' if p['key'] in CITIES or 'Scottsdale' in name else f'{name}, Scottsdale, AZ')
     first, *rest = a['items']
     rows = ''.join(f'<tr><th scope="row">{esc(t)}</th><td>{rich(x)}</td></tr>' for t, x in facts['items'])
     steps = ''.join(f'<details name="steps" data-get="{html.escape(get)}"{" open" if i == 0 else ""}><summary>{esc(t)}</summary><p>{rich(x)}</p></details>' for i, (t, x, get) in enumerate(pro['items']))
@@ -488,6 +491,14 @@ def area_page(p):
     for t, x in needs['items']:
         x, _, to = x.rpartition(' > ')
         services += f'<li><h3>{esc(t)}</h3><p>{rich(x)}</p><a href="{url(to)}">{esc(BY_KEY[to]["name"])}</a></li>'
+    offer = f'''
+
+<section class="section frost">
+  <div class="wrap">
+    {intro('When you call', p['offer'])}
+    {cards(p['offer']['items'], ' tick')}
+  </div>
+</section>''' if 'offer' in p else ''
     contacts = ''.join(f'<li><h3>{esc(t)}</h3><p>{rich(x)}</p></li>' for t, x in who['items'])
     main = f'''{hero(area_hero(top), f'<li><a href="/">Home</a></li><li><a href="/areas-we-serve/">Areas</a></li><li aria-current="page">{esc(name)}</li>', p['eyebrow'], f'Water Damage Restoration in {where}', p['lead'])}
 
@@ -515,7 +526,7 @@ def area_page(p):
     </div>
     <div class="table-wrap"><table class="pick"><tbody>{rows}</tbody></table></div>
   </div>
-</section>
+</section>{offer}
 
 <section class="section paper">
   <div class="wrap">
@@ -585,7 +596,7 @@ def area_page(p):
 
 {form(None, p['band'])}'''
     city = p['key'] in CITIES
-    place = {'@type': 'City' if city else 'Place', 'name': name, 'containedInPlace': {'@type': 'State', 'name': 'Arizona'} if city else {'@type': 'City', 'name': 'Scottsdale'}}
+    place = {'@type': 'City' if city and p['key'] != 'talkingstick' else 'Place', 'name': name, 'containedInPlace': {'@type': 'State', 'name': 'Arizona'} if city else {'@type': 'City', 'name': 'Scottsdale'}}
     title = f'Water Damage Restoration {where} | 24/7'
     graph = [
         {'@type': 'Service', '@id': f'{SITE}/{slug}/#service', 'name': f'Water Damage Restoration in {where}', 'serviceType': 'Water Damage Restoration', 'description': p['desc'], 'url': f'{SITE}/{slug}/', 'areaServed': place, 'provider': PROVIDER},
@@ -605,7 +616,7 @@ def area_hub():
     groups = ''.join(f'<div class="group"><div><h2>{t}</h2><p>{s}</p></div>{area_cards(k.split())}</div>' for t, s, k in AREA_GROUPS)
     rows = ''.join(f'<tr><th scope="row"><a href="{url(k)}">{esc(AREA_BY_KEY[k]["name"])}</a></th><td>{esc(x)}</td></tr>' for k, x in AREA_WATCH)
     photo = f'<img class="hero-art whole" src="{HERO_PHOTO}-1553.webp" srcset="{HERO_PHOTO}-900.webp 900w, {HERO_PHOTO}-1553.webp 1553w" sizes="100vw" width="1553" height="1013" alt="{HERO_ALT}" fetchpriority="high">'
-    main = f'''{hero(photo, '<li><a href="/">Home</a></li><li aria-current="page">Areas</li>', 'Scottsdale and nearby cities', 'Water Damage Restoration Areas in and Around Scottsdale', 'Seven Scottsdale neighborhoods and five nearby cities. Open yours to see what usually goes wrong there, how the work runs and who else to call.')}
+    main = f'''{hero(photo, '<li><a href="/">Home</a></li><li aria-current="page">Areas</li>', 'Scottsdale and nearby cities', 'Water Damage Restoration Areas in and Around Scottsdale', 'Nine Scottsdale neighborhoods and six nearby communities. Open yours to see what usually goes wrong there, how the work runs and who else to call.')}
 
 <section class="section ice">
   <div class="wrap">{groups}</div>
@@ -629,9 +640,9 @@ def area_hub():
     <div class="areas">
       {area_map}
       <div>
-        <h3>Scottsdale ZIP codes</h3>
+        <h3>ZIP codes</h3>
         {zips}
-        <p class="unsure">Paradise Valley is 85253 and Fountain Hills is 85268. Not sure if we reach you? <a href="tel:+18774923974">Call (877) 492-3974</a> and give us your ZIP.</p>
+        <p class="unsure">We also serve Paradise Valley, 85253, and Fountain Hills, 85268. In 85256, call first to confirm coverage. Not sure if we reach you? <a href="tel:+18774923974">Call (877) 492-3974</a> and give us your ZIP.</p>
       </div>
     </div>
   </div>

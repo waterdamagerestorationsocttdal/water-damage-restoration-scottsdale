@@ -125,6 +125,8 @@ main p a,main dd a{text-decoration-color:var(--accent);text-decoration-thickness
   .drop-panel li a:hover::after{opacity:1;transform:none}
   .drop-all{position:relative;overflow:hidden;display:block;margin-top:10px;padding:16px 14px;border-radius:12px;background:var(--navy);color:var(--accent);font-size:15px;font-weight:620;line-height:1.35}
   .drop-all:hover{text-decoration:underline;text-underline-offset:4px}
+  .drop-two .drop-panel{width:480px}
+  .drop-two ul{display:grid;grid-template-columns:1fr 1fr}
   .drop-wide .drop-panel{display:grid;grid-template-columns:1fr 230px;gap:14px;width:min(860px,80vw)}
   .drop-wide ul{columns:2;column-gap:4px}
   .drop-wide li{break-inside:avoid}

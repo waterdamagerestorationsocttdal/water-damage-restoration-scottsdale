@@ -192,7 +192,7 @@ Is it safe to clean up a small sewage spill myself? :: A small spill on tile can
 Can a tenant call you directly? :: Yes, in an emergency. Tell your landlord or manager right away, because the owner normally has to approve the work and the insurance claim.
 Do you cover all of Tempe? :: We are nearest to north Tempe, just below Scottsdale, and take calls from across the city. Tell us your cross streets and we will confirm when we can be there.
 band: Drain backing up in Tempe?
-related: oldtown mesa phoenix mccormick paradise gainey
+related: south oldtown mesa phoenix talkingstick paradise
 
 === fountain | water-damage-restoration-fountain-hills-az | Fountain Hills
 desc: Water damage restoration in Fountain Hills, AZ, 85268. Hillside runoff, washes, lower levels and seasonal homes, 24/7. Call (877) 492-3974.
