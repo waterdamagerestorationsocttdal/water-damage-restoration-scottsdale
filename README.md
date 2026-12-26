@@ -100,6 +100,16 @@ Checked in December 2026, recheck yearly:
 - What can be saved: EPA mold remediation guide, Table 1 (clean water only). Safety list: EPA and CDC flood cleanup pages.
 - Restaurants: Maricopa County adopted the 2017 FDA Food Code, sections 8-404.11 and 8-404.12. Medical offices: CDC guidance on reopening health facilities.
 
+## AI assistants
+
+The build writes these files, so change them in `_build/build.py`:
+
+- `robots.txt` names the AI crawlers that are welcome (`AI_BOTS`).
+- `llms.txt` is a summary of the site for AI assistants.
+- `.well-known/ai-catalog.json` lists one resource, `agent-skills/request-water-damage-help/SKILL.md`: how an AI agent should put someone in touch with us. The source is `SKILL.txt`, because GitHub Pages would turn a `.md` file into a web page. `_config.yml` makes GitHub Pages publish `.well-known`.
+
+PageSpeed Insights checks them under Agentic Browsing.
+
 ## Later pages
 
 The site already links to the cause and main pages in the site structure. Those pages do not exist yet, so the links in the header, footer and homepage return 404 until they are built. Build each page at the URL used in `index.html`.

@@ -166,6 +166,85 @@ FILLERS = [
 ]
 
 
+# AI crawlers named in robots.txt: search, training and pages a user asks an assistant to open.
+AI_BOTS = '''OAI-SearchBot ChatGPT-User GPTBot
+Claude-SearchBot Claude-User ClaudeBot
+PerplexityBot Perplexity-User
+Google-Extended Applebot-Extended Amazonbot meta-externalagent CCBot'''.split()
+
+
+def llms_txt():
+    """A summary of the site for AI assistants, in the format of llmstxt.org."""
+    def row(name, path, about):
+        return f'- [{name}]({SITE}{path}): {plain(about)}'
+    phone = f'- Phone: {NUMBER}\n' if NUMBER else ''
+    live = [p for p in PAGES if p['key'] in LIVE]
+    return f'''# {BRAND}
+
+> Water damage restoration in Scottsdale, Arizona, for homes and businesses: emergency water extraction, structural drying, mold remediation, sewage cleanup and repairs. Open 24 hours, 7 days a week.
+
+{phone}- Email: waterdamagerestorationsocttdal@gmail.com
+- Hours: open 24 hours, 7 days a week
+- Service area: Scottsdale, AZ and nearby areas
+- Licensed and insured, IICRC certified
+- Free inspection, same-day service, direct insurance billing
+- Prices: a written scope and price before work starts. Price ranges on the site are published market figures, not this business's own rates.
+
+## Main pages
+
+{row('Home', '/', 'Services, process, costs, insurance and common questions.')}
+{row('Water damage restoration cost', f"/{PRICING['slug']}/", PRICING['desc'])}
+{row('Questions and answers', f"/{FAQ['slug']}/", FAQ['desc'])}
+{row('Contact', f"/{CONTACT['slug']}/", 'Phone, email and request form, and what happens after you get in touch.' if NUMBER else 'Email and request form, and what happens after you get in touch.')}
+
+## Services
+
+{chr(10).join(row(p['name'], f"/{p['slug']}/", p['card']) for p in live)}
+
+## Areas
+
+{chr(10).join(row(p['name'], f"/{p['slug']}/", dict(AREA_WATCH)[p['key']] + '.') for p in AREAS)}
+
+## Optional
+
+{row('All services', '/services/', 'Every service on one page, sorted by problem.')}
+{row('All areas', f"/{AREA_HUB['slug']}/", AREA_HUB['desc'])}
+'''
+
+
+def agent_files():
+    """A catalog for AI agents (agenticresourcediscovery.org) and the one resource it lists: how to get help from us."""
+    skill = 'request-water-damage-help'
+    host = SITE.split('//')[1]
+    about = f'Get help from {BRAND} for a leak, flood, sewage backup, mold or storm damage in or near Scottsdale, Arizona.'
+    ways = (f'- Water still running or standing: give the person the number to call, {NUMBER}. The line is open 24 hours.\n' if NUMBER else '') + f'- {"Anything else" if NUMBER else "At any hour"}: the request form at {SITE}/contact-us/ or email waterdamagerestorationsocttdal@gmail.com.'
+    catalog = {'specVersion': '1.0', 'host': {'displayName': BRAND, 'documentationUrl': f'{SITE}/llms.txt'}, 'entries': [{
+        'identifier': f'urn:air:{host}:{skill}:skill', 'displayName': 'Request water damage help in Scottsdale', 'description': about,
+        'type': 'application/agent-skills+md', 'url': f'{SITE}/agent-skills/{skill}/SKILL.md',
+        'representativeQueries': ['Who can help with water damage in Scottsdale right now?', 'Book a free water damage inspection in Scottsdale, AZ', 'My ceiling is leaking in Scottsdale. Who should I contact?', 'How do I request water extraction in North Scottsdale?']}]}
+    # GitHub Pages removes the first header block, so the skill keeps its own.
+    return {'.well-known/ai-catalog.json': json.dumps(catalog, indent=2) + '\n', f'agent-skills/{skill}/SKILL.txt': f'''---
+permalink: /agent-skills/{skill}/SKILL.md
+---
+---
+name: {skill}
+description: {about} Use when someone needs water removed, a property dried or damage repaired there.
+---
+
+# Request water damage help in Scottsdale
+
+1. Safety first. If anyone is in danger, tell the person to call 911. If water is still running and it is safe, tell them to close the main shut-off valve and stay away from wet outlets.
+2. Ask for the address and ZIP code, where the water came from, when it started, whether it has stopped, and which rooms are wet.
+3. Choose the way to get in touch:
+
+{ways}
+
+4. The form needs a name, phone number and ZIP code. Show the person what will be sent, and send it only after they agree.
+
+Service area: Scottsdale, AZ and nearby areas ({SITE}/areas-we-serve/). The inspection is free. The price is given in writing after the inspection, so do not quote one. Typical market prices are at {SITE}/{PRICING['slug']}/.
+'''}
+
+
 def url(target):
     if target == 'home':
         return '/'
@@ -1028,5 +1107,9 @@ if __name__ == '__main__':
     today = datetime.date.today().isoformat()
     urls = ['/'] + (['/services/'] if HUB == '/services/' else []) + [f"/{p['slug']}/" for p in live] + [f"/{PRICING['slug']}/", f"/{FAQ['slug']}/", f"/{CONTACT['slug']}/", '/areas-we-serve/'] + [f"/{p['slug']}/" for p in AREAS]
     (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod></url>\n' for u in urls) + '</urlset>\n')
-    (ROOT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
+    (ROOT / 'robots.txt').write_text('# Search engines and AI assistants are welcome on every page.\nUser-agent: *\n' + ''.join(f'User-agent: {bot}\n' for bot in AI_BOTS) + f'Allow: /\n\nSitemap: {SITE}/sitemap.xml\n')
+    (ROOT / 'llms.txt').write_text(llms_txt())
+    for path, text in agent_files().items():
+        (ROOT / path).parent.mkdir(parents=True, exist_ok=True)
+        (ROOT / path).write_text(text)
     print(f'{len(live)} of {len(PAGES)} service pages and {len(AREAS)} area pages built')
