@@ -572,7 +572,7 @@ details[open]::details-content{block-size:auto}
 @keyframes unmask{from{clip-path:inset(0 0 100% 0 round 14px)}to{clip-path:inset(0 0 0 0 round 14px)}}
 @keyframes settle{from{scale:1.25}}
 .scrub .w{transition:color .4s}
-.scrub .w:not(.lit){color:#8496A9}
+.scrub .w:not(.lit){color:#586A80}
 .map.wait-map .road,.map.wait-map .wash{stroke-dasharray:1;stroke-dashoffset:1}
 .map.wait-map circle,.map.wait-map g text{opacity:0}
 .map.in-map .road,.map.in-map .wash{stroke-dasharray:1;animation:draw 1.6s var(--out) backwards}

@@ -1,6 +1,6 @@
 === faq | faq | FAQ
-title: Water Damage Restoration FAQ Scottsdale, AZ | 72 Answers
-desc: Water damage restoration in Scottsdale, AZ: 72 straight answers on first steps, drying time, mold, floors, ceilings, sewage, cost and insurance claims.
+title: Water Damage Restoration FAQ Scottsdale, AZ | 77 Answers
+desc: Water damage restoration in Scottsdale, AZ: 77 straight answers on first steps, drying time, mold, floors, ceilings, sewage, cost and insurance claims.
 eyebrow: 12 topics, open 24 hours
 lead: Water damage restoration in Scottsdale raises a lot of questions, usually in a hurry. Find your problem below and read the short answer. If water is still running, shut it off and call us first.
 hero: drying
@@ -72,6 +72,8 @@ Who is responsible for a sewer backup, me or the city? :: The City of Scottsdale
 What if my home has a basement or a sunken room? :: Do not step in until the power is off. These rooms take longer to dry, since concrete holds water and air barely moves. Water that seeps in through a wall is also a different insurance question from a pipe that burst inside. See [basement water damage](basement).
 -- cost: Cost | Short versions. The full price tables are on our pricing page.
 How much does water damage restoration cost in Scottsdale? :: Most published ranges put a typical home job between about $1,400 and $6,400. One small clean leak can stay under $1,500. Sewage, several rooms or a rebuild can pass $15,000. Those are market figures, not our prices. See the [full cost tables](/water-damage-restoration-cost-scottsdale/).
+Who is the most affordable water damage restoration service in Scottsdale? :: No public list ranks Scottsdale restorers by price, and many do not publish their rates, so the honest way to find out is to compare written quotes. Ours costs nothing: the inspection is free, and the price is in writing before work starts. Then use the [published price ranges](/water-damage-restoration-cost-scottsdale/) to judge any quote you get.
+Is there a cheap way to deal with a small leak? :: If the water was clean, the spot is small and nothing soaked in, you can often mop it up and run a fan yourself. Once water is under a floor, behind a baseboard or inside a wall, drying it yourself often costs more in the end. A free inspection tells you which one you have.
 What makes the price go up or down? :: How dirty the water is, how much material is wet, how long it sat, and how many machines run for how many days. Rebuilding is often a bigger number than drying. The one part you control is time. Fewer wet rooms means a smaller bill.
 Is water damage expensive to repair? :: It can be, but size matters more than the word damage. Patching and painting a small ceiling stain runs about $200 to $500 nationally, according to HomeGuide. FEMA says one inch of flood water can cause roughly $25,000 of damage to a home.
 Do you give free estimates? :: Yes. The inspection is free, and you get the scope and price in writing before work starts. You are free to compare it with another quote.
@@ -94,6 +96,9 @@ Do I have to tell buyers about past water damage in Arizona? :: Yes, if you know
 Are you open at night and on weekends? :: Yes. We are open 24 hours, 7 days a week.{{ If water is running, call [{phone}](phone) instead of using the form.||}}
 What will you ask me on the phone? :: Where the water is, where it came from, when it started, and if it has stopped. We also ask if it is clean or dirty, and for your ZIP code. If you know which rooms are wet and what the floors are made of, that helps us bring the right equipment.
 Are you licensed, insured and IICRC certified? :: Yes, we are licensed, insured and IICRC certified. Ask to see proof before you sign, with us or with anyone. Arizona generally requires a contractor license for jobs over $1,000 or that need a permit, and the Registrar of Contractors lets you look one up.
+What does IICRC certified mean? :: The IICRC is the Institute of Inspection, Cleaning and Restoration Certification. It certifies people in water damage and drying work, and its S500 standard is the guide the trade follows for water damage. Certified firms also sign its code of ethics.
+Which water damage service in Scottsdale is licensed and IICRC certified? :: Water Damage Restoration Scottsdale is licensed, insured and IICRC certified, and we are not the only one. Whoever you call, ask to see the proof. You can look up a license with the Arizona Registrar of Contractors and a certified firm on the IICRC website.
+How quickly can you come out in Scottsdale? :: We offer same-day service, and the line is open 24 hours. Tell us your ZIP code, any gate code and whether the water has stopped, and we will agree on a time.
 Do you work on condos, rentals and businesses? :: Yes. In a condo we also need the HOA or manager’s contact, since water may have crossed into another unit. For a [business](commercial), we plan the work around the parts that can stay open.
 Do you move furniture and belongings? :: Yes, we move what is in the way and lift the rest off wet floors. Tell us about anything fragile or valuable first. Soaked furniture, papers and photos can go through [contents cleaning](contents).
 Which areas do you serve? :: Scottsdale and nearby cities, including Paradise Valley, Phoenix, Mesa, Tempe and Fountain Hills. See [all areas](/areas-we-serve/), or call with your ZIP code if you are near the edge.
