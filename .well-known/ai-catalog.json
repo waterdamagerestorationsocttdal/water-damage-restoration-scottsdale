@@ -1,0 +1,22 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Water Damage Restoration Scottsdale",
+    "documentationUrl": "https://waterdamagerestorationinscottsdaleaz.com/llms.txt"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:waterdamagerestorationinscottsdaleaz.com:request-water-damage-help:skill",
+      "displayName": "Request water damage help in Scottsdale",
+      "description": "Get help from Water Damage Restoration Scottsdale for a leak, flood, sewage backup, mold or storm damage in or near Scottsdale, Arizona.",
+      "type": "application/agent-skills+md",
+      "url": "https://waterdamagerestorationinscottsdaleaz.com/agent-skills/request-water-damage-help/SKILL.md",
+      "representativeQueries": [
+        "Who can help with water damage in Scottsdale right now?",
+        "Book a free water damage inspection in Scottsdale, AZ",
+        "My ceiling is leaking in Scottsdale. Who should I contact?",
+        "How do I request water extraction in North Scottsdale?"
+      ]
+    }
+  ]
+}
