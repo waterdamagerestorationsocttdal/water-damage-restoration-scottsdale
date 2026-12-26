@@ -1,0 +1,478 @@
+=== musty-smell-no-visible-mold-scottsdale | mold | mold-in-corner-beside-window | Musty smell but no visible mold? Track it down room by room
+title: Musty Smell but No Mold? Track It Down in Scottsdale
+desc: A musty smell with no visible mold has a source you can narrow down. A room-by-room method for Scottsdale homes, using your nose and the AC switch.
+lead: A musty smell with no visible mold is still a clue. The EPA says to suspect hidden mold when a building smells moldy and you cannot see the source. You can find the right room yourself, with no equipment.
+rel: moldinsp mold drying
+## Use your AC as a detector
+1. Turn the system off for two hours with windows and inside doors closed.
+2. Walk in from outside and go room to room. Note where the smell is strongest, on a scale of one to five.
+3. Turn the fan on. If the smell comes from every vent within a minute, the source is in or near the air system.
+4. If only one room smells, the source is in that room or on the other side of its wall.
+Do it early in the morning. Your nose is fresher and the house has been still all night.
+## Usual suspects, by room
+| Room | Check here first
+| Bathroom | The wall behind the shower valve, the toilet base, the closet on the back side
+| Kitchen | Under the sink base, behind the dishwasher, behind the refrigerator
+| Laundry | Under the washer, the drain box in the wall
+| Bedroom | Outside corners, behind a headboard, below the window
+| Hall | The AC closet and the drain pan under the air handler
+| Garage wall | Water heater, softener
+## Smells that are not mold
+- **Rotten egg:** a dry drain trap. Run water for a minute. If you smell it near a gas appliance, leave and call the gas utility.
+- **Fishy or like hot plastic:** possible overheating wiring. Switch off the circuit and call an electrician.
+- **Wet dog in the first rain:** old carpet or pet stains reacting to humidity.
+- **Dusty and warm:** the first run of the heater in December. It passes in a day.
+- **Creosote bush outside:** that lovely desert rain smell. Enjoy it.
+## When the smell is at floor level
+Kneel down. If it is stronger there, suspect carpet pad, baseboard or slab. Pull back a carpet corner in a closet. Pad that is brown, stiff or crumbly was wet at some point, even if it is dry today.
+## Do not cover it up
+Sprays and ozone machines treat the air, not the wet spot. Neither do we suggest cutting holes at random. A thermal camera can show a cool patch, and a moisture meter confirms if it is wet. That usually means one small opening instead of five.
+## If tests are offered
+The EPA notes that in most cases, if visible mold is present, sampling is not needed. With a hidden source, finding the moisture is worth more than knowing the species. More on that in [mold inspection or mold testing](blog:mold-inspection-vs-mold-testing).
+? The smell only comes in summer. Why? :: The air conditioner is running, and humidity is higher during monsoon season. Look at the condensate drain and the closet around the air handler first.
+source: US Environmental Protection Agency.
+
+=== polybutylene-pipes-scottsdale | pipes | flashlight-on-pipe-under-ceiling-joists | Gray plastic pipe in your Scottsdale home? Check for polybutylene
+title: Polybutylene Pipes in Scottsdale: How to Check Yours
+desc: Polybutylene pipes went into many homes built from 1978 to 1995. How to spot them in a Scottsdale house, what tends to fail, and how to plan a repipe.
+lead: Polybutylene pipes are a quiet question mark in homes built from about 1978 to 1995. Large parts of Scottsdale went up in exactly those years, so it is worth five minutes with a flashlight.
+rel: residential drying gainey
+## How to recognize it
+- **Color:** usually gray, sometimes blue or black. Not white, and not the red and blue of modern PEX.
+- **Feel:** slightly flexible, with a dull surface.
+- **Stamp:** look for PB2110 printed along the pipe.
+- **Fittings:** copper or aluminum rings crimped around plastic or copper joints.
+Look where pipe comes out in the open: at the water heater, under sinks, behind toilets, and where the main enters the house. Copper stubs at the sink do not rule it out, because installers often changed to copper for the part you can see.
+## What goes wrong
+The pipe is known for failing at its fittings, and the inside can become brittle over time in chlorinated water. It gives little warning. A home can go 30 years without a drip and then have two leaks in a year.
+## Which Scottsdale homes to check first
+| Built | Chance worth checking
+| Before 1978 | Low. Copper or galvanized is likely, unless repiped
+| 1978 to 1995 | Check. This covers much of Gainey Ranch, Scottsdale Ranch and the central condos
+| After 1995 | Low
+## If you find it
+1. Do not panic, and do not start pulling on it. Moving old fittings can start a leak.
+2. Learn your [main shut-off](blog:find-main-water-shut-off-scottsdale) and close it when you travel.
+3. Have a plumber confirm the material and look at the visible fittings.
+4. Ask your insurer how they treat it. Some charge more, limit water cover, or ask for replacement.
+5. Get two repipe quotes, with drywall repair listed as its own line.
+## Repipe on your schedule, not the pipe's
+A planned repipe takes a few days, with small openings in chosen walls. An unplanned one starts with a wet ceiling, a hotel and drying machines. If you are already remodeling a kitchen or bath, that is the moment, since the walls are open anyway.
+## If a fitting has already let go
+These leaks often happen inside a wall or above a ceiling. Shut the main, not just the fixture valve, because the failed joint may be upstream of it. Then keep a piece of the failed pipe with its fitting. It helps the insurer and settles any debate about what the material was.
+We dry the wall while the plumber plans the repair. When half the ceiling is already open, it makes sense to ask whether the rest of the line should go at the same time.
+? Is polybutylene illegal? :: Homes that have it may keep it. It has not been accepted for new plumbing for many years. The question is risk, not legality.
+? Do I have to tell a buyer? :: Arizona sellers must disclose material facts they know, and the common disclosure form asks about plumbing. Talk to your agent.
+
+=== arizona-tenant-rights-water-damage | owners | rusty-water-stain-ceiling-corner | Renting in Scottsdale with water damage: your rights and next steps
+title: Arizona Tenant Rights for Water Damage in Scottsdale
+desc: Arizona tenant rights for water damage: written notice, the 5- and 10-day clocks, when you can repair and deduct, and what a Scottsdale renter should save.
+lead: Arizona tenant rights for water damage come down to one habit: put it in writing. The state's landlord and tenant act gives you real options, but most of its clocks start only when your landlord has notice.
+rel: drying mold residential
+## What the landlord owes you
+Under A.R.S. 33-1324, a landlord must keep the home fit and habitable, and must maintain the plumbing, electrical and cooling systems in good working order. A leaking pipe or a ceiling that drips falls inside that.
+## What you owe
+Use reasonable care, report problems, and do not cause them. If you, your family or your guest caused the leak, the remedies below generally do not apply.
+## The clocks
+| Situation | Law | What it allows
+| A problem that materially affects health and safety | 33-1361 | Written notice. The lease can end in 5 days if it is not fixed
+| Another serious breach of the lease | 33-1361 | Written notice. The lease can end in 10 days if it is not fixed
+| Smaller repair, cost under $300 or half a month's rent, whichever is more | 33-1363 | After 10 days' written notice, or sooner in an emergency, use a licensed contractor and deduct the cost
+| No water, no hot water, no cooling | 33-1364 | After reasonable notice, buy a substitute or stay elsewhere, within limits
+Repair and deduct has conditions. You must give an itemized statement and a lien waiver from the contractor. Skip a step and you may owe that rent. When the sum is large, talk to a lawyer or a tenant clinic first.
+## Do not simply stop paying rent
+It feels fair and it can get you evicted. Use the notice, keep paying, and claim your rights the way the law sets out.
+## A message you can send tonight
+"On [date and time] I found water coming from [place]. Photos are attached. It has reached [rooms]. Please confirm today who is coming and when. I am keeping the area clear and have [turned off the valve / placed buckets]. This is written notice under the Arizona Residential Landlord and Tenant Act."
+Send it by email or text, and by letter if the lease says so. Keep a screenshot.
+## Protect your things
+The landlord's insurance covers the building, not your couch. That is what renters insurance is for. Move belongings, photograph them, and see [what renters insurance covers after a leak](blog:renters-insurance-water-damage-scottsdale).
+## Ask for proof that it is dry
+You are entitled to ask what was done. A freshly painted wall that was never dried will smell by summer. Ask for the moisture readings. A landlord who paid for proper drying will have them and will be glad to show you.
+? Can I call you directly as a tenant? :: You can call for advice at any hour. To open walls or start drying, we need the owner's or manager's approval, and we are happy to speak with them.
+source: Arizona Revised Statutes 33-1324, 33-1361, 33-1363 and 33-1364, read December 2026. General information, not legal advice.
+
+=== cupped-wood-floor-water-damage-scottsdale | surfaces | air-movers-dark-wood-floor-stairs | Cupped wood floor: wait, dry or replace?
+title: Cupped Wood Floor in Scottsdale: Wait, Dry or Replace?
+desc: A cupped wood floor means water below. How to tell cupping from normal desert movement in Scottsdale, why sanding early backfires, and when boards must go.
+lead: A cupped wood floor has edges higher than the middle, so each board feels like a shallow tray. It means the bottom of the wood is wetter than the top. The question is where that water comes from.
+rel: drying extraction gainey
+## Cupping, crowning or gaps?
+| Shape | Meaning
+| Edges up, center low (cupping) | Moisture from below
+| Center up, edges low (crowning) | Often a cupped floor that was sanded too soon
+| Gaps between boards | The wood is dry. Normal in a Scottsdale winter
+| Boards lifting off the floor (buckling) | Severe wetting. Act today
+Our dry air is hard on wood in the other direction, which is why gaps open in winter and close in monsoon season. Cupping in January is not the weather. Something is wet.
+## Find the source first
+Lay a flashlight flat on the floor in the dark. The shadows show where cupping begins and which way it fades. Then look at the nearest of these: refrigerator, sink, dishwasher, patio door, bathroom wall, planter, or a hot-water line under the slab.
+## What drying a wood floor involves
+The top has a finish that slows water down, so blowing air across it does little. We use panels that seal to the floor and pull moist air up through the joints, along with dehumidifiers. If the floor sits on plywood over concrete, both layers must be read. Expect a week or more for solid boards.
+The house should be kept steady. Do not turn the heat up to "bake" it. Fast drying cracks boards.
+## Wait before you judge
+Boards that look ruined on day two can lie nearly flat by week three. Take a photo from the same place, with the light at the same angle, every three days. If the shadows shrink, keep going.
+## When it will not recover
+- Boards have buckled off the subfloor.
+- Engineered planks are peeling into layers.
+- Dark stains follow the seams and do not fade as it dries.
+- The water was contaminated.
+- The subfloor under it is soft.
+## About sanding
+Do not let anyone sand a cupped floor until moisture readings match a dry part of the house. If the raised edges are taken off while the wood is wet, the board dries into a hump. Then you have paid for sanding and still need a floor.
+## Matching what you have
+Homes in [Gainey Ranch](gainey) and Paradise Valley often have wide planks with a custom stain. Ask whether the product is still sold before any board is cut out. If it is not, taking good boards from a closet to patch the main room can save the look of the whole floor.
+? Can I put a rug on it until it is dry? :: Please do not. A rug traps moisture and leaves a visible square.
+? Will insurance replace the whole floor or just the damaged boards? :: It depends on the policy and on whether a match exists. Ask the adjuster how they handle matching, and get the answer in writing.
+
+=== check-contractor-license-arizona-restoration | hiring | technician-measuring-stained-wall-moisture | How to check a restoration contractor in Arizona in ten minutes
+title: Check a Restoration Contractor's License in Arizona
+desc: Check a restoration contractor's license in Arizona in ten minutes: where to look, what the record shows, and how the state recovery fund can help you.
+lead: Checking a restoration contractor's license takes less time than waiting on hold, and it is the one step people skip when the hallway is wet. Do it while the first towels are in the dryer.
+rel: mitigation rebuild residential
+## Minutes 1 to 4: the state license
+Go to the Arizona Registrar of Contractors website and use the contractor search. You can look up a name, a business or a license number. Check four things:
+1. **Status:** it should say active.
+2. **Name:** it should match the name on the contract, not a cousin of it.
+3. **Class:** the type of work it allows, and whether it covers residential.
+4. **Complaints:** open or resolved, and any discipline.
+In Arizona a license is generally required when the job costs more than $1,000 or needs a permit.
+## Minutes 5 and 6: training
+IICRC certification is separate from a license. It shows training in drying, mold or cleaning. The IICRC website has a search for certified firms. Ask which technician on your job holds the certificate, too.
+## Minutes 7 and 8: insurance
+Ask for a certificate of insurance sent by the insurer's agent, not a photo of one on a phone. You want general liability and workers' compensation.
+## Minutes 9 and 10: the contract
+State law (A.R.S. 32-1158) says a contract over $1,000 must include the total price, the work, dates, any deposit and the license number. If someone gives you a form with a blank where the price should be, do not sign it, however wet your socks are.
+## Why a licensed contractor protects your money
+Arizona runs a recovery fund for homeowners harmed by a licensed residential contractor. According to the Registrar, it can pay up to $30,000 per residence, with $200,000 as the total per license. There are conditions: you generally must own and live in the home, file a complaint, and claim on the contractor's bond first. Hire someone unlicensed and this door is closed.
+## Red flags you can hear on the phone
+| They say | Think
+| "We can waive your deductible" | Not allowed on insured storm repairs in Arizona
+| "Sign now, we will fill in the price later" | No
+| "You do not need to see the readings" | You do
+| "Pay in full before we start" | Walk away
+| "Insurance will cover everything" | Nobody can promise that
+## Ask us the same questions
+Water Damage Restoration Scottsdale is licensed, insured and IICRC certified. Ask for the license number, the insurance certificate and a written scope before you sign, and check them. We would rather lose ten minutes than your trust.
+? It is an emergency. Do I really have time? :: Stop the water and take photos first. Then do the license search on your phone while the crew is driving over.
+source: Arizona Registrar of Contractors (license requirements, recovery fund page), A.R.S. 32-1158.
+
+=== indian-bend-wash-living-near-greenbelt-flood | storms | desert-lake-neighborhood-from-air | Living beside the Indian Bend Wash greenbelt: what the park is really for
+title: Indian Bend Wash Flooding: Living Beside the Greenbelt
+desc: Indian Bend Wash is a park built to flood. What that means for homes beside the greenbelt, which crossings close first, and how to prepare a low garage.
+lead: Indian Bend Wash looks like 11 miles of golf, lakes and bike paths. It is also one of the most successful flood channels in Arizona. When the grass is under water, the system is working.
+rel: flood storm central
+## A short history that still matters
+On June 22, 1972, a storm sent a flood through Scottsdale that helped convince residents to build something different. Instead of a concrete ditch, the city chose a green channel. Voters backed it with a bond in 1973, and the finished greenbelt was dedicated in 1985.
+So the park is supposed to fill. Most homes beside it stay dry because it does.
+## What can still get wet
+- **Streets that cross the wash.** The city lists crossings such as Roosevelt, Osborn, Oak at 77th, Murray, Medlock, Starlight, Jackrabbit and Pecos among its trouble spots.
+- **Underground and low garages** in condos along the edge.
+- **Ground-floor units** where the parking lot slopes toward the door.
+- **Side streets** whose drains back up while the wash is high.
+On October 30, 2026, more than two inches of rain fell in under three hours, and people had to be rescued from the wash. Three days later, water covered roads and paths near Hayden and Chaparral.
+## Check your own address
+Call the city's stormwater office at [480-312-2500](tel:+14803122500) and ask three questions: Is my building in a mapped floodplain? Has this street flooded before? Is there an elevation certificate on file? It is free, and the answer matters for insurance.
+## Before the next big storm
+| Do this | Why
+| Move boxes in the garage onto shelves | Six inches of water ruins the bottom row
+| Raise a spare refrigerator or freezer on blocks | Motors sit low
+| Park on higher ground when a flood watch is issued | Water reaches garages first
+| Know a second way out of your street | Your usual crossing may be closed
+| Get flood cover at least 30 days ahead | New policies usually have a waiting period
+The city offers free sandbags in season. Call [480-312-3111](tel:+14803123111) to ask which sites are stocked.
+## If the wash comes to you
+Never walk or drive into it. Moving water is stronger than it looks, and the path below you may be gone.
+Once it drops, treat everything it touched as contaminated. It has run over streets, lawns and dog parks. Silt should come out while it is wet. Carpet, pad and low drywall that soaked it up usually go, then the slab is cleaned, disinfected and dried. That is [flood damage repair](flood), and it is a different job from a burst pipe.
+? Does living near the greenbelt mean I must buy flood insurance? :: Only a lender can require it, usually for homes in a high-risk zone. FEMA says more than 40 percent of flood claims come from outside those zones, so being "not required" is not the same as being safe.
+source: City of Scottsdale (greenbelt, flood-prone locations), National Weather Service Phoenix, Scottsdale Progress, FEMA.
+
+=== ac-condensate-drain-winter-maintenance-scottsdale | appliances | ceiling-repair-kitchen-plastic-sheeting | Clear your AC drain in winter, not in July
+title: AC Drain Line in Scottsdale: Clear It Before Summer
+desc: An AC drain line overflow ruins ceilings every Scottsdale summer. Why winter is the time to clear it, how to do it, and which safety switch to ask for.
+lead: Your AC drain line has nothing to do in January, which makes this the best month to look after it. In July it carries gallons of water a day through a pipe the width of your thumb.
+rel: storm drying grayhawk
+## Why this small pipe causes big ceilings
+An air conditioner pulls moisture from the air. That water drips into a pan and leaves through a drain. Dust and algae build a plug, the pan fills, and gravity does the rest. If the air handler is in the attic, "the rest" is a bedroom ceiling.
+Scottsdale's worst months are July and August, when humidity rises and the system hardly stops.
+## The winter routine
+1. Turn the system off at the thermostat.
+2. Find the drain. It is a white plastic pipe leaving the indoor unit, often with a capped T near the top.
+3. Pour a cup of plain white vinegar into the T. Wait 30 minutes.
+4. Follow with a quart of water. Go outside and check that it comes out.
+5. If nothing comes out, hold a wet/dry vacuum over the outdoor end for two minutes.
+6. Look at the pan. Rust, sand or old water lines mean it has been full before.
+No access, or a unit on the roof? Ask for the drain to be cleared, in writing, as part of the spring service.
+## Two pipes, two meanings
+Many systems have a main drain and a backup drain. The backup often ends in an odd place, such as above a window or a patio door. That is on purpose. **If water drips there, the main drain is blocked.** It is an alarm, not a leak. Tell your family and your house sitter.
+## Ask for a float switch
+It is a small part that shuts the system off when the pan fills. In an attic system it is the cheapest ceiling insurance available. If you already have one, ask the technician to lift it and prove that the unit stops.
+## Signs you missed it last summer
+| Sign | What it suggests
+| A faint ring near a hall vent | The pan overflowed at least once
+| Rust on the pan or the screws below | It was full for a while
+| Musty air in the first minute of cooling | Damp insulation or a dirty coil
+| Paint that cracks in a line | A drywall joint got wet and moved
+If you see any of these, get the ceiling read now. Winter is quiet, the attic is bearable, and repairs can be finished before you need the AC. In homes from around 2000, like many in [Grayhawk](grayhawk), check the roof as well, since both fail at the same age and leave the same stain.
+? Can I use bleach in the drain? :: Vinegar is gentler on metal parts and safer to handle. Never mix the two.
+? My unit is on the roof. Does this apply? :: Yes. Rooftop units have a drain and a seal around the opening. Both can let water into the ceiling right below.
+
+=== actual-cash-value-vs-replacement-cost-water-damage | insurance | air-mover-office-break-room | Actual cash value or replacement cost: what your water claim really pays
+title: Actual Cash Value vs Replacement Cost for Water Claims
+desc: Actual cash value vs replacement cost can change a water claim by thousands. A worked example for a Scottsdale kitchen, and when the second check arrives.
+lead: Actual cash value and replacement cost are two ways to price the same wet floor. One subtracts for age and one does not. Find out which you have before a leak does it for you.
+rel: rebuild mitigation contents
+## The short version
+**Replacement cost** pays what it takes to put back something similar and new. **Actual cash value** pays that amount minus depreciation, which means minus the years of use you already had.
+## A worked example
+Say a dishwasher ruins a 12-year-old kitchen floor. These round numbers are made up to show the math:
+| Line | Replacement cost | Actual cash value
+| New floor, installed | $9,000 | $9,000
+| Depreciation (say 12 of 20 years) | none | minus $5,400
+| Your deductible | minus $2,500 | minus $2,500
+| You receive | $6,500 | $1,100
+Same leak, same floor, same deductible. The difference is one line in the policy.
+## Why replacement cost often comes in two checks
+Many policies pay the actual cash value first. The rest, called recoverable depreciation, comes after you do the work and send the bills. So the first check may look far too small. It is not always a mistake. Ask:
+1. How much depreciation was held back?
+2. What do you need from me to release it?
+3. What is the deadline to finish?
+Miss the deadline and that money can be lost.
+## Look at contents separately
+Some policies cover the building at replacement cost but furniture and rugs at actual cash value. An eight-year-old sofa may be worth very little on paper. If you own good things, ask what it costs to upgrade contents.
+## Watch for roofs
+Some insurers now pay older roofs at actual cash value even when the rest of the house is at replacement cost. In a city full of 20- to 30-year-old tile roofs, that clause is worth finding.
+## How to help your own claim
+- Keep receipts for upgrades. A floor from 2021 depreciates less than one from 1999, but only if you can show the date.
+- Photograph each room once a year. Open the cabinets.
+- Ask that drying and removal be listed apart from the rebuild. Labor to dry a wall is not an old carpet, and it helps to see how each is treated.
+## Which one should you buy?
+Arizona's insurance department notes that replacement cost cover raises the premium and that the difference between the two can be significant. If you could not write a check for the missing $5,400 above, that tells you something.
+? My mortgage lender's name is on the check. Is that normal? :: Often, on larger building claims. Call the lender early and ask how they release the money, because it can take weeks.
+source: Arizona Department of Insurance and Financial Institutions (homeowners FAQ). Example figures are illustrations.
+
+=== selling-scottsdale-home-past-water-damage | owners | air-movers-yellow-hoses-empty-room | Selling a Scottsdale home that had water damage
+title: Selling a Scottsdale Home With Past Water Damage
+desc: Selling a Scottsdale home with past water damage is easier with proof. What Arizona expects sellers to disclose, and the folder that calms a buyer.
+lead: Selling a home with past water damage is common, and it does not have to cost you the sale. Buyers do not run from a leak that was fixed. They run from one that comes up by surprise during the inspection.
+rel: moldinsp rebuild residential
+## What you have to say
+Arizona sellers must disclose material facts they know about. The seller disclosure form used in most sales asks about leaks, water damage, mold and repairs. If you know, say it. If you truly do not know, say that instead of guessing.
+Writing "leak in 2023, repaired" is weak. Writing "supply line under kitchen sink failed March 2023, dried by a certified crew, lower cabinets replaced, records attached" is strong. Same event, very different buyer.
+## The folder that sells the house
+1. Cause of the leak and who repaired it, with the invoice
+2. Photos before, during and after
+3. The daily moisture log and the final readings
+4. The drying and rebuilding scope
+5. Any mold inspection or clearance report
+6. Warranty papers for the new parts
+No records? Ask whoever did the work. Many keep files for years. If they are gone, a current moisture inspection shows how the area reads today, and that is what a buyer cares about most.
+## What a buyer's inspector will notice
+| They see | They write | Get ahead of it
+| Fresh paint on one ceiling | "Possible concealed stain" | Leave a note with the date and cause
+| New baseboard in one room | "Ask seller" | Include the invoice
+| Meter spike at a window | "Further evaluation" | Reseal and re-read before listing
+| Water heater at 14 years | "Near end of life" | Replace it, or price it in
+| Old supply hoses | "Recommend replacement" | Change them for a few dollars
+## Your insurance history can speak too
+Claims on a home can appear in a CLUE report, which insurers use and which goes back seven years. A buyer may ask you for it. You can request your own copy, so read it before they do.
+## Timing in this market
+Many buyers come to Scottsdale between January and April. If you plan to list then, have the house read in December or early January. A damp wall found now is a small repair. The same wall found ten days before closing is a price cut.
+## Should you fix or credit?
+Fix anything still wet, always. Moisture gets worse during escrow. Cosmetic leftovers, such as a floor that does not match, can be handled with a credit if both sides agree.
+? Do I have to mention a leak that was fixed ten years ago? :: If you know of it and it could matter to a buyer, disclosing it is the safe choice. Ask your agent or a real estate attorney about your case.
+source: Arizona Realtors seller disclosure form, Nolo (Arizona seller disclosure), LexisNexis (CLUE). General information, not legal advice.
+
+=== shower-pan-leak-signs-scottsdale | surfaces | mold-in-corner-above-baseboard | Is your shower pan leaking? Test it with a towel and some water
+title: Shower Pan Leak? Signs and a Test for Scottsdale Homes
+desc: A shower pan leak often shows up in the closet behind the bath. The signs, a safe overnight test, and why regrouting rarely fixes older Scottsdale showers.
+lead: A shower pan leak rarely shows up in the shower. It shows up in the closet behind it, as soft drywall or a stained baseboard, because the waterproof liner sits under the tile where nobody can see it fail.
+rel: mold drying mccormick
+## The clues, in the order people notice them
+1. Baseboard outside the shower curb swells or the paint peels.
+2. Carpet is damp in the closet or bedroom on the other side.
+3. Grout at the shower floor stays dark long after it was used.
+4. A tile near the drain moves under your heel.
+5. The bath smells musty even when it is clean.
+Showers in 1970s and 80s homes, like many in [McCormick Ranch](mccormick), are now old enough for the original liner to have worn out.
+## Three things that look the same
+| Leak from | How to tell
+| The valve or pipe in the wall | Wet even when nobody showers, or whenever the water is on
+| The walls or a missing seal | Only wet when spray hits one side
+| The pan | Wet after any shower, lowest at the floor
+| The door | Water on the bathroom floor, not in the wall
+## The overnight pan test
+1. Leave the shower dry for a day and mark the edge of any stain outside it with pencil.
+2. Seal the drain with a rubber test plug from a hardware store.
+3. Fill the base with water to just below the curb. Mark the level with tape.
+4. Lay a dry paper towel along the baseboard on the other side of the wall.
+5. Wait overnight.
+If the level has clearly dropped, or the towel is wet, the pan leaks. If the shower is upstairs or already has a soft wall, **do not do this test yourself.** You would be sending gallons into a ceiling. Have a plumber do it.
+## Why new grout does not solve it
+Grout and sealer slow water down but do not stop it. Water goes through, reaches the liner, and should run to the drain. If the liner is split, it runs into the wall. Regrouting can hide the problem for a month and add to the final bill.
+## What the repair looks like
+The shower floor and the lowest rows of tile come out, and a new liner and curb go in. Before that happens, the framing around it must be dry. We open the closet side when we can, since drywall is cheaper than tile. Rotten bottom plates are replaced, mold is removed under containment, and readings are taken before anything is tiled again.
+Ask for a photo of the new liner holding water before it is covered. A tile setter who is proud of their work will already have one.
+? Will insurance pay for this? :: Often not for the pan itself, since it wears out, and slow leaks are commonly excluded. Some policies still pay for part of the resulting damage. Ask before you start tearing out.
+? Can we use the shower until it is repaired? :: Use another one. Each shower adds water to a wall that is already wet.
+
+=== water-pressure-too-high-scottsdale-regulator | pipes | tankless-water-heater-copper-pipes | Is your water pressure too high? Scottsdale lends you the gauge
+title: High Water Pressure in Scottsdale: Test It for Free
+desc: High water pressure in Scottsdale can reach 120 psi and wears out hoses and valves. Borrow a free city gauge, read it right, and know when to add a PRV.
+lead: High water pressure feels like luxury in the shower and acts like a slow hammer on everything else. Scottsdale's system runs from about 40 to 120 psi, because the city climbs from the river bottom to the mountains.
+rel: residential extraction north
+## The number that matters is 80
+The city says buildings built since 1995 are required to have a pressure regulating valve, or PRV. If your home is older and its pressure stays at 80 psi or more, it suggests having a licensed plumber install one.
+## Borrow a gauge
+Scottsdale Water lends pressure gauges at no charge from 9312 N. 94th Street, between 7 a.m. and 4 p.m. Call [480-312-5650](tel:+14803125650) before you drive over. A basic gauge at a hardware store costs around the price of a sandwich, too.
+## How to read it properly
+1. Screw it onto the front hose bib, by hand.
+2. Make sure no water is running anywhere, including irrigation.
+3. Open the bib fully and read the number.
+4. Do it again late in the evening. Pressure is often highest at night, when the neighborhood stops using water.
+5. If you have a gauge with a red "lazy" hand, leave it on overnight. It records the peak.
+| Reading | What to do
+| Below 40 | Ask about a failing regulator, a clogged softener or a city main issue
+| 40 to 79 | Fine
+| 80 or more, home built before 1995 | Ask a plumber about a PRV
+| 80 or more, home built since 1995 | Your PRV may have failed
+| Jumps by 20 or more overnight | Worn PRV or thermal expansion. Have it checked
+## What high pressure breaks first
+- Washer hoses and toilet connectors
+- Ice maker tubing
+- Dishwasher and washer inlet valves
+- The relief valve on your water heater, which starts to drip
+- Pipe fittings in walls, which you will hear about from the ceiling
+Banging pipes when a valve closes are another hint. So is a toilet that refills in seconds and hisses while it does it.
+## A PRV does not last forever
+Think of it as a part with a life of around 10 to 15 years, less in hard water. If your home is from 2005 and nobody has touched it, test this month. It usually sits where the main enters the house and looks like a brass bell.
+## If a hose has already burst
+Fix the pressure before you replace the hose, or the next one goes the same way. And look beyond the puddle. At 100 psi, a split hose can soak two rooms in the time it takes to find the valve. We can map how far it went, for free, before you decide what to do with the floor.
+? Does lower pressure mean a weak shower? :: Not at 60 psi, which is a comfortable level. If the shower is weak at 60, the showerhead is probably full of scale.
+source: City of Scottsdale (pressure range, regulator advice, gauge loan).
+
+=== save-wet-documents-photos-after-leak | drying | dehumidifier-air-movers-cluttered-basement | Wet photos and papers: you have about 48 hours
+title: Wet Photos and Papers After a Leak: 48 Hours to Act
+desc: Wet photos and papers can often be saved if you act within 48 hours. What to air dry, what to freeze, what never to freeze, and what to photograph first.
+lead: Wet photos and papers should jump the line. Floors can be replaced next month. Your grandmother's letters cannot. The National Archives gives you roughly two days, and what you do depends on the item.
+rel: contents mitigation drying
+## Sort first, in ten minutes
+Make three piles on a dry table:
+1. **Cannot be replaced:** old photos, letters, military and immigration papers, children's art.
+2. **Painful to replace:** deeds, tax files, medical records, passports.
+3. **Can be printed again:** manuals, statements, magazines.
+Pile three can go. Photograph it if it belongs on a claim, then stop thinking about it.
+## Air dry these
+| Item | How
+| Single papers | Flat on blotting paper or towels, in stacks no thicker than half an inch. Change the paper as it gets wet
+| Photos | Face up, not touching each other. Rinse mud off with clean cool water first
+| A slightly damp book | Stand it on end, pages fanned
+| Glossy magazines you must keep | Wax paper between the pages, or they will stick
+Use a room with moving air, but do not aim a fan at the papers. No oven, no hair dryer, and no direct sun.
+## Freeze these
+If you cannot air dry books or documents within two days, freeze them. It does not kill mold, but it stops the clock until someone can treat them. Put them in freezer bags with wax paper between bundles, lay them flat and label the bag.
+## Never freeze these
+**Old photographs and negatives.** The National Archives says not to freeze them. Air dry them, and take valuable prints to a conservator right away.
+## Photos stuck to glass or to each other
+Do not pull. If they are still wet, leave them in cool clean water for a few minutes and see if they float apart. If a photo is stuck in its frame, keep glass and photo together and take a picture through the glass. That scan may be all you need.
+## Was the water dirty?
+If sewage or storm water reached the box, wear gloves and work outside. Papers can sometimes be copied and then thrown out. For something precious, ask a professional about cleaning before you handle it.
+## Keep it from happening again
+- Store boxes on a shelf, at least six inches off the garage floor. Most garage water is shallow.
+- Use plastic bins with lids, not cardboard.
+- Never store albums below a water heater or on a closet floor that backs onto a shower.
+- Scan the top 50 photos tonight with your phone. It takes less than an hour.
+Our [contents team](contents) can pack, list and dry belongings while the rooms are being worked on, which keeps important things from ending up in the debris pile.
+? My passport got wet. Is it still valid? :: Water damage beyond normal wear can make it invalid. Dry it flat and check with the State Department before you travel.
+source: National Archives (saving family treasures after water damage).
+
+=== water-behind-wall-how-to-find-it | drying | moisture-meter-against-moldy-wall | Is there water behind that wall? How the pros check without a hole
+title: Water Behind a Wall? How to Check Without Cutting
+desc: Water behind a wall leaves clues before it leaves stains. What you can check by hand, what a thermal camera can and cannot see, and when to open the wall.
+lead: Water behind a wall can sit for weeks before paint gives it away. You can catch it earlier with your hands and a flashlight, and a meter can settle the question without a single hole.
+rel: moldinsp drying removal
+## What you can check in five minutes
+- **Temperature.** Lay the back of your hand on the wall, then on a dry wall nearby. Wet drywall feels cooler.
+- **Light.** Hold a flashlight flat against the wall. Bubbles, ripples and tape lines stand out.
+- **Sound.** Knock. A wet area sounds dull next to a dry one.
+- **Baseboard.** Is there a new gap at the top, or has the paint cracked along it?
+- **Screws and nails.** Small rust dots in a row mean moisture has reached the studs.
+- **The other side.** Every wall has one. Look in the closet, the garage or outside at the stucco.
+## What the instruments really tell you
+| Tool | Good at | Limits
+| Thermal camera | Scanning a whole room fast | Sees temperature, not water. A cold duct looks like a leak
+| Pinless meter | Reading through paint and tile without marks | Can be fooled by metal, foil and wire
+| Pin meter | A precise number in wood or drywall | Leaves two tiny holes
+| Hygrometer | The dampness of the air | Says nothing about where
+| Small inspection camera | Looking inside a cavity | Needs a hole the size of a dime
+No single tool is enough. We scan with the camera, confirm with a meter, then compare with a dry wall in the same house. If someone shows you a purple patch on a screen and reaches for the saw, ask to see the meter first.
+## False alarms in desert homes
+Scottsdale houses fool thermal cameras. A west wall that has been in the sun all day glows. Block walls read cooler than framed ones. AC ducts draw blue stripes across a ceiling in July. The best time to scan is early morning, with the system off for an hour.
+Foil-backed insulation and metal corner bead can also make a pinless meter jump. Moving the meter a foot and reading again usually sorts it out.
+## When it is time to open
+- The meter reads high in the same place two days in a row.
+- The wall is soft or smells.
+- The leak was sewage or storm water.
+- There is insulation in the cavity and it is wet.
+Even then, the first opening should be small and low, behind the baseboard, where it hides again.
+## When it is not
+If the wall reads the same as its dry neighbor, leave it closed, whatever the stain looks like. An old mark can be just that. Ask for the numbers in writing, and tape a copy inside the closet door. The next time someone wonders, you will have your answer.
+? Can I buy a cheap moisture meter and do this myself? :: Yes, and it is a good tool for tracking change. Use it to compare spots in your own home. Do not read too much into a single number, because cheap meters disagree with each other.
+
+=== toilet-leaking-at-base-floor-damage | surfaces | technician-extracting-water-wood-floor | Water around the toilet: a $10 seal or a wet subfloor?
+title: Toilet Leaking at the Base? Check the Floor Under It
+desc: A toilet leaking at the base may need a $10 seal or a new piece of floor. How to tell clean water from dirty, slab from upstairs, and what to do today.
+lead: A toilet leaking at the base is easy to shrug off. It is only a little water, and it dries. But where it comes from decides whether you need a wax ring, a new hose or a section of floor.
+rel: sewage drying removal
+## Find out which water it is
+Dry everything, including the tank and the hose. Lay toilet paper around the base, behind the bowl and under the valve. Then wait 15 minutes **without flushing**.
+| Where the paper gets wet | Likely cause | Water
+| Under the valve or hose, no flush | Supply line or valve | Clean
+| Under the tank bolts, no flush | Tank gasket or condensation | Clean
+| At the base, only after a flush | Wax ring or a loose bowl | Contaminated
+| All around, on a humid July day | Sweating tank | Clean
+That third row changes the job. Water that passes through the bowl and leaks from the seal is waste water. Do not dry it with the kitchen mop.
+## Rock the bowl
+Put a hand on each side and shift your weight gently. If it moves at all, the seal has probably been failing for a while. Tightening the bolts hard can crack the bowl, so a plumber should reset it with a new ring.
+## Slab or upstairs?
+**Ground floor on a slab:** water spreads under tile and into the wall behind. Check the baseboard and the closet next door.
+**Second floor:** the subfloor is wood. It softens in a ring around the drain, and the first sign can be a stain in the room below. Step beside the toilet. If the floor gives, stop using that bathroom.
+**Condo:** the ceiling below may belong to someone else. Tell them today, before they tell you.
+## What we do under there
+With the toilet off, we read the floor in a widening circle until it is dry. Vinyl traps water, so it is lifted. Particleboard that has swollen is cut out. Solid plywood is cleaned, disinfected and dried if it is sound. The drain opening is sealed in the meantime, so the room does not smell.
+## Two supply line facts people do not know
+The nut that holds the hose to the tank is often plastic. It can crack if it is overtightened, sometimes months later. Hand tight plus a small turn is enough.
+And the little valve behind the toilet is usually the first one in the house to seize in hard water. Turn it twice a year.
+? The leak only happens now and then. Can it wait? :: Not a good idea. A seal that leaks one flush in ten still feeds the subfloor, and it gives you no warning when it gets worse.
+? Should I caulk around the base? :: Caulk the front and sides but leave a gap at the back. If the seal fails later, water can come out where you will see it.
+
+=== reata-wash-floodplain-buyers-guide | storms | desert-lake-neighborhood-from-air | Buying in the Reata Wash floodplain? Ask these questions first
+title: Reata Wash Floodplain: Questions Before You Buy
+desc: The Reata Wash floodplain covers 4,600 structures in north Scottsdale. What it means for insurance and repairs, and what to ask before you buy there.
+lead: The Reata Wash floodplain covers more than 4,600 structures in north Scottsdale, and most of them have never had water inside. Both facts are true, and a buyer needs both.
+rel: flood storm dcranch
+## What kind of flooding is it?
+This is not a river that rises slowly. It is an alluvial fan: water comes out of the McDowell Mountains and spreads across the slope, and the path can change. The city describes shallow flooding, up to about 3 feet deep in parts, moving fast enough to carry sediment in a major storm.
+For a house that means mud under doors and through garages, more than water up to the windows.
+## Is a fix on the way?
+The city has a project designed to cut the risk. As of June 2026 it was waiting for FEMA to approve the design, and construction was not in the near-term budget. Do not buy on the promise of a new map.
+For comparison, the Rawhide Wash project nearby was finished in March 2025 and took 850 properties out of that floodplain. So it can happen. It takes years.
+## Questions for the seller
+1. Is there an elevation certificate? Homes built after 1990 usually have one on file with the city.
+2. Has storm water ever reached the garage, patio or pool equipment? What about the street?
+3. Do you carry flood insurance, and what does it cost? Can it be transferred?
+4. Have you changed any wall, gate or grade that steers water?
+## Questions for the city
+Call the stormwater office at [480-312-2500](tel:+14803122500) with the address. Ask for the flood zone, the expected depth and any drainage easement on the lot. The city says channels and drains on private land are generally the duty of the owner or association, even inside an easement.
+## Questions for your insurer
+| Ask | Why
+| Is flood cover required by my lender? | Often yes in this type of zone with a federally backed loan
+| When does it start? | New policies usually take 30 days, with exceptions tied to a home purchase
+| What is not covered below the lowest floor? | Limits can apply
+| Does it pay for landscaping, pools and walls? | Often not
+## At the inspection
+Look for a line of silt at the back of the garage, rust at the bottom of the water heater and door tracks, or a new strip of drywall only along the bottom. None of these is a deal breaker. Each one deserves an answer.
+## If you already own there
+Keep channels clear, store nothing valuable on the garage floor, and photograph the outside of the house each June. If mud does come in, get it out while it is wet. Our [flood damage repair](flood) page explains why cleaning comes before drying.
+Neighbors in [DC Ranch](dcranch) should also ask the association, which counts more than 2,000 of these structures inside the community and follows the project closely.
+? Will the house be harder to sell later? :: It can narrow the pool of buyers. A clean record, an elevation certificate and a known insurance cost help a lot.
+source: City of Scottsdale (Reata Wash and Rawhide Wash projects), DC Ranch Association, FEMA.

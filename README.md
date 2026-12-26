@@ -82,6 +82,26 @@ Questions and answers for `/faq/` live in `_build/main/faq.txt`. The build write
 - Insurance: Arizona Department of Insurance and Financial Institutions (homeowners FAQ, storm and repair handouts), FEMA flood insurance fact sheet, United Policyholders and Texas Department of Insurance (CLUE).
 - Home sales: Nolo on Arizona seller disclosure, Arizona Realtors seller disclosure form. Costs: see the pricing page.
 
+## Blog
+
+Posts live in `_build/blog/*.txt`, read in file name order. `BLOG_START` and `PER_DAY` in `_build/build.py` set each post's date: from the start date, that many posts a day, in file order. A post gets its page only when its date (Phoenix time) has come, so changing `PER_DAY` moves the posts that are not out yet and also re-dates the ones that are.
+
+`.github/workflows/blog.yml` runs the build every morning at about 7 AM Phoenix time, commits the new posts and asks GitHub Pages to publish. It can also be started by hand under Actions. To pause the blog, disable that workflow.
+
+    python3 _build/build.py                         # posts due by today
+    BLOG_DATE=2027-01-10 python3 _build/build.py    # as it would be on that day
+    python3 _build/build.py --all                   # every post, for a preview only; do not commit
+
+A post starts with `=== slug | topic | photo | headline`, then `title:` (60 characters at most), `desc:` (155 at most), `lead:` and `rel:` (service or area keys for the sidebar). The description and the lead start with the post's main keyword. Add `updated: YYYY-MM-DD` after a real change. In the body:
+
+- `## heading`, `- bullet`, `1. step`, `**bold**`
+- `| cell | cell` for a table row; the first row is the header and no cell may be empty
+- `? question :: answer` for the questions at the end
+- `source: ...` names sources in plain text, without a link
+- `[label](drying)` links to a service or area page, `[label](blog:slug)` to another post; that one stays plain text until the other post is out
+
+Checked in December 2026, recheck yearly: City of Scottsdale (water hardness, pressure, freeze advice, shut-off, WaterSmart, permits, native plants, rental license, sandbags), Arizona statutes and A.A.C. R20-6-801, Registrar of Contractors, Arizona insurance department, EPA mold guide, HomeGuide prices, City-Data counts, event dates for January and February 2027.
+
 ## Contact page
 
 Text for `/contact-us/` lives in `_build/main/contact.txt`. The form is the same one as on the other pages, and the map and ZIP codes come from the homepage. Checked on 2026-12-23, recheck yearly: Scottsdale Water 480-312-5650 (City of Scottsdale), Southwest Gas 877-860-6020 (Southwest Gas safety page).

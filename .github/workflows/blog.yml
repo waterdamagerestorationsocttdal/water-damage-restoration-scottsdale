@@ -1,0 +1,36 @@
+name: Publish blog posts
+
+on:
+  schedule:
+    - cron: '7 14 * * *'  # 7:07 AM in Phoenix, all year
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: blog
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 _build/build.py
+      - name: Commit and publish what changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing new today"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish today's blog posts"
+          git push
+          # A push made with this token does not start a Pages build by itself.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
