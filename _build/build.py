@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the service, area, pricing, FAQ and contact pages, the hubs and sitemap.xml from _build/pages, _build/areas and _build/main.
+"""Builds the service, area, pricing, FAQ, contact and blog pages, the hubs and sitemap.xml from the texts in _build.
 
 Run from anywhere: python3 _build/build.py
 Header, footer and call bar are copied from index.html, so edit them there. The phone number is NUMBER below.
@@ -7,9 +7,11 @@ Header, footer and call bar are copied from index.html, so edit them there. The 
 import datetime
 import html
 import json
+import os
 import pathlib
 import re
 import sys
+import zoneinfo
 
 from scenes import scene
 
@@ -29,6 +31,16 @@ PHONE_LG = PHONE.replace('"btn"', '"btn btn-lg"')
 SIZES = {'about': (640, 800), 'process': (640, 760), 'case-1': (720, 640), 'case-2': (720, 640), 'case-3': (720, 640), 'hero': (1600, 900)}
 HERO_PHOTO = '/assets/img/technician-extracting-water-kitchen-floor'
 HERO_ALT = 'Technician extracting water from a wet kitchen and living room floor beside an air mover'
+# Blog schedule: from BLOG_START, PER_DAY posts come out each day, in the order of the files in _build/blog.
+BLOG_START = datetime.date(2026, 12, 27)
+PER_DAY = 3
+# The day in Scottsdale. BLOG_DATE=2027-01-10 shows the site as it will be on that day.
+TODAY = datetime.date.fromisoformat(os.environ.get('BLOG_DATE') or datetime.datetime.now(zoneinfo.ZoneInfo('America/Phoenix')).date().isoformat())
+BLOG_TOPICS = {
+    'first': 'First steps', 'pipes': 'Pipes and leaks', 'appliances': 'Appliances and AC', 'storms': 'Roofs, storms and floods',
+    'mold': 'Mold and air', 'drying': 'Drying and cleanup', 'surfaces': 'Floors, walls and ceilings', 'insurance': 'Insurance',
+    'hiring': 'Costs and contractors', 'owners': 'Owners, renters and HOAs',
+}
 GROUPS = [
     ('Water that needs to go now', 'Start here if there is standing water, a fresh leak or a soaked room.', 'extraction removal mitigation'),
     ('Drying the building', 'For walls, wood and slab that are still wet after the puddle is gone.', 'drying dehu'),
@@ -78,7 +90,8 @@ def homepage():
     src = re.sub(r'\n *"telephone": "[^"]*",', '', src)
     if NUMBER:
         src = re.sub(r'\n( *)"email":', rf'\n\1"telephone": "{SCHEMA_PHONE}",\n\1"email":', src)
-    path.write_text(src)
+    if src != path.read_text():
+        path.write_text(src)
 
 
 def parse(path):
@@ -122,6 +135,26 @@ def parse(path):
     return pages
 
 
+def parse_blog(path):
+    """One file holds several posts. See README for the format."""
+    posts = []
+    for n, line in enumerate(choose(path.read_text()).splitlines(), 1):
+        line = re.sub(r'"([^"]*)"', r'“\1”', line.strip()).replace("'", '’')
+        if not line:
+            continue
+        if line.startswith('=== '):
+            parts = [x.strip() for x in line[4:].split('|')]
+            if len(parts) != 4 or parts[1] not in BLOG_TOPICS:
+                raise SystemExit(f'{path.name}:{n}: expected === slug | topic | photo | headline')
+            posts.append(dict(zip(('slug', 'topic', 'photo', 'h1'), parts), body=[], faq=[]))
+        elif not posts[-1]['body'] and re.match(r'(title|desc|lead|rel|updated): ', line):
+            k, _, v = line.partition(': ')
+            posts[-1][k] = v
+        else:
+            posts[-1]['body'].append(line)
+    return posts
+
+
 PAGES = [p for f in sorted((HERE / 'pages').glob('*.txt')) for p in parse(f)]
 BY_KEY = {p['key']: p for p in PAGES}
 *AREAS, AREA_HUB = [p for f in sorted((HERE / 'areas').glob('*.txt')) for p in parse(f)]
@@ -129,6 +162,12 @@ AREA_BY_KEY = {p['key']: p for p in AREAS}
 PRICING, = parse(HERE / 'main' / 'pricing.txt')
 FAQ, = parse(HERE / 'main' / 'faq.txt')
 CONTACT, = parse(HERE / 'main' / 'contact.txt')
+POSTS = [p for f in sorted((HERE / 'blog').glob('*.txt')) for p in parse_blog(f)]
+POST_BY_SLUG = {p['slug']: p for p in POSTS}
+assert len(POST_BY_SLUG) == len(POSTS), 'Two posts share a slug'
+for i, p in enumerate(POSTS):
+    p['date'] = BLOG_START + datetime.timedelta(days=i // PER_DAY)
+LIVE_POSTS = [p for p in POSTS if p['date'] <= TODAY or '--all' in sys.argv]
 FAQ_TOPICS = 'emergency basics drying mold walls floors pipes floods cost insurance repairs working'.split()
 AREA_GROUPS = [
     ('Scottsdale neighborhoods', 'Nine parts of the city, from 1950s ranch homes to desert houses below Pinnacle Peak.', 'oldtown south central mccormick gainey dcranch grayhawk troon north'),
@@ -179,6 +218,7 @@ def llms_txt():
         return f'- [{name}]({SITE}{path}): {plain(about)}'
     phone = f'- Phone: {NUMBER}\n' if NUMBER else ''
     live = [p for p in PAGES if p['key'] in LIVE]
+    blog_rows = '## Blog\n\n' + '\n'.join(row(p['h1'], f"/blog/{p['slug']}/", p['desc']) for p in reversed(LIVE_POSTS)) + '\n\n' if LIVE_POSTS else ''
     return f'''# {BRAND}
 
 > Water damage restoration in Scottsdale, Arizona, for homes and businesses: emergency water extraction, structural drying, mold remediation, sewage cleanup and repairs. Open 24 hours, 7 days a week.
@@ -205,7 +245,7 @@ def llms_txt():
 
 {chr(10).join(row(p['name'], f"/{p['slug']}/", dict(AREA_WATCH)[p['key']] + '.') for p in AREAS)}
 
-## Optional
+{blog_rows}## Optional
 
 {row('All services', '/services/', 'Every service on one page, sorted by problem.')}
 {row('All areas', f"/{AREA_HUB['slug']}/", AREA_HUB['desc'])}
@@ -261,6 +301,9 @@ def rich(text):
     def link(m):
         if m[2] in BY_KEY and m[2] not in LIVE:
             return m[1]
+        if m[2].startswith('blog:'):  # a post that is not out yet is named without a link
+            post = POST_BY_SLUG.get(m[2][5:]) or sys.exit(f'No blog post named {m[2][5:]!r}')
+            return f'<a href="/blog/{post["slug"]}/">{m[1]}</a>' if post in LIVE_POSTS else m[1]
         href = url(m[2])
         if not re.match(r'tel:|mailto:|#request$|/(?!/)', href):
             raise SystemExit(f'Unknown link target: {m[2]}')
@@ -352,23 +395,25 @@ def form(selected, band):
 </section>'''
 
 
-def document(path, title, desc, graph, main):
+CHANGED = set()
+
+
+def document(path, title, desc, graph, main, kind='website', img='assets/img/desert-homes-in-rain-social-card.jpg'):
     if len(title) > 60 or len(desc) > 155:
         raise SystemExit(f'/{path}/: title is {len(title)} of 60 characters, description {len(desc)} of 155')
-    img = f'{SITE}/assets/img/desert-homes-in-rain-social-card.jpg'
+    img = f'{SITE}/{img}'
     data = json.dumps({'@context': 'https://schema.org', '@graph': graph}, indent=1, ensure_ascii=False).replace('</', '<\\/')
     q = html.escape
-    (ROOT / path).mkdir(exist_ok=True)
-    (ROOT / path / 'index.html').write_text(fill(f'''<!doctype html>
+    page = fill(f'''<!doctype html>
 <html lang="en-US">
-<!-- Built by _build/build.py. Edit _build/pages, not this file. -->
+<!-- Built by _build/build.py. Edit the texts in _build, not this file. -->
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{q(title)}</title>
 <meta name="description" content="{q(desc)}">
 <link rel="canonical" href="{SITE}/{path}/">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{kind}">
 <meta property="og:title" content="{q(title)}">
 <meta property="og:description" content="{q(desc)}">
 <meta property="og:url" content="{SITE}/{path}/">
@@ -387,7 +432,12 @@ def document(path, title, desc, graph, main):
 
 </main>
 
-{END}'''))
+{END}''')
+    out = ROOT / path / 'index.html'
+    if not out.exists() or out.read_text() != page:
+        CHANGED.add(f'/{path}/')
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(page)
 
 
 def crumbs_schema(path, trail):
@@ -1093,6 +1143,170 @@ def contact_page():
     document(slug, p['title'], p['desc'], graph, main)
 
 
+def photo_alts():
+    """Alt text of every in-page service photo, by file name."""
+    return {photo: alt for p in PAGES for _, alt, photo in p['imgs'].values()}
+
+
+def post_photo(p, lazy=True):
+    base = f"assets/img/services/{p['photo']}.webp"
+    if not (ROOT / base).exists():
+        raise SystemExit(f"{p['slug']}: no photo {base}")
+    return f'<img src="/{base}" width="720" height="640" alt="{html.escape(PHOTO_ALTS[p["photo"]])}"' + (' loading="lazy">' if lazy else ' fetchpriority="high">')
+
+
+def day(d):
+    return f'<time datetime="{d.isoformat()}">{d:%B} {d.day}, {d.year}</time>'
+
+
+def words_in(p):
+    return len(re.findall(r"[\w’'-]+", plain(' '.join([p['lead'], *p['body']]))))
+
+
+def article(p):
+    """Turns the lines of a post into HTML: ## heading, - bullet, 1. step, | table | row, ? question :: answer."""
+    out, block = [], None
+    tags = {'ul': '</ul>', 'ol': '</ol>', 'table': '</tbody></table></div>', 'qa': '</div>'}
+
+    def switch(new, start=''):
+        nonlocal block
+        if block != new:
+            if block:
+                out.append(tags[block])
+            if new:
+                out.append(start)
+            block = new
+    p['faq'] = []
+    for line in p['body']:
+        if line.startswith('## '):
+            switch(None)
+            out.append(f'<h2>{esc(line[3:])}</h2>')
+        elif line.startswith('- '):
+            switch('ul', '<ul>')
+            out.append(f'<li>{bold(line[2:])}</li>')
+        elif re.match(r'\d+\. ', line):
+            switch('ol', '<ol>')
+            out.append(f"<li>{bold(line.split('. ', 1)[1])}</li>")
+        elif line.startswith('| '):
+            cells = [x.strip() for x in line.strip('| ').split(' | ')]
+            if block != 'table':
+                switch('table', '<div class="table-wrap"><table><thead><tr>' + ''.join(f'<th scope="col">{esc(c)}</th>' for c in cells) + '</tr></thead><tbody>')
+            else:
+                out.append(f'<tr><th scope="row">{rich(cells[0])}</th>' + ''.join(f'<td>{rich(c)}</td>' for c in cells[1:]) + '</tr>')
+        elif line.startswith('? '):
+            q, x = line[2:].split(' :: ')
+            p['faq'].append((q, x))
+            switch('qa', '<div class="qa">')
+            out.append(f'<details><summary><h3>{esc(q)}</h3></summary><p>{rich(x)}</p></details>')
+        elif line.startswith('source: '):
+            switch(None)
+            out.append(f'<p class="source">Sources: {rich(line[8:])}</p>')
+        else:
+            switch(None)
+            out.append(f'<p>{bold(line)}</p>')
+    switch(None)
+    return '\n'.join(out)
+
+
+def bold(text):
+    return re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', rich(text))
+
+
+def post_cards(posts):
+    return '<ul class="posts">' + ''.join(f"""<li><article class="post-card"><div class="shot">{post_photo(p)}</div><p class="post-meta">{esc(BLOG_TOPICS[p['topic']])} · {day(p['date'])}</p><h3><a href="/blog/{p['slug']}/">{esc(p['h1'])}</a></h3><p>{esc(p['desc'])}</p></article></li>""" for p in posts) + '</ul>'
+
+
+def post_page(p):
+    slug = f"blog/{p['slug']}"
+    body = article(p)
+    newest = [x for x in reversed(LIVE_POSTS) if x is not p]
+    more = ([x for x in newest if x['topic'] == p['topic']] + [x for x in newest if x['topic'] != p['topic']])[:3]
+    more_html = f"""<section class="section ice">
+  <div class="wrap">
+    <div class="intro"><p class="eyebrow">Keep reading</p><h2>More from the blog</h2></div>
+    {post_cards(more)}
+  </div>
+</section>
+
+""" if more else ''
+    minutes = max(2, round(words_in(p) / 220))
+    main = f"""<section class="navy post-hero">
+  <div class="wrap">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">{esc(BLOG_TOPICS[p['topic']])}</li></ol></nav>
+      <h1>{esc(p['h1'])}</h1>
+      <p class="post-meta">{day(p['date'])} · {minutes} min read</p>
+    </div>
+    <div class="shot">{post_photo(p, lazy=False)}</div>
+  </div>
+</section>
+
+<section class="section paper">
+  <div class="wrap post">
+    <article class="prose">
+      <p class="first">{rich(p['lead'])}</p>
+{body}
+    </article>
+    <aside class="post-side">
+      <p class="eyebrow">Need help now?</p>
+      <p>{esc(BRAND)} is open 24 hours, 7 days a week. The inspection is free.</p>
+      {PHONE}
+      <ul>{''.join(f'<li><a href="{url(k)}">{esc((BY_KEY.get(k) or AREA_BY_KEY[k])["name"])}</a></li>' for k in p['rel'].split())}<li><a href="/{PRICING['slug']}/">Typical costs</a></li></ul>
+    </aside>
+  </div>
+</section>
+
+{more_html}{form(None, 'Water damage at your place?')}"""
+    image_url = f"{SITE}/assets/img/services/{p['photo']}.webp"
+    updated = p.get('updated', p['date'].isoformat())
+    graph = [
+        {'@type': 'BlogPosting', '@id': f'{SITE}/{slug}/#post', 'headline': p['h1'], 'description': p['desc'], 'url': f'{SITE}/{slug}/', 'mainEntityOfPage': f'{SITE}/{slug}/', 'image': image_url,
+         'datePublished': p['date'].isoformat(), 'dateModified': updated, 'inLanguage': 'en-US', 'articleSection': BLOG_TOPICS[p['topic']],
+         'author': {'@id': f'{SITE}/#business'}, 'publisher': PROVIDER, 'isPartOf': {'@id': f'{SITE}/blog/#blog'}},
+        crumbs_schema(slug, [('Home', '/'), ('Blog', '/blog/'), (p['h1'], f'/{slug}/')]),
+    ] + ([faq_schema(slug, p['faq'])] if p['faq'] else [])
+    document(slug, p['title'], p['desc'], graph, main, 'article', f"assets/img/services/{p['photo']}.webp")
+
+
+def blog_index():
+    newest = list(reversed(LIVE_POSTS))
+    topics = ''
+    if len(newest) > 9:
+        topics = '<section class="section frost"><div class="wrap"><div class="intro"><p class="eyebrow">Every post</p><h2>Browse by topic</h2></div><div class="topic-lists">' + ''.join(
+            f'<div><h3>{esc(name)}</h3><ul>' + ''.join(f"<li><a href=\"/blog/{p['slug']}/\">{esc(p['h1'])}</a></li>" for p in newest if p['topic'] == k) + '</ul></div>'
+            for k, name in BLOG_TOPICS.items() if any(p['topic'] == k for p in newest)) + '</div></div></section>\n\n'
+    main = f"""{hero(hero_image(BY_KEY['drying']), '<li><a href="/">Home</a></li><li aria-current="page">Blog</li>', 'Local answers, one question at a time', 'Water Damage Blog for Scottsdale Homes', 'Water damage questions in Scottsdale have local answers: the hard water, the flat roofs, the washes and the homes that sit empty all summer. Each post takes one question and answers it in plain words.')}
+
+<section class="section paper">
+  <div class="wrap">
+    <div class="intro"><p class="eyebrow">Latest</p><h2>New posts</h2></div>
+    {post_cards(newest[:9])}
+  </div>
+</section>
+
+{topics}{form(None, 'Have a question we have not answered?')}"""
+    graph = [
+        {'@type': 'Blog', '@id': f'{SITE}/blog/#blog', 'name': 'Water Damage Blog for Scottsdale Homes', 'url': f'{SITE}/blog/', 'inLanguage': 'en-US', 'publisher': {'@id': f'{SITE}/#business'},
+         'blogPost': [{'@type': 'BlogPosting', '@id': f"{SITE}/blog/{p['slug']}/#post", 'headline': p['h1'], 'url': f"{SITE}/blog/{p['slug']}/", 'datePublished': p['date'].isoformat()} for p in newest]},
+        crumbs_schema('blog', [('Home', '/'), ('Blog', '/blog/')]),
+    ]
+    document('blog', 'Water Damage Blog Scottsdale, AZ | Leaks, Mold, Insurance', 'Water damage tips for Scottsdale homes: slab leaks, hard water, roof leaks, mold, insurance claims, HOAs and rentals, answered in plain words.', graph, main)
+
+
+def sitemap(urls):
+    """Keeps the date of every page that did not change, so the daily blog run does not mark the whole site as new."""
+    path = ROOT / 'sitemap.xml'
+    old = dict(re.findall(r'<loc>(.*?)</loc><lastmod>(.*?)</lastmod>', path.read_text())) if path.exists() else {}
+    dates = {f"/blog/{p['slug']}/": p.get('updated', p['date'].isoformat()) for p in LIVE_POSTS}
+    rows = ''
+    for u in urls:
+        date = dates.get(u) or (TODAY.isoformat() if u in CHANGED else old.get(SITE + u, TODAY.isoformat()))
+        rows += f'<url><loc>{SITE}{u}</loc><lastmod>{date}</lastmod></url>\n'
+    path.write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + '</urlset>\n')
+
+
+PHOTO_ALTS = photo_alts()
+
 if __name__ == '__main__':
     live = [p for p in PAGES if p['key'] in LIVE]
     for page in live:
@@ -1105,12 +1319,15 @@ if __name__ == '__main__':
     pricing_page()
     faq_page()
     contact_page()
-    today = datetime.date.today().isoformat()
-    urls = ['/'] + (['/services/'] if HUB == '/services/' else []) + [f"/{p['slug']}/" for p in live] + [f"/{PRICING['slug']}/", f"/{FAQ['slug']}/", f"/{CONTACT['slug']}/", '/areas-we-serve/'] + [f"/{p['slug']}/" for p in AREAS]
-    (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod></url>\n' for u in urls) + '</urlset>\n')
+    for post in LIVE_POSTS:
+        post_page(post)
+    if LIVE_POSTS:
+        blog_index()
+    urls = ['/'] + (['/services/'] if HUB == '/services/' else []) + [f"/{p['slug']}/" for p in live] + [f"/{PRICING['slug']}/", f"/{FAQ['slug']}/", f"/{CONTACT['slug']}/", '/areas-we-serve/'] + [f"/{p['slug']}/" for p in AREAS] + (['/blog/'] if LIVE_POSTS else []) + [f"/blog/{p['slug']}/" for p in LIVE_POSTS]
+    sitemap(urls)
     (ROOT / 'robots.txt').write_text('# Search engines and AI assistants are welcome on every page.\nUser-agent: *\n' + ''.join(f'User-agent: {bot}\n' for bot in AI_BOTS) + f'Allow: /\n\nSitemap: {SITE}/sitemap.xml\n')
     (ROOT / 'llms.txt').write_text(llms_txt())
     for path, text in agent_files().items():
         (ROOT / path).parent.mkdir(parents=True, exist_ok=True)
         (ROOT / path).write_text(text)
-    print(f'{len(live)} of {len(PAGES)} service pages and {len(AREAS)} area pages built')
+    print(f'{len(live)} of {len(PAGES)} service pages and {len(AREAS)} area pages built, {len(LIVE_POSTS)} of {len(POSTS)} blog posts out on {TODAY}')

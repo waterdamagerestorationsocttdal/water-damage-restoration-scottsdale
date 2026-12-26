@@ -1,0 +1,475 @@
+=== washing-machine-hose-burst-scottsdale | appliances | air-movers-drying-hallway-floor | A washing machine hose burst: how to save the floor
+title: Washing Machine Hose Burst in Scottsdale: Save the Floor
+desc: A washing machine hose burst floods fast. How to stop it, which rooms to check in a Scottsdale home, and the hose schedule that prevents the next one.
+lead: A burst washing machine hose is under full house pressure, day and night, whether the washer is running or not. When it lets go, it does not drip. It pours until someone closes a valve.
+rel: extraction drying gainey
+## Stop it, even if the valve is stuck
+Reach behind the washer and close both taps, hot and cold. If scale has frozen them, do not fight. Go straight to the main. Unplug the washer only if the floor there is dry.
+## Where laundry water goes in local floor plans
+- **Laundry between garage and kitchen:** check the kitchen toe-kicks and the garage wall.
+- **Upstairs laundry:** check the ceiling below first, then the wall that carries the pipes. Two-story homes in places like [Gainey Ranch](gainey) often have one right over a living area.
+- **Closet laundry in a condo:** check the hallway carpet and call the unit below you.
+Hose water is clean when it leaves the pipe. Water from the drain side of the washer is not. It counts as gray water, so tell whoever comes to dry it which one you had.
+## The first hour on the floor
+1. Pull the washer forward. Water sits underneath it.
+2. Lift the edge of any carpet at the doorway and check the pad.
+3. Press the baseboards. If they give, the wall is wet behind.
+4. Take the bottom drawer out of cabinets that share the wall.
+5. Photograph the hose where it split, then bag it.
+If only tile got wet and the baseboards are firm, towels and a dry day may be enough. If water reached pad, wood or a wall, start [extraction](extraction) the same day.
+## What the insurers' numbers say
+State Farm reported paying nearly $30 million on washing machine hose claims in 2020, with an average claim of $10,200. That is a lot of damage from a part that costs less than a dinner out.
+## The three-to-five-year rule
+The same insurer advises replacing hoses every three to five years and looking at them once a month. Do it sooner if you see a bulge, a crack, rust at the collar or a kink where the washer was pushed back.
+| Hose type | What to know
+| Plain rubber | Cheapest, first to bulge
+| Braided stainless | Stronger, but still ages inside
+| Hose with auto-stop fitting | Shuts when flow surges. Test per the maker
+Write the date on the hose with a marker. Leave four inches behind the machine so nothing bends.
+## One habit that costs nothing
+Close both taps when you leave town. In a home that sits empty from May to October, that single step removes one of the most common causes of a long leak.
+? Should I run the washer while I am out? :: Better not. If a hose or pump fails, you want someone in the house.
+source: State Farm newsroom (hose claims, replacement interval).
+
+=== scottsdale-watersmart-leak-alerts | pipes | tankless-water-heater-copper-pipes | Scottsdale's free leak alert most homeowners never switch on
+title: Scottsdale WaterSmart Leak Alerts: How to Set Them Up
+desc: Scottsdale WaterSmart leak alerts are free and can catch a hidden leak early. How to sign up, what hourly data shows, and what the portal can miss.
+lead: Scottsdale WaterSmart is a free city portal that shows how much water your home uses, and it can warn you when something looks like a leak. If you own a second home here, it may be the best free tool you are not using.
+rel: moldinsp mitigation troon
+## Set it up in ten minutes
+1. Log in or create an Online Utilities Account on the City of Scottsdale website.
+2. Add your water account. The number is on your bill.
+3. Pick that account in the drop-down, then choose the blue WaterSmart button.
+4. Open the notification settings and add your phone and email.
+Stuck at the login? The city's utility billing line is [480-312-2461](tel:+14803122461).
+## Hourly data, if your meter has it
+The city is replacing meters with ones that report every hour. In December 2025 it said about 67 percent of customers already had hourly data, with the rollout due to finish in 2030. Without it you see monthly use, which still helps but reacts slowly.
+With hourly data, the test is simple: **look at 2 to 4 a.m.** A house where everyone is asleep should show zero for at least one hour. If every single hour shows some use, water is running somewhere.
+## What different patterns mean
+| Pattern | Likely cause
+| A small steady amount, every hour | Toilet flapper, pinhole or slab leak
+| A sharp block at the same time each night | Irrigation or pool fill
+| That block doubled since last month | Broken drip line or stuck valve
+| One huge spike, then normal | A hose left on, or a pool top-up
+| Use in a home that is empty | Close the main and call someone
+## What it will not do
+The city says alerts can be delayed or missed, and it does not take responsibility for damage or repair costs. It also cannot tell a leak in the yard from one behind your shower. Think of it as a smoke alarm with a slow battery, useful but not your only one.
+If you live in the part of 85254 that is inside Phoenix, or in an area with a private provider, your water is not billed by Scottsdale and this portal is not yours. The name on the bill tells you.
+## You got an alert. Now what?
+1. Do the toilet dye test: a few drops of food coloring in the tank, wait 10 minutes, look in the bowl.
+2. Turn off irrigation at the controller and check whether the use stops the next night.
+3. If it goes on, close the house valve overnight. If use continues, the leak is between the meter and the house, or on the irrigation branch.
+4. If use stops, the leak is inside. Look for damp baseboards and warm tile.
+At step four, a [moisture inspection](moldinsp) can show which wall or floor is wet before a plumber opens anything.
+source: City of Scottsdale (WaterSmart page), US Environmental Protection Agency WaterSense (dye test).
+
+=== water-under-tile-floor-scottsdale | surfaces | technician-extracting-water-wood-floor | Water under a tile floor: does it dry, or does it have to come up?
+title: Water Under Tile Floor? When It Can Stay in Scottsdale
+desc: Water under a tile floor does not always mean tearing it out. How to test it, when drying in place works on a slab, and the signs the bond has failed.
+lead: Water under a tile floor worries people because they cannot see it. The good news is that tile on concrete is one of the more forgiving floors, and in most Scottsdale homes that is exactly what you have.
+rel: drying mccormick rebuild
+## How water gets below in the first place
+Grout is not waterproof. Neither is the gap where tile meets a wall or a tub. But a mopped spill rarely gets far. Water under a whole floor usually comes from the side or from below: a dishwasher, a slab leak, or a wet wall draining into the layer of mortar.
+## The three-minute test
+1. **Tap** each tile with a coin or a screwdriver handle. A dull, hollow note next to solid ones means the bond has let go.
+2. **Look** at the grout. A dark line that stays dark for days, or a white crust, means moisture is moving through it.
+3. **Press** with your heel. If a tile clicks or shifts, it is loose.
+Then a moisture meter reads through the grout, or through a small hole in a joint, to see what the slab is holding.
+## Stay or go?
+| What we find | Usual answer
+| Clean water, tile solid, slab underneath | Dry in place, then re-read
+| A few hollow tiles near the source | Lift those, dry, reset
+| Wood subfloor under the tile | Look from below or open a section
+| Vinyl or old flooring trapped under the tile | It often has to come up
+| Sewage or storm water got below | Remove what cannot be cleaned
+That fourth row is common in remodeled ranch homes, where new tile was set over the old floor. The layers in between act like a sponge with a lid.
+## Why drying takes patience
+Water leaves a tiled slab only through the joints and edges, so it can take weeks. Removing the baseboards helps, because air can reach the edge of the slab. Dehumidifiers keep pulling after the surface looks perfect.
+Rushing has a price. If you seal the grout or lay wood on top while the slab is wet, the moisture finds the next way out.
+## If tiles must come up
+Lift one in a closet first. If it comes away whole, there is a chance of saving enough to patch. In homes from the 1980s or earlier, have the tile and adhesive tested for asbestos before anyone breaks or grinds them.
+Check the garage for a spare box, too. Even six matching tiles can turn a full replacement into a small repair.
+? Will mold grow under tile? :: On bare concrete and mortar, slowly if at all. On paper backing, wood or old carpet glue under the tile, yes. That is why we ask what is below.
+? My tile is warm in one spot. Is that the leak? :: It can be a hot-water line in the slab. Read our post on [slab leak signs](blog:signs-of-slab-leak-scottsdale-home) and do the meter test tonight.
+
+=== what-causes-water-damage-scottsdale-homes | pipes | desert-lake-neighborhood-from-air | What causes water damage in Scottsdale homes? A local top ten
+title: What Causes Water Damage in Scottsdale Homes? Top 10
+desc: What causes water damage in Scottsdale homes: ten local causes, the season each one strikes, and the part of the city where it shows up most.
+lead: What causes water damage in Scottsdale is mostly inside the house, not in the sky. The city gets few rainy days, but its pipes, heaters and air conditioners work hard all year. Here are ten causes, each with its season and its usual address.
+rel: residential storm moldinsp
+## Inside the house
+1. **Supply hoses and connectors.** Washer, toilet, sink and refrigerator lines. Any day of the year.
+2. **Water heaters past ten years.** Hard water wears tanks out early. Most often in garages and closets.
+3. **Slab leaks.** Copper under concrete. Watch for them in 1970s and 80s homes around [McCormick Ranch](mccormick).
+4. **AC drain lines.** Dust and algae clog a narrow pipe, and the pan overflows above a bedroom. May to September.
+5. **Shower pans.** The liner under the tile wears out and wets the closet wall behind.
+6. **Old drains.** Cast iron from the 1950s and 60s rusts through along the bottom. Mostly in [South Scottsdale](south).
+## Outside the house
+7. **Roof underlayment.** Failure shows in the first long rain, in homes about 20 years old and up.
+8. **Flat roofs and scuppers.** One clogged outlet turns a roof into a pond. Common on [Old Town](oldtown) townhomes and patio homes.
+9. **Washes and sheet flow.** North of the Loop 101 and along Indian Bend Wash. On November 2, 2026, water covered Hayden and Chaparral roads.
+10. **Irrigation.** A cracked sprinkler riser can spray a stucco wall every morning for a year.
+## When to look, by season
+| Months | Check first
+| December to February | Exposed pipes, backflow devices, roof after rain
+| March to April | Washer hoses, shut-off valves, AC drain before the heat
+| May to June | Anything you will leave behind for the summer
+| July to September | AC pan, scuppers, door thresholds, low garages
+| October to November | Seasonal homes as they reopen, late tropical storms
+## The one cause that makes all the others worse
+Time. A pinhole found the same day is a towel job. The same pinhole in a guest bath nobody enters can cost a wall, a floor and a vanity. That is why homes with unused rooms, or empty for months, tend to have the largest losses.
+So the best prevention is dull: walk the whole house once a month, open every cabinet with a pipe in it, and put your hand on the floor.
+## If you only do three things
+- Write today's date on your washer hoses, or replace them if you cannot remember the last time.
+- Find your main shut-off. Our guide shows [where to look](blog:find-main-water-shut-off-scottsdale).
+- Look up the year on your water heater label.
+? Is rain or plumbing the bigger problem here? :: For most homes, plumbing, because it runs every day. Storms cause fewer but dirtier losses, and flood water is not covered by a standard home policy.
+source: City of Scottsdale (hard water and flood information).
+
+=== sewage-backup-first-steps-scottsdale | first | workers-lowering-hose-into-manhole | Sewage backup in Scottsdale: the first hour, and whose pipe it is
+title: Sewage Backup in Scottsdale: First Steps, Whose Pipe
+desc: A sewage backup in Scottsdale: stop using water, call the city's 24-hour line, and learn which part of the pipe is yours before you pay a plumber.
+lead: A sewage backup has one rule that beats all others: stop using water. Every flush, shower and load of laundry adds to what is coming up through the lowest drain in the house.
+rel: sewage biohazard south
+## The first ten minutes
+1. Tell everyone in the house: no toilets, taps, dishwasher or washer.
+2. Turn off the AC if a vent or return is near the spill.
+3. Close the door and lay a towel along the bottom, on the clean side.
+4. Keep children and pets out. Take off shoes that were in the room.
+5. Photograph from the doorway. Do not wade in for a better angle.
+## Then make this call before the plumber
+The City of Scottsdale answers water and sewer emergencies 24 hours a day at [480-312-5650](tel:+14803125650). Ask them to check the main near your address. It costs you nothing to ask, and it tells you which bill you are facing.
+## Whose pipe is it?
+| Section | Who maintains it
+| The sewer main in the street | City of Scottsdale
+| The line from your house to the main, including the tap | You
+| Shared drain inside a condo building | Usually the association. Check the declaration
+If the main was blocked, ask the city how to file a claim. If the blockage is in your line, you pay for the plumber, the repair and the cleanup, unless your insurance has a backup add-on.
+## One drain or all of them?
+- **One sink or tub is slow:** the clog is close by. It is unpleasant, but local.
+- **The tub gurgles when a toilet flushes:** the clog is farther along.
+- **Everything backs up and the lowest shower fills:** the main line is blocked or broken.
+There is often a capped pipe called a cleanout near the front of the house. If waste water is standing in it, the blockage is between there and the street. Do not open the cap yourself when the house is backed up.
+## Why you should not mop this one
+Sewage can carry bacteria, viruses and parasites. Mopping spreads a thin layer across clean floor, and a household vacuum blows it into the air. Hard surfaces can be cleaned and disinfected. Carpet, pad, wet drywall and particleboard that soaked it up should go.
+Our [sewage cleanup](sewage) crew works in protective gear, seals off the room, removes the waste, disinfects, then dries. The order matters. Drying first only bakes it in.
+## Before anyone closes the wall
+Ask the plumber to run a camera down the line and give you the recording. In homes from the 1950s to 70s it often shows a drain that is worn out, not just clogged. Fixing the pipe while the floor is already open is cheaper than doing this again next winter.
+? Can I use drain cleaner while I wait? :: No. It rarely clears a main line, and whoever opens the pipe next will meet the chemicals.
+source: City of Scottsdale (sewer responsibility), US Environmental Protection Agency.
+
+=== arizona-storm-repair-contract-law-2026 | hiring | muddy-water-living-room-floor | Arizona changed the rules for storm repair contracts. What homeowners should know
+title: Arizona Storm Repair Contract Law: Your Rights in 2026
+desc: Arizona storm repair contract law was updated in 2026. Four-day cancellation, deposit limits, deductible offers and what a contractor may not promise you.
+lead: Arizona storm repair law gained new teeth in 2026. Senate Bill 1206, signed on June 19, tightened what contractors and claim adjusters may say to you after a storm. If someone knocks on your door with a tarp and a clipboard, these are your rights.
+rel: storm flood rebuild
+## When it applies
+The rules on contracts sit in A.R.S. 32-1158.02. They cover residential repair, roofs included, for damage directly caused by a catastrophic storm in an area an insurer has designated, when you live or plan to live in the home. An ordinary pipe leak is not covered by this section, though a contract over $1,000 still has its own requirements.
+## Your right to change your mind
+- **Four business days after signing:** you can cancel for any reason. Do it in writing to the address in the contract. No special form is needed.
+- **72 hours after your insurer denies the claim:** you can cancel then too.
+- **Ten days:** how long the contractor has to return your money. They may keep a reasonable amount for emergency services that were itemized.
+The contract must state both cancellation rights in bold type.
+## What a contractor may not do
+| Offer or action | Allowed?
+| "We will cover your deductible" | No. They may not pay, waive, promise or rebate it
+| "We guarantee insurance will pay" | No
+| "We will negotiate the claim for you" | No. They may not act as your adjuster
+| Ask for more than half up front | No. The down payment is capped at 50 percent
+| Add work without a signed change order | No
+| Ask you to sign while the storm or the fire crew is still there | No, except for work to stop further damage
+## What still can happen right away
+The law leaves room for emergencies. Work needed to prevent further loss, such as covering a roof or pumping out water, does not have to wait for the insurer's answer. Everything else generally does.
+That matches good practice anyway. Emergency drying and the rebuild are two different decisions. You can say yes to the first today and take a week over the second.
+## What the estimate should disclose
+Where the damage is and how it was described. Which areas were left out and why. Whether anyone actually got on the roof. And a plain statement that coverage is not assured and you owe for the work if the claim is denied.
+## Three questions for whoever is at the door
+1. What is your license number, and may I look it up while you wait?
+2. Is this the emergency work, the rebuild, or both?
+3. Where in the contract are my two cancellation rights?
+A good contractor will answer all three without looking at their watch.
+? Do these rules cover an apartment I rent out? :: This section is written for buyers who live or intend to live in the home. For a rental, rely on the general contract rules and ask an attorney.
+? Who do I complain to? :: The Arizona Registrar of Contractors handles licensed contractors. Violations of this section can lead to suspension or loss of the license.
+source: Arizona Laws 2026, Chapter 157 (Senate Bill 1206) and A.R.S. 32-1158.02, read December 2026. This is general information, not legal advice. Check the current text on the state legislature's website.
+
+=== wet-carpet-save-or-replace-scottsdale | surfaces | air-movers-carpeted-hallway | Wet carpet: save it or replace it?
+title: Wet Carpet in Scottsdale: Save It or Replace It?
+desc: Wet carpet can often be saved if the water was clean and you move fast. A quick decision table, what to do about the pad, and when to let it go.
+lead: Wet carpet is not automatically ruined. The answer comes from three facts: what kind of water, how many hours, and what the pad underneath is doing. You can work out two of those before anyone arrives.
+rel: extraction removal drying
+## Decide in one minute
+| Water | Under 48 hours | Over 48 hours
+| Clean (supply line, ice maker, rain through a new opening) | Usually save the carpet, replace the pad | Often replace
+| Gray (washer drain, dishwasher) | Sometimes, with deep cleaning. Replace the pad | Replace
+| Black (sewage, wash or street water) | Replace both | Replace both
+Age counts too. A 14-year-old bedroom carpet is rarely worth three days of machines. New wool in a living room is.
+## Why the pad almost always goes
+Pad is a sponge with a carpet for a lid. It can hold several times its own weight in water, and it presses that water against the slab. New pad costs far less than the equipment days needed to dry the old one, so cutting it out is normally the cheaper choice.
+## What you can do in the first hour
+1. Take furniture off the carpet, or put foil under the legs. Wood stain and rust marks do not come out.
+2. Press white towels down and stand on them. Replace and repeat. Do not rub.
+3. Pull back one corner near the wall with pliers and look at the pad. Now you know how bad it is.
+4. Prop the closet doors open.
+A rented carpet cleaner in suction mode helps on a small patch. An ordinary vacuum is dangerous and will be ruined.
+## How a saved carpet is dried
+We extract hard first, because every gallon taken out as liquid saves hours of drying. Then the carpet is lifted from the tack strip, wet pad is removed, and air is moved below and above while dehumidifiers run. The slab and tack strip are read with a meter before new pad goes down and the carpet is stretched back.
+Tack strips matter in Scottsdale homes. The nails go into a slab that dries slowly, and rusted strips leave brown dots along the wall a month later.
+## Signs that say let it go
+- The backing separates when you fold a corner.
+- It smells after it has dried.
+- The same spot gets wet again. That is a leak, not a spill, and the bath on the other side of the wall is the usual suspect.
+- Pets had used that area. Water wakes old urine up.
+## Before you throw it out
+Cut a one-foot square of the carpet and pad and keep it in a bag. Adjusters use it to match quality. Photograph the full room first, with something in the picture for scale.
+? Will it shrink? :: It can, if it is soaked and then dries loose. Lifting it properly and re-stretching prevents most of that.
+
+=== burst-pipe-first-24-hours-scottsdale | first | water-spraying-from-burst-pipe-fitting | A burst pipe, hour by hour: the first 24 in a Scottsdale home
+title: Burst Pipe in Scottsdale: The First 24 Hours, by Hour
+desc: A burst pipe in Scottsdale, hour by hour: who does what, in which order the plumber, insurer and drying crew should come, and what to decide by bedtime.
+lead: A burst pipe turns one day into a list of phone calls. The families who come out best are not the fastest. They are the ones who do things in the right order. This is that order.
+rel: extraction drying mitigation
+## Hour 0: water off
+Main valve closed, low faucet open, breaker off for wet rooms. If hot water was involved, turn the heater off as well so it does not run empty.
+## Hour 1: evidence and phone calls
+Photos and video, then three calls: **insurer, plumber, drying crew.** Tell each one about the other two. You want the plumber to know that someone needs the wall open, and the drying crew to know when the pipe will be fixed.
+Write down the claim number, the name of the person you spoke to and what they asked you to keep.
+## Hours 2 to 4: water out
+Extraction can start as soon as the water is off. It does not need the pipe to be repaired. Expect hoses through the front door, furniture moved to a dry room and a lot of noise.
+At the same time someone should be mapping the edges with a meter. A burst in a bathroom wall often reaches the closet, the hallway and the room behind.
+## Hours 4 to 8: the plumber
+Ask for three things: the failed piece in a bag, a one-line note on what failed, and an opinion on the rest of the line. "Pinhole from inside, more likely" is a different future from "nail through the pipe."
+If the opening is in a wall we need to dry, the plumber's cut and ours can be the same cut. That saves you a patch.
+## Hours 8 to 12: machines running
+Baseboards come off. Wet pad goes out. Air movers and dehumidifiers are set, and the first numbers are written down. Do not turn anything off to sleep. If a bedroom is too loud, sleep somewhere else for a night and keep the receipt, since some policies pay for it.
+## Before bed: four decisions
+| Decide | Why tonight
+| Stay or go | Hotels in January and February fill up with event visitors
+| Who holds the key tomorrow | Readings happen daily
+| What must be saved first | Papers and photos have about two days
+| Who talks to the insurer | One voice avoids mixed answers
+## Hour 24: what good looks like
+Water off and pipe repaired or scheduled. No standing water anywhere. A map of wet walls on paper. A first set of readings. A written scope that says what will be dried, what was removed and what it costs. If any of these is missing, ask for it at breakfast.
+? Do I have to wait for the adjuster before drying starts? :: Call first and ask. Arizona's insurance department says to contact your insurer before cleanup or disposal, and also that you may have to prevent further damage. Most will tell you to go ahead once photos are taken.
+? The pipe burst in an outside wall during a freeze. Anything different? :: Yes. Check the other exposed pipes before you turn the water back on, because more than one may have split.
+source: Arizona Department of Insurance and Financial Institutions.
+
+=== scottsdale-short-term-rental-water-leak | owners | dehumidifier-bedroom-carpet-removed | Your Scottsdale short-term rental has a leak and a guest. Now what?
+title: Scottsdale Short-Term Rental Water Leak: Host Plan
+desc: A Scottsdale short-term rental water leak with a guest inside: what to text them, when to move them out, and the records a host needs to keep.
+lead: A water leak in a Scottsdale short-term rental comes with a stranger in the house, a calendar full of bookings and, for many hosts, a time difference. A plan written in advance beats a clever one made at midnight.
+rel: extraction drying oldtown
+## Text this to your guest first
+Save it in your phone now and fill in the blanks:
+"Thanks for telling me. Please turn off the water at [place]. There is a photo of the valve in the welcome book. Keep out of the wet room and do not touch any switches there. Can you send me one wide photo and one close-up? Someone will call you within [time]."
+Guests are usually calm if they get a clear task. They get upset when nobody answers.
+## Move them, or keep them?
+| Situation | Sensible choice
+| Small clean leak, one room, second bathroom available | Offer a discount and keep them, if they agree
+| Only bathroom or kitchen affected | Move them
+| Sewage, a sagging ceiling or wet outlets | Move them now
+| Drying machines needed for days | Move them. The noise alone will lose the review
+## Your city paperwork still applies
+Scottsdale requires a license for every rental of less than 30 days. It costs $250 a year per property and calls for at least $500,000 in liability cover, held by you or through the booking platform. Neighbors must have the name and 24-hour number of your emergency contact.
+That contact is the person who will meet the plumber. If it is you, and you live in Chicago, it is worth changing.
+## Insurance: check before the season
+A standard home policy may limit or exclude losses while the home is rented by the night. Platform protection usually covers what guests do, not a hose that wore out. Ask your agent one direct question: "If a pipe bursts while a paying guest is there, what pays for the building, and what pays for lost bookings?"
+## Block the calendar honestly
+Drying a few rooms takes about three to five days, and repairs can add one or two weeks. Block the full period, then open dates again once readings say the walls are dry. Hosts who guess end up cancelling twice.
+January to March is peak season in Scottsdale, with Barrett-Jackson running January 23 to 31, 2027 and the Phoenix Open February 8 to 14. A dry house on February 1 is worth more than a rushed one on January 25.
+## Five things to put in the house this week
+1. A photo of the main shut-off, taped inside the utility closet.
+2. Leak alarms under sinks, by the water heater and behind the washer.
+3. Braided hoses with the date on them.
+4. A local key holder who can arrive within an hour.
+5. A mop, a bucket and 20 old towels. You would be surprised.
+? Can you work while I am out of state? :: Yes. We need your approval and a way in. We then send photos, readings and a written scope at each stage.
+source: City of Scottsdale (information for short-term rental owners), Experience Scottsdale (event dates).
+
+=== can-wet-drywall-be-saved | surfaces | room-with-lower-drywall-cut-away | Can wet drywall be saved? What decides it
+title: Can Wet Drywall Be Saved? What Decides It in Scottsdale
+desc: Wet drywall can sometimes be saved. The clean-water rule, the 48-hour limit, how high to cut, and what sits behind walls in older Scottsdale homes.
+lead: Wet drywall can be saved more often than people expect, and it is torn out more often than it needs to be. It can also be left in when it should have gone. Four checks settle it.
+rel: drying rebuild removal
+## Check 1: what kind of water?
+Clean water from a supply line: there is a chance. Sewage or flood water: no. The Gypsum Association, which represents the manufacturers, says board exposed to that should be replaced.
+## Check 2: how long has it been wet?
+The same group's guidance is that board wetted by clean water may stay if it can be dried thoroughly before mold sets in, typically within 24 to 48 hours. So a leak found at breakfast is a drying job. One found after a two-week trip is not.
+## Check 3: is it still strong?
+Press with your thumb. Firm is good. If it dents, crumbles or bulges, the core has failed, and drying will not bring it back. Ceilings get less benefit of the doubt than walls because they have gravity against them.
+## Check 4: what is behind it?
+| Behind the board | Can it dry in place?
+| Empty cavity | Often yes
+| Fiberglass insulation | Harder. Wet batts slump and stay wet
+| Blown-in cellulose | Usually no
+| Tile, foil paper or vinyl wallpaper on the face | Usually no, moisture is trapped
+| Block with furring strips | Sometimes. The block dries last
+Many ranch homes in Scottsdale have that last one: block walls with thin wood strips and drywall on top. Water runs down the block behind the board, so the wall can be wet with no mark on the paint.
+## How drying in place works
+Baseboards come off and small holes are made where they will hide again. Warm, dry air is pushed into the cavity while dehumidifiers pull the moisture out of the room. The studs are read each day. If they stop improving, the plan changes and the board is opened.
+## If it has to be cut, why so high?
+Drywall pulls water upward, so the wet edge sits above the visible mark. Cutting at a round number, such as two or four feet, lets a new sheet fit without waste and gives you one straight seam. Ask to see the reading above the cut line. It should be dry.
+In a home from the 1980s or earlier, have the texture and joint compound tested for asbestos before cutting.
+## What it costs to replace
+HomeGuide's national range is $1.50 to $3.50 per square foot for labor and materials. Texture matching and paint are often extra. In other words, a few feet of drywall is cheap, and mold behind a wall that someone wanted to "save" is not.
+Scottsdale lists repairing or replacing drywall among work that needs no building permit. Moving wires or pipes inside that wall can be another matter, so ask.
+? The paint bubbled but the wall is hard. Is that okay? :: It means water got behind the paint. The board may be fine, but take a reading before you scrape and repaint.
+source: Gypsum Association guidance, HomeGuide 2026, City of Scottsdale (home improvement permit guidance).
+
+=== high-water-bill-scottsdale-find-leak | pipes | two-people-digging-around-sewer-pipe | High water bill in Scottsdale? Find the leak in one evening
+title: High Water Bill in Scottsdale? Find the Leak Tonight
+desc: A high water bill in Scottsdale usually comes from one of five places. Rule them out in order, from the yard to the slab, with no tools but a flashlight.
+lead: A high water bill is often the only warning a hidden leak gives you. The city says a faulty irrigation system is one of the most common causes, so start outside and work your way in. One evening is enough.
+rel: moldinsp drying residential
+## Step 1: is it really a leak?
+Compare with the same month last year, not with last month. Then ask what changed: guests, a refilled pool, new plants, winter grass seed. Overseeding alone can explain an October jump.
+## Step 2: split the property in two
+Read the meter. Close the valve at the house, use no water for 30 minutes and read again.
+- **Meter moved:** the leak is outside. Irrigation, pool fill, or the pipe between the meter and the house.
+- **Meter still:** open the house valve, keep every tap closed, and wait 30 minutes more. If it moves now, the leak is inside.
+## Step 3: if it is outside
+Walk the yard at dusk with a flashlight while each irrigation zone runs for two minutes. Look for:
+- a bubbling emitter or a sprinkler head that has snapped off
+- one patch of ground that is dark, soft or greener than the rest
+- water running to the street
+- **a wet line on the stucco.** This one belongs indoors on your list, because that wall may be wet inside too
+The city offers one free outdoor water efficiency check per property. It books up quickly. Call [480-312-5650](tel:+14803125650).
+For the pool, set a bucket on the step, fill it to the same level as the pool and mark both. After two or three days, if the pool has dropped more than the bucket, the pool is leaking. Turn the autofill off first.
+## Step 4: if it is inside
+| Check | How
+| Toilets | Food coloring in the tank, wait 10 minutes. Color in the bowl means a leak
+| Water softener | Listen at the drain hose. It should be silent between cycles
+| Reverse osmosis unit | The drain line should not run nonstop
+| Water heater | Look for water leaving the relief pipe outside
+| Hot side of the slab | Close the valve above the heater and repeat the meter test
+## Step 5: put a number on it
+A toilet with a bad flapper can waste hundreds of gallons a day in silence, and it will not hurt your floor. A slab leak may use less and hurt far more. So a small jump in the bill with no obvious cause deserves more attention, not less.
+## When to stop looking and call
+If the meter moves, the toilets pass and the yard is dry, the leak is in a wall or under the slab. A plumber can find the pipe. Before anyone opens the floor, a [moisture inspection](moldinsp) shows how far the water has already gone, and that decides whether you are paying for a pipe or for a room.
+? Will the city reduce my bill if I had a leak? :: Ask. Call utility billing at [480-312-2461](tel:+14803122461), explain what broke and have the repair receipt ready. We did not find a published promise, so do not count on it.
+source: City of Scottsdale (high bill causes, pool test, outdoor efficiency check).
+
+=== winter-rain-home-checklist-scottsdale-2027 | storms | technician-measuring-stained-wall-moisture | A wetter winter is likely. A Scottsdale rain checklist for January
+title: Winter Rain in Scottsdale: January 2027 Home Checklist
+desc: Winter rain in Scottsdale is slow, long and finds old roofs. What the 2026-27 outlook says and a one-hour checklist for tile, flat roofs and drains.
+lead: Winter rain is not like monsoon rain. It falls for hours, soaks in and finds the slow leaks that a 20-minute July storm misses. And this winter leans wet.
+rel: storm flood drying
+## What the forecasters say
+NOAA's outlook from November 19, 2026 gave Arizona at least a 50 percent chance of a wetter than normal December to February. That is a lean, not a promise. But the ground has already had a wet start: rain gauges near North Scottsdale collected roughly 1.6 to 2.5 inches from October 31 to November 2.
+## Why long rain leaks where short rain does not
+- **Underlayment** gets time to soak through at the seams.
+- **Flat roofs** pond, and the water stands long enough to find a pinhole.
+- **Stucco** absorbs water for hours and passes it to the paper behind.
+- **Block garden walls** and planters hold water against the house.
+- **Window tracks** fill faster than their tiny drain holes can empty.
+## One hour, before the next front
+1. **Roof edges (15 min).** From the ground, look at every scupper and downspout. Leaves and tennis balls are the usual blockage. Hire someone for the high ones.
+2. **Patios and atriums (10 min).** Lift the drain grate and flush it with a hose. If it backs up now, it will back up later.
+3. **Doors (10 min).** Look for daylight under each one. Check the garage seal.
+4. **Yard (10 min).** Pull mulch and soil a few inches below the stucco edge. Aim downspouts away from the wall.
+5. **Attic (10 min).** Look for old stains and mark them with today's date. You will know if one grows.
+6. **Photos (5 min).** Take a picture of each ceiling and each side of the roof. "Before" photos settle arguments.
+## During the rain
+Walk the house after the first two hours, not the next morning. Look at the ceiling below valleys and skylights, the west and south walls, and the floor by patio doors. Set a towel along the sill of any door that has leaked before. A dry towel is information too.
+Stay off flooded crossings. Streets over Indian Bend Wash close for a reason, and most of them have signs that say so.
+## After the rain
+Check again a day later. Water that entered at the ridge at noon can reach a light fixture the next evening. If a mark shows up, photograph it, put the date on it and have the cavity read before the next front arrives. Two storms a week apart do far more harm than one.
+? Does a small winter leak dry out by itself? :: In an open attic, sometimes. Between insulation and drywall, rarely. Cool weather slows drying, so winter leaks often stay wet longer than summer ones.
+source: NOAA Climate Prediction Center outlook of November 19, 2026 and Flood Control District of Maricopa County rain gauges, both as reported by regional outlets.
+
+=== insurance-adjuster-visit-water-damage-prep | insurance | moisture-meter-against-moldy-wall | The adjuster is coming tomorrow. Get these seven things ready
+title: Water Damage Adjuster Visit: 7 Things to Have Ready
+desc: A water damage adjuster visit goes better with a plan. Seven things to have ready, what to say about the cause, and the Arizona deadlines that help you.
+lead: A water damage adjuster may have 45 minutes for your house and six more to see that day. Whatever you can put in their hands, they do not have to guess.
+rel: mitigation contents drying
+## The seven things
+1. **The failed part**, in a bag, with the date and place written on it.
+2. **Photos in order.** Before, during and after. Put them in one shared album, not 80 text messages.
+3. **A room list.** Kitchen, hall, bedroom two. Under each, what got wet: floor, wall, cabinet, contents.
+4. **Moisture readings.** A map and daily log from whoever is drying. This is the best proof of damage that cannot be seen.
+5. **The plumber's or roofer's note** on what failed and why.
+6. **Receipts** for anything you bought or paid because of the loss: fans, hotel, tarps, meals.
+7. **A contents list** with item, age, and what it cost if you remember.
+## What to say about the cause
+Say what you saw and when. "We came home on Sunday at six and the hall was wet" is a fact. "It has probably been leaking for months" is a guess, and it can change how the claim is read. If you do not know, say you do not know.
+Never exaggerate or hide anything. If there was an earlier leak in the same place, say so and show how it was fixed.
+## Walk the route of the water
+Start at the source and follow it. Point out the closet, the room behind the wall, the ceiling below. Adjusters are thorough, but they do not know your floor plan. Ask them to put a meter on any spot that looks dry and is not.
+## Questions worth asking
+- Is this being paid at replacement cost or actual cash value?
+- Is the cost of reaching the pipe included?
+- Is there a mold limit, and does it apply here?
+- What do you need from me, and by what date?
+- May I have your notes or estimate by email?
+## Arizona's clock works for you too
+Under state rules (A.A.C. R20-6-801), an insurer generally has 10 working days to acknowledge a claim, and 15 working days to accept or deny it after it receives proof of loss. If it needs more time, it should tell you why. Write the dates on your calendar.
+## Our part
+If we are drying your home, we can be there for the visit. We explain what was wet, what was removed and why, and hand over the readings. We do not negotiate your claim. In Arizona that is a job for you, your adjuster or an attorney.
+? Should I clean up so the house looks decent? :: Make it safe and pick up what you need, but leave the damage visible. Do not throw anything out until the adjuster has seen it or agreed in writing.
+? The adjuster missed a wet wall. What now? :: Send the reading and a photo the same day and ask for a supplement. It is a normal request.
+source: Arizona Administrative Code R20-6-801.
+
+=== refrigerator-ice-maker-line-leak | appliances | air-mover-office-break-room | The quarter-inch tube behind your refrigerator
+title: Ice Maker Line Leak: Signs and Fixes for Scottsdale Homes
+desc: An ice maker line leak can run for months under a kitchen floor. The early signs, how to check in two minutes, and what gets wet in a Scottsdale kitchen.
+lead: An ice maker line is about as thick as a pencil, and it is one of the sneakiest leaks in the house. It drips behind a heavy appliance, onto a floor you never see, for as long as you let it.
+rel: removal drying dcranch
+## The two-minute check
+1. Shine a flashlight along the floor on both sides of the refrigerator.
+2. Slide a paper towel under the front edge with a ruler. Leave it a minute. Dry?
+3. Press the floor and the cabinet panel next to it.
+4. Open the cabinet above or beside it and find the small shut-off valve. Look for green or white crust.
+Do this whenever the clocks change in the rest of the country. Arizona gets no reminder, so borrow theirs.
+## Signs that it has been going on for a while
+- The ice is small, hollow or slow to come.
+- A plank near the fridge is darker, or its edge has lifted.
+- The toe-kick is swollen at the bottom.
+- There is a sweet, earthy smell when the kitchen is closed up.
+- The room below, or the other side of the wall, has a mark.
+## Why this line fails
+Plastic tubing hardens with heat from the compressor and cracks. Copper kinks when the refrigerator is pushed back. Saddle valves, the kind clamped onto a pipe with a needle, clog and weep. Scottsdale's hard water adds scale to all of them.
+Newer kitchens in areas such as [DC Ranch](dcranch) often have several of these lines: a refrigerator, a filter tap, a coffee station and a bar. Each one needs a look.
+## What gets wet, and what survives
+| Material | Outlook after a slow leak
+| Tile on a slab | Good. Check the grout and toe-kicks
+| Engineered or solid wood | Depends on days, not gallons. Early cupping may flatten
+| Laminate | Poor. The core swells
+| Particleboard cabinet base | Poor
+| Plywood cabinet base | Fair to good
+| Drywall behind the fridge | Often needs the lower part cut out
+## If you find water
+Close the small valve. If it will not close, use the main. Pull the refrigerator straight out on a sheet of cardboard so you do not tear the floor. Take photos before you wipe anything, including one of the tube where it failed.
+Because these leaks are slow, insurers ask when it started. A photo of the wet area on the day you found it, plus your last few water bills, answers better than memory.
+## The ten-dollar fix
+Replace plastic tubing with a braided stainless line made for ice makers. Swap a saddle valve for a proper quarter-turn valve when a plumber is next in the house. Leave a loop of slack behind the refrigerator. Put a leak alarm on the floor there, and write the date on the line.
+? The floor feels fine but the paper towel was damp. Is that an emergency? :: It is a today problem. Close the valve, dry the spot and check again tomorrow. If it is wet again with the valve closed, water is coming from under the floor.
+
+=== villa-monterey-flat-roof-leaks | storms | brown-water-streaks-ceiling-edge | Villa Monterey and other flat-roofed townhomes: why leaks cross the wall
+title: Villa Monterey Flat Roof Leaks: Why They Cross Walls
+desc: Villa Monterey flat roof leaks often start over one townhome and show up in the next. How the 1960s roofs work, what to check and who to tell first.
+lead: Villa Monterey is one of Scottsdale's best-kept corners of the 1960s, and its flat roofs are part of the charm. They also explain why a leak over your neighbor's kitchen can end as a brown ring in your hallway.
+rel: storm drying oldtown
+## How these homes are put together
+The city's historic district report counts 758 townhomes here, built between 1961 and 1969, most with flat roofs and shared block walls. That design does three things to water:
+- **It holds it.** A flat roof drains through a few openings. If one is blocked, rain stands.
+- **It moves it sideways.** Standing water travels under the roof covering until it finds a nail hole or a seam.
+- **It hides it.** Many of these homes have little or no attic, so the insulation lies right on the ceiling. By the time you see a stain, that layer is soaked.
+## Where to look first
+| Spot | Why
+| The low wall (parapet) between two homes | Old sealant cracks where roof meets wall
+| Scuppers and drain openings | Leaves, nests and roof gravel
+| Around AC units and their curbs | Vibration opens the seal
+| Old patio covers and enclosures | Later additions meet the roof at a weak joint
+| Repairs on repairs | Each layer adds a seam
+## A stain on the shared side
+Before you call a roofer for your own roof, talk to the neighbor on that side. Ask if they have a stain too, had roof work done lately, or had their AC replaced. Half the time the answer is standing on your doorstep.
+Then tell your association. Villa Monterey is made up of several, each with its own documents, so check who maintains the roof and the party wall in yours. Historic district rules may also apply to visible exterior changes. The city's historic preservation office can tell you before you order materials.
+## Drying a 1960s ceiling
+There is no crawl space to blow air into. We usually take down the wet section, remove the insulation, and dry the roof deck and the top of the block wall from below. Both sides of the party wall get read. If the neighbor agrees, both homes are dried at once, because block will pass moisture back and forth.
+Ceiling texture and flooring from this period can contain asbestos. Test first, cut second.
+## Keep the next one out
+1. Have scuppers cleared before June 15, when monsoon season starts, and again in November.
+2. After each heavy rain, look from a ladder at the edge. Water still standing after two days means the slope or the drain has a problem.
+3. Keep a roof log: date, who worked on it, what they did, one photo. In a row of attached homes it is the best peacekeeper you can own.
+? Should I put foam or a new coating over an old leak? :: Only after the wet insulation is out and the deck is dry. A new coating over trapped water seals it in, and blisters follow.
+? My ceiling dried by itself. Can I paint? :: Have it read first. On a flat roof the insulation above can stay wet long after the drywall feels dry.
+source: City of Scottsdale (Villa Monterey historic district report).

@@ -1,0 +1,497 @@
+=== private-water-line-leak-north-scottsdale | pipes | two-people-digging-around-sewer-pipe | The long pipe to the house: yard line leaks on North Scottsdale lots
+title: Water Line Leak on a North Scottsdale Lot: Find It
+desc: A water line leak on a big North Scottsdale lot can run underground for months. How to spot it, whose pipe it is, and when your house is at risk.
+lead: A water line leak in North Scottsdale can hide in plain sight. The pipe from the meter to the house may run a few hundred feet through desert, and the only sign is one creosote bush that looks happier than the others.
+rel: drying flood north
+## Whose pipe is it?
+The meter is the dividing line. The city looks after the main and the meter. **Everything from the meter to your house is yours**, including the shut-off valve beside the meter box. Some properties have a private provider or a well. Then the name on the bill, or the well contractor, is your first call.
+## Four signs in the desert
+1. Green where nothing was planted, or weeds in a straight line.
+2. A soft or sunken strip in the driveway.
+3. Damp soil at the bottom of a slope, days after the last rain.
+4. Coyote, quail and javelina tracks around one spot. Animals find water before we do.
+Or nothing at all. Decomposed granite can swallow a surprising amount.
+## The two-valve test
+You need the valve at the meter and the one at the house.
+| Do this | If the meter moves | If it does not
+| House valve closed, meter valve open, no irrigation | Leak in the yard line | Line is fine
+| Both open, all taps closed | Leak in the house as well, or instead | All clear
+Remember that irrigation and pool lines may branch off before the house valve. Close those too.
+## When it becomes a house problem
+A yard line enters the building under the slab edge or through the garage wall. If the leak is within a few feet of the house, water follows the trench along the pipe. It is loose fill, so it acts like a drain toward you. Look for:
+- a damp garage corner where the pipe comes in
+- white crust or flaking stucco low on that wall
+- a baseboard that is swollen on the inside of the same spot
+If you find one, the slab edge and wall need to be read and dried after the pipe is repaired.
+## Repair choices
+A plumber or leak specialist can listen for the leak and mark it, which keeps the hole small. On old lines, compare a spot repair with a new line. Ask about pulling a new pipe through without an open trench if your driveway or cactus garden is in the way. **Native plants are protected in Scottsdale**, and the city requires a permit to remove or relocate them. Call Arizona 811 before any digging.
+## Help with the cost
+A home policy often leaves out buried pipes. A "service line" add-on may cover them for a small yearly amount. For a long line, it is one of the better add-ons to ask about. Look up the depth and the type of pipe first, because the agent may ask.
+? Can low pressure in the house be a sign? :: Yes, if it drops at every tap. If only the hot side or one bathroom is weak, look inside the house first.
+source: City of Scottsdale (owner's shut-off valve, home improvement page on native plants).
+
+=== pinhole-leaks-copper-pipe-recirculation-pump | pipes | water-spraying-from-burst-pipe-fitting | Pinhole leaks in copper: is your hot water loop wearing out the pipe?
+title: Pinhole Leaks in Copper Pipe: Is It the Hot Water Loop?
+desc: Pinhole leaks in copper pipe often start on the hot side. Why recirculation pumps speed them up in Scottsdale homes, and what to ask before a repipe.
+lead: Pinhole leaks in copper pipe tend to come in groups. You fix one in the hallway in March and another shows up behind the laundry in June. If your house has a hot water recirculation loop, start your questions there.
+rel: drying moldinsp mccormick
+## What a recirculation loop is
+In a large house, hot water takes a long time to reach the far bathroom. A small pump keeps it moving in a loop so that it is always warm at the tap. It is a real comfort, and many bigger Scottsdale homes have one. You may hear a faint hum near the heater, or find a small pump with a plug and a timer.
+## Why the pipe wears
+Water that is hot, hard and never stops is tough on copper. The inside is protected by a thin film. Fast flow, tight bends and grit can wear that film away. Heat speeds it all up. A pump that is too strong, or one that runs day and night, gives the pipe no rest.
+| Clue on the leaking pipe | What it can mean
+| Hole just after an elbow | Water is moving too fast
+| Rough, horseshoe-shaped marks inside | Wear from flow
+| Green or blue crust outside | Slow weep for a long time
+| Single deep pit, cold side | Water chemistry or a flaw in the pipe
+| Damage where pipe touches metal or concrete | Outside corrosion or rubbing
+Ask the plumber to cut the failed piece out rather than clamp it, and to split it open. Two minutes with a saw can save guessing.
+## Easy wins before a repipe
+1. Put the pump on a timer or a push button, so it runs a few hours a day.
+2. Ask if the pump is sized for the loop. Bigger is not better.
+3. Set the heater to 120 to 125 degrees, the range in the city's hard water fact sheet.
+4. Check the house pressure. Over 80 psi needs attention.
+5. Insulate the hot line where you can reach it.
+## Repair, reroute, repipe
+**One pinhole in 30 years:** repair it.
+**Two within a year:** price a new loop in PEX, run overhead.
+**Three or more, or one under the slab:** get quotes for the whole hot side.
+Slab loops are the costly kind, because warm water under the floor can run for months. See the [nine signs of a slab leak](blog:signs-of-slab-leak-scottsdale-home).
+## The wet part
+Pinholes spray a fine mist. They wet the inside of a wall evenly rather than leaving a puddle, so the first thing you notice may be a warm, damp patch or a smell. The wall can be wet two studs over from the hole. We map that before the plumber patches the drywall, so the opening can be made once and in the right place.
+? Are epoxy linings a solution? :: They are one option for some systems. Ask about the warranty, what happens at valves, and who repairs it if it fails later.
+source: City of Scottsdale (hard water fact sheet, pressure guidance).
+
+=== slow-leak-insurance-denied-arizona | insurance | moisture-meter-against-moldy-wall | "Long-term leak": why insurers deny slow leaks, and what you can show
+title: Slow Leak Insurance Claim Denied in Arizona? What to Do
+desc: A slow leak insurance claim is often denied as long-term seepage. What that means in Arizona, which evidence can change the answer, and who to contact.
+lead: A slow leak insurance claim often fails on one idea: that you should have noticed. If you had no way of seeing it, your job is to show that, calmly and with dates.
+rel: moldinsp mold mitigation
+## What the policy usually says
+Look for "continuous or repeated seepage or leakage," often followed by a period such as 14 days, or "weeks, months or years." Many policies exclude it. Some make an exception for hidden leaks inside walls, floors or ceilings that you did not know about. **That exception is the first thing to look for.** Read the exclusion to the last comma.
+Also check whether you have an add-on for hidden water damage. People buy them and forget.
+## How insurers decide it was slow
+| They look at | It suggests
+| Several rings in the stain | Wet and dry many times
+| Rot in the wood | Months, not days
+| Mold in layers | Repeated wetting
+| Rust worn deep into screws | Long exposure
+| A water bill that rose in spring | The date it began
+| Old patch or paint over the same place | Someone knew
+Some of these clues are fair. Some have another cause, such as a leak repaired by the previous owner.
+## What you can show
+1. **When you found it,** with the first photo and its time stamp.
+2. **Why it was hidden.** A picture of the closed cabinet, the tile or the wall before it was opened.
+3. **What you did next.** Same-day calls and receipts.
+4. **Water bills,** if they show no change until recently.
+5. **The failed part and a plumber's opinion.** A clean split looks different from a worn-out hole.
+6. **Moisture readings and photos** from the first inspection, before demolition.
+Two leaks can also overlap: a slow one that you did not see and a sudden failure that finished it. Ask the plumber if the part gave way at the end.
+## If the answer is no
+- Ask for the denial in writing, with the policy words.
+- Ask for the adjuster's report and photos.
+- Reply once, with your evidence in order. Do not send ten emotional emails.
+- Ask for a second inspection if something was missed.
+- For large sums, talk to an attorney or a licensed public adjuster. Know the fee first.
+- Contact Arizona's insurance department at [602-364-2499](tel:+16023642499). It can look into a complaint, though it does not act as your lawyer.
+We can supply records of what we measured and saw. We cannot tell an insurer what to pay, and Arizona law keeps contractors and adjusters in separate roles on storm claims.
+## Do not wait to dry
+Even while you disagree, you have a duty to limit the damage. A wall left wet during a two-month argument gives the other side a new one.
+? Should I say how long I think it leaked? :: Say what you know, such as the day you found it. Leave estimates to the plumber, and never guess to sound helpful.
+source: Arizona Department of Insurance and Financial Institutions, A.R.S. 32-1158.02. General information, not legal advice.
+
+=== wet-attic-insulation-roof-leak-scottsdale | storms | ceiling-repair-kitchen-plastic-sheeting | Wet attic insulation: the part of a roof leak nobody follows up on
+title: Wet Attic Insulation in Scottsdale: Dry It or Pull It?
+desc: Wet attic insulation keeps a ceiling damp long after a roof leak is fixed. Which types can dry, which cannot, and how to check a Scottsdale attic safely.
+lead: Wet attic insulation is the forgotten half of a roof leak. The roofer fixes the tile, the drip stops, everyone goes home, and a soggy blanket stays on top of your bedroom ceiling.
+rel: storm drying mold
+## Can it be saved?
+| Type | How it looks | After a leak
+| Fiberglass batts | Pink or yellow blankets | Can dry if lifted out and lightly wet. Flat, heavy pieces go
+| Blown fiberglass | White or pink fluff | Wet section usually removed and topped up
+| Blown cellulose | Gray, like shredded paper | Holds water and packs down. Remove the wet part
+| Spray foam, closed cell | Hard, stuck to the deck | Resists water, but can hide a leak above it
+| Spray foam, open cell | Soft, sponge-like | Can hold water. Needs checking
+| Rigid foam under a flat roof | Boards below the covering | A roofer's core sample tells you
+Flattened insulation does not recover its thickness, so even if it dries, it does its job less well. In July you pay for that every day.
+## A safe look
+1. Go in the morning. A Scottsdale attic can pass 130 degrees on a summer afternoon.
+2. Wear a mask, gloves and long sleeves.
+3. Step only on framing or boards. The drywall between will not hold you.
+4. Bring a flashlight and a stick. Look for dark, sunken areas, then lift gently.
+5. Look up at the wood above. Dark trails point to the entry.
+6. Stop if you see gray, pebble-like loose fill in an older home. Vermiculite can contain asbestos. Leave it alone and have it tested.
+If the attic is only a hatch and a prayer, send a phone up on a selfie stick with the video running.
+## What drying looks like up there
+The wet insulation is bagged and carried out along a covered path. The top of the ceiling and the framing are read. If the board is sound, air is moved through the space and the same points are read daily. Desert heat helps from April on. In January it does not help much, which is why winter leaks stay wet longer.
+## Do not refill too soon
+New insulation goes in after the roof repair has been through a rain and the framing reads dry. Put it back to the depth of the area around it, and keep it clear of vents at the eaves and of recessed lights that are not rated for contact.
+## Ask your roofer one more thing
+"While you were up there, how much of the insulation was wet?" If they do not know, nobody has checked. Photos taken before the repair are also worth having for your insurer.
+? Will the smell go away without removing it? :: It may fade in dry months and return in the first humid week of July. If it comes back, something up there was never dried.
+
+=== office-water-damage-scottsdale-airpark | first | air-movers-carpeted-hallway | Office water damage near the Airpark: a plan that keeps people working
+title: Office Water Damage at Scottsdale Airpark: Stay Open
+desc: Office water damage near Scottsdale Airpark: who to call in a leased building, how to protect servers and files, and how to keep half the office open.
+lead: Office water damage usually happens on a weekend, because that is when nobody is there to hear it. If you run a business near the Scottsdale Airpark, Monday at 8 a.m. is a bad time to work out who has the riser key.
+rel: commercial drying north
+## Before anything else
+Is anyone in danger? Is water near the electrical room, the server closet or a ceiling light? Keep staff out of those areas and let the building engineer cut power.
+## Who does what in a leased suite
+| Item | Often handled by | Check
+| Pipes in walls, roof, common halls | Landlord | Lease, "repairs"
+| Your carpet, built-in rooms, added sinks | You | Lease, "tenant improvements"
+| Furniture, computers, files | You | Your own policy
+| Fire sprinkler system | Landlord | Building rules
+| Lost income | You | Business income cover
+Call the property manager first and ask for one thing: the water off, now. Then call for extraction. Do not wait for the two insurers to meet.
+## The first two hours
+1. Lift power strips and computers off the floor. Unplug at the wall only if the floor there is dry.
+2. Shut down servers properly if there is time. Drape plastic over the racks, but do not seal running machines.
+3. Move paper files off the bottom shelf. Client records, medical and legal files need a list of what was moved and where.
+4. Photograph each room with the suite number in the shot.
+5. Send one message to staff: who comes in, who works from home.
+Medical and dental offices have an extra step, since treatment rooms and sterile supplies must be checked before patients return.
+## Keeping half the office open
+Carpet tile over concrete is good news. Tiles can be lifted in sections, dried or replaced overnight, and put back. Wall-to-wall carpet on pad takes longer.
+We divide the floor with plastic walls and give drying areas their own air. Loud work is done after hours. Expect 60 to 70 decibels near the machines, about as loud as a busy restaurant, so move the sales team to the far end.
+Air movers push dust around. Change the AC filters on the last day, and ask the manager to do the same for the shared system.
+## Paper for your insurer
+Your policy may include income you lose during repairs. It will ask for proof, so start a diary on day one: rooms closed, staff hours lost, jobs moved, extra rent, rental laptops.
+## Write it down for next time
+One page, taped inside the electrical room door: valve locations, manager's after-hours number, alarm code, restoration line, and who may approve $5,000 of emergency work on a Sunday. That last line saves the most time.
+? Can we just run the building's AC colder to dry it? :: It removes a little moisture, but it also cools the wet materials so they dry more slowly. It does not replace dehumidifiers.
+
+=== fire-sprinkler-leak-condo-scottsdale | owners | water-spraying-from-burst-pipe-fitting | A fire sprinkler went off with no fire: condo cleanup and who is on the hook
+title: Fire Sprinkler Leak in a Scottsdale Condo: First Moves
+desc: A fire sprinkler leak can release 20 gallons or more a minute into a Scottsdale condo. How to stop it, why the water is black, and who usually pays.
+lead: A fire sprinkler leak is the fastest water loss most condo owners will ever see. One head can release 20 gallons or more every minute, and there is no small handle under it to turn.
+rel: extraction drying oldtown
+## Stop it
+1. Is there a fire? If yes, or if you are not sure, leave and call 911.
+2. No fire: call 911 or the fire department's non-emergency line anyway. The alarm may already have alerted them, and they can shut the system down.
+3. Call the building manager. The control valve is often in a locked room.
+4. Do not hang anything from the head or try to push the cap back. Wood wedges are a job for trained staff.
+Turning off the system leaves the building unprotected, so the manager normally has to arrange a fire watch until it is back on.
+## Why the water is so dirty
+It has been sitting in steel pipe, sometimes for years. It comes out dark, with rust and oil, and smells bad. Then it falls through ceiling dust and insulation. Tell the crew that it was a sprinkler. It is not treated like fresh tap water, and it stains light carpet and stone quickly, so extraction should start right away.
+## What sets one off without a fire
+| Cause | How to avoid it
+| A hanger or decoration hung from the head | Never use it as a hook
+| Moving a ladder or tall furniture | Point heads out to movers
+| Freezing in an attic or outside wall | Keep heat on. Ask how those lines are protected
+| Heat build-up near a skylight or in an attic | Ask for a head with a higher rating
+| Corrosion in old pipe | Building inspection program
+| Painted or damaged heads | Replace. Never paint them
+It happens here. In December 2022 a two-inch pipe burst at a condo complex near 94th Street and Thunderbird Road. The water ran for about ten minutes, and news reports put the count at 63 flooded units and 83 people out of their homes.
+## Who pays?
+Start with the declaration. The system often belongs to the association, but not always the pieces inside your unit. After that it depends on the cause. A mover who knocked off a head is one story, and an old pipe is another. Report it to the association in writing, call your own insurer and photograph the head before anyone changes it.
+Ask neighbors below and beside you to do the same. At 20 gallons a minute, a ten-minute delay means 200 gallons, and it does not stay on your floor.
+## Drying several units together
+One building, one plan. If each owner hires someone different, damp air moves between units and nobody's numbers settle. The association can often coordinate, with a separate file for every unit.
+? Do all the heads go off at once? :: Not in the usual home and condo system. Each head opens by itself from heat or damage. Movies are wrong about that.
+source: Flow rate is a typical figure for one head and varies by system. The December 2022 case is from local news reports.
+
+=== laminate-vinyl-plank-water-damage-scottsdale | surfaces | air-movers-drying-bare-subfloor | Laminate or vinyl plank got wet? "Waterproof" has a catch
+title: Laminate or Vinyl Plank Water Damage: What to Do
+desc: Laminate and vinyl plank react to water in opposite ways. Which can be saved, why waterproof floors hide leaks, and how to lift planks safely.
+lead: Laminate and vinyl plank look alike in the store and behave like opposites in a flood. Laminate is the floor that swells. Vinyl is the floor that hides the evidence.
+rel: removal drying rebuild
+## Which one do you have?
+Find a cut edge, at a doorway strip or under the refrigerator.
+| Edge looks like | It is
+| Brown pressed fiber, like cardboard | Laminate
+| Solid gray, beige or black plastic, or stone-like | Vinyl plank (often sold as LVP, SPC or WPC)
+| Thin sheet of real wood on plywood | Engineered wood, not covered here
+No loose edge? Look at spare boxes in the garage. The brand and the batch number are worth photographing too.
+## Laminate: the edges tell you
+Raised seams, a rough feel when you slide your hand across, and corners that chip. Once the core has swollen it will not go flat again. A few planks near a sink may be swapped if you have spares. A wet hallway normally means new flooring, since it is one floating sheet that carries water under the parts that look fine.
+## Vinyl: the catch in "waterproof"
+The plank is waterproof. The floor is not. Water gets through the clicked seams or around the edges and then it is stuck between plastic and concrete with nowhere to go. The top looks perfect. **A week later it smells.**
+Test: press hard near a seam and see if water or a dark line comes up. Tap for a hollow, wet sound. Then lift one plank by the wall.
+Vinyl also traps moisture that rises from a slab. In that case the leak may be old, or not a leak at all, so get the slab read before you put anything down.
+## Lifting planks so they can go back
+1. Remove baseboard or quarter-round on the side nearest the wet area.
+2. Take a photo, then number each plank with tape, row by row.
+3. Work from the wall toward the room. Lift at an angle to release the click edge. Do not pry from the middle.
+4. Stack them flat with paper between them.
+5. Throw away the foam underlay if it is wet.
+Glued-down vinyl is another matter. It rarely comes up whole.
+After storm or sewage water, do not reuse either type. Building science guidance for flooded homes is to remove both.
+## Before you reinstall
+The slab should match a dry area on the meter, and it can take one to several weeks. Clean the back of each plank with mild soap and dry it fully. If you are buying new floors anyway, ask about the slab moisture limit in the maker's instructions. Ignoring that number is the easiest way to lose the warranty.
+? Can I just run fans on top? :: On vinyl, it does almost nothing. The moisture is under a plastic sheet. On laminate, it dries the face while the core keeps swelling.
+source: Pacific Northwest National Laboratory (flood drying guidance).
+
+=== monsoon-prep-timeline-start-in-january-scottsdale | storms | desert-lake-neighborhood-from-air | Monsoon prep starts in January: a six-month plan for Scottsdale homes
+title: Monsoon Prep for Scottsdale Homes: Start in January
+desc: Monsoon prep in Scottsdale works best as a six-month plan. What to do each month from January to June, so nothing is left for the week the sky turns brown.
+lead: Monsoon prep usually starts with the first dust wall and ends in a line for sandbags. The season runs from June 15 to September 30. Roofers, tree crews and insurers all need lead time, so the calm months are when the useful work gets done.
+rel: storm flood dehu
+## The six-month plan
+| Month | Job | Why now
+| January | Ask for flood insurance quotes. Photograph the house | New policies usually take 30 days
+| February | Have the roof looked at, including underlayment and flat areas | Before spring booking rush
+| March | Trim trees and palms away from the roof. Clear dead limbs | Mild weather for the tree and the crew
+| April | AC service with drain cleared. Test the float switch | Before the first 100-degree day
+| May | Clean scuppers, patio drains and window tracks. Check door seals | Last calm weeks
+| June, first half | Fill sandbags, tie down patio furniture, review contacts | Season opens June 15
+Miss a month? Do two in the next. Order matters less than finishing by June.
+## Your lot in the rain
+On a wet winter day, put on a jacket and watch. Where does water come from, where does it stand, and where does it leave? Take a video. Ten minutes of real rain beats any drawing. Look for:
+- low points against the house
+- a side gate that acts like a funnel
+- a neighbor's downspout aimed at your wall
+- a wash or channel blocked with brush. On private land, the city says keeping it clear is generally up to the owner or the association
+Small fixes such as a shallow swale, a longer downspout or a lower patio edge are easy in February and impossible at 6 p.m. on a stormy Tuesday in July.
+## Sandbags, sensibly
+The city has handed out free sand and bags at 7601 E. McKellips Road and 8417 E. Union Hills Drive. Call [480-312-3111](tel:+14803123111) in June to confirm. Fill bags halfway, fold the top under and stack them like bricks, with plastic sheeting under and behind. They slow shallow water. They will not hold back a wash.
+## The night kit
+A bin by the garage door: flashlight, gloves, rubber boots, towels, plastic sheeting, tape, a wet/dry vacuum, a meter key and a printed list of numbers. Write the main shut-off location on the lid.
+## If you leave for the summer
+Give the plan to the person who will look after the home, with permission to spend a set amount. A blocked scupper cleared in July is a $100 visit. Found in October, it is a ceiling.
+? Is rain in winter a good test for monsoon season? :: Partly. It tests drainage and flat roofs well. It does not test the house against 50-mile-an-hour wind from one side.
+source: City of Scottsdale (sandbag sites, drainage responsibility), National Weather Service (season dates).
+
+=== stay-home-during-water-damage-drying | drying | air-movers-drying-hallway-floor | Living with drying machines: noise, heat, pets and sleep
+title: Living at Home During Water Damage Drying: Tips
+desc: Living at home during water damage drying means noise, warm rooms and closed doors. How to sleep, work, protect pets and decide if a hotel makes sense.
+lead: Living at home during water damage drying is possible for most families, if they know what is coming. Picture a few box fans, a loud refrigerator and a sauna, all in your hallway, for three to five days.
+rel: drying dehu contents
+## What it is really like
+- **Noise:** steady, like a vacuum in the next room. It does not stop at night.
+- **Heat:** dehumidifiers warm the air. The room may be 10 degrees warmer or more.
+- **Dry air:** lips, eyes and houseplants notice.
+- **Cords and hoses:** across doorways, taped down.
+- **Visitors:** someone comes each day to read the walls. Ask for a set time.
+- **Smell:** damp carpet for a day or two. It should fade, not grow.
+## The rules that matter
+1. **Do not switch machines off.** One night off can cost a day.
+2. **Do not open windows** unless the crew says so.
+3. **Keep doors as you were asked.** Open and closed are both part of the plan.
+4. **Do not move the machines,** not even a little to reach the closet. Take what you need out first.
+5. Call if a breaker trips. Too many machines on one circuit is common, and easy to solve.
+## Sleep
+Set up as far from the machines as you can, with two closed doors in between. Earplugs help, and so does a small fan by the bed, because one sound covers another. Babies may do better at a grandparent's for two nights.
+## Pets
+Cats hide behind warm equipment and dogs chew hoses. Close them off with water and a bed, or board them on the first day, when doors are open and people come and go. Fish tanks near the work area need a cover and a check on the temperature. Birds are sensitive to dust and fumes, so move them out.
+## Working from home
+Ask for the noisy part, such as removing board, to happen in one block of hours. Take calls in the car if you must. In Scottsdale's winter, the patio makes a fine office.
+## Stay or go?
+| Your situation | Suggest
+| One room, second bathroom, healthy adults | Stay
+| Only bathroom or kitchen out of use | Go for a night or two
+| Sewage or a large mold job | Go
+| Asthma, a newborn or someone recovering from illness | Go
+| Summer and the AC must be off | Go
+Ask your insurer whether "loss of use" applies before you book. Many policies pay extra living costs only if the home is not fit to live in.
+## Power
+Machines use more electricity, though often less than people fear. An air mover that draws 3 amps uses about 8 kilowatt-hours a day. Take a photo of your meter at the start and the end if you plan to ask your insurer about it.
+? Can I leave the house while they run? :: Yes, for work and errands. Check that cords are clear and that nothing has fallen in front of a machine. If you go away overnight, tell the crew.
+source: Jon-Don (air mover power use).
+
+=== remodeling-scottsdale-home-hidden-leaks | hiring | room-with-lower-drywall-cut-away | Remodeling? Use the open walls to end your next leak early
+title: Remodeling in Scottsdale? Check Open Walls for Leaks
+desc: Remodeling a Scottsdale home opens walls that hide old leaks. What to look for on demo day, what to change while it is open, and photos to take first.
+lead: Remodeling a Scottsdale home is the only time you get to see inside your walls without an emergency. Spend one hour on demo day looking for old water, and you may skip a leak that was planning to visit in five years.
+rel: rebuild moldinsp mccormick
+## Demo day: read the wall before it is cleaned up
+| You see | It means
+| Dark lines on the studs near the floor | Old wetting. Measure to see if it is over
+| Rusty nail heads in one area only | Moisture there for a long time
+| White or green crust on copper | Pinhole or weeping joint
+| Insulation with brown edges | Air or water has moved through
+| Black felt or paper torn behind tile | Shower wall was leaking
+| A patch in the old drywall | Someone was here before. Ask why
+Tell your contractor that you want to be called before anything is covered. Put it in the contract as a "pre-close walk."
+## Change these while it is open
+1. **Shut-off valves.** New quarter-turn valves on every fixture you touch.
+2. **Old pipe.** Galvanized steel or polybutylene in an open wall should not be buried again.
+3. **The shower valve.** Fit an access panel on the closet side.
+4. **A real pan under an upstairs washer,** with a drain.
+5. **A recessed box** for the refrigerator line, so the tube is not crushed.
+6. **Leak sensors** wired in, since the wall is open.
+None of this shows in the listing photos. All of it shows in the next ten years.
+## Layers on the floor
+In homes from the 1970s, like many in [McCormick Ranch](mccormick), a third floor may be going on top of two others. Every layer is a hiding place for water. Taking it down to the slab costs more today, but then a leak will show itself where it happens instead of two rooms away.
+Have the slab read before the new floor goes in. Ask for the number in writing, next to the limit in the flooring instructions.
+## Test old material first
+Texture, floor tile, adhesive and joint compound from before the 1980s can contain asbestos. Test before demo day, not on it. A stopped job costs more than a lab fee.
+## If demo day finds a wet wall
+Do not let the schedule push you. Two or three days of [drying](drying) now is nothing next to opening finished tile later. We can dry around a remodel and give your contractor readings, so they know when it is safe to close. Photograph the damage for your insurer before it goes into the dumpster, in case it can be claimed.
+## The photo you will use for 20 years
+Before new drywall goes up, take straight-on pictures of every open wall with a tape measure in the frame. Store them by room name. The next person who has to find a pipe, or hang a TV, will not have to guess.
+? Does a remodel need a permit in Scottsdale? :: Surfaces such as drywall, cabinets and flooring generally do not. Moving pipes, wires or walls can. See our post on [repair permits](blog:scottsdale-permit-water-damage-repair).
+source: City of Scottsdale (home improvement page).
+
+=== electrical-safety-after-water-leak | first | water-pouring-through-living-room-ceiling | Wet outlets, panels and appliances: what is safe after a leak
+title: Electrical Safety After a Water Leak: What Is Safe?
+desc: Electrical safety after a water leak: when to cut the power, which wet items must be replaced, which can be checked, and who should turn it back on.
+lead: Electrical safety after a water leak comes before mopping, photos and phone calls. Water does not have to be deep to be dangerous. It only has to connect you to something live.
+rel: mitigation extraction commercial
+## Before you step in
+Look from the doorway. Are there cords on the floor, a power strip, a floor outlet, a low wall outlet with water near it? Is water dripping through a light? If yes, stay out until the power to that area is off.
+**Can you reach the panel with dry feet, on a dry floor, without passing through water?** Then switch off the breakers for the wet rooms, or the main if you are unsure which ones. If not, call the power company or 911. Most Scottsdale homes are served by APS or SRP. The emergency number is on your bill, so save it in your phone now.
+## The panel on the outside wall
+Many homes here have the main panel outside, on a stucco wall that catches rain. If water has run into the panel, or you hear buzzing or smell something burning, do not open it. Stand back and call.
+## What can be saved?
+| Item that got wet | Usual advice
+| Breakers, fuses, GFCI outlets | Replace
+| Regular outlets and switches that were under water | Replace
+| Light fixture that water ran through | Have an electrician check, often replace
+| Power strips and extension cords | Throw out
+| Lamps and small appliances | Throw out unless cheap to check
+| Refrigerator, washer, dishwasher | Ask the maker or a technician. Motors and boards sit low
+| Wiring inside a wall, clean water, brief | Electrician decides
+| Wiring touched by flood water | Often replaced
+"It works again" is not a test. Corrosion starts inside and shows up later as heat.
+## Rules for the days after
+1. Do not run fans or a vacuum from an outlet in the wet room.
+2. Use a GFCI-protected outlet for any machine in a damp space.
+3. Keep plug connections off the floor.
+4. Do not stand in a wet area while you touch a metal appliance.
+5. Do not use a generator indoors, in the garage or near a window. The exhaust can kill.
+Professional equipment draws a lot of power. We spread it over several circuits and check the load, so that breakers do not trip at 3 a.m.
+## Special cases in Scottsdale homes
+**Solar panels** keep making power in daylight even when the main is off. Tell anyone who works on the roof or panel. **Pool equipment** after a storm: leave it off until someone has checked it, and stay out of the water. **EV chargers** in a wet garage: switch off at the breaker and do not unplug with wet hands.
+## Who turns it back on
+A licensed electrician, after the wet parts have been checked or replaced. For large repairs, ask the city whether an inspection is needed. Do not flip the breaker "just to see."
+? My phone or laptop got wet. Rice? :: Skip the rice. Turn it off, dry the outside and leave it in moving air for a day or two before you try to charge it. If a battery swells or gets hot, put it outside on concrete and keep away.
+source: General guidance from the Centers for Disease Control and Prevention and the Environmental Protection Agency on flood cleanup safety.
+
+=== manufactured-home-floor-leak-scottsdale-85257 | surfaces | flashlight-on-pipe-under-ceiling-joists | Soft floor in a manufactured home: look in the belly
+title: Manufactured Home Floor Leak? Check Under It First
+desc: A manufactured home floor leak collects in the insulation below. How to check the belly wrap, dry both sides and save the floor in south Scottsdale homes.
+lead: A manufactured home floor leak plays by its own rules. There is no slab to catch the water. It falls into the insulation under the floor and hangs there in a plastic bag, wetting the boards from below.
+rel: drying removal south
+## More than 1,400 homes nearby
+South Scottsdale's 85257 has more than 1,400 manufactured homes by City-Data counts. Many are cared for beautifully. Yet repair advice online is mostly written for houses on slabs, and some of it does harm here.
+## How the floor is built
+From the top: flooring, a wood-based floor deck, joists, pipes, insulation, then a black sheet called the belly wrap that holds it all up. A supply line leak drips into the insulation. The wrap keeps it there.
+## Signs, from above and below
+| Above | Below
+| Soft or bouncy spot near a bath, sink or water heater | A bulge in the belly wrap
+| Vinyl that bubbles or stains | Insulation hanging out
+| Door that starts to stick | Dripping when it has not rained
+| Musty smell in a cabinet | Tears made by animals or old repairs
+Look from the access door in the skirting with a flashlight. You do not need to crawl in to see a bulge.
+## Do not just cut the bulge
+It may hold many gallons. Switch off the water and the power to that end of the home first. A small slit at the low point, with a bin under it and nobody beneath, lets it drain slowly. If you are not comfortable with that, wait for help. Never crawl under a home that has shifted on its supports.
+## Save the floor
+**Plywood** can often be dried if air reaches both sides. **Particleboard**, found in many older homes, swells and turns to crumbs, and has to be cut back to solid material on a joist.
+Order of work:
+1. Repair the pipe.
+2. Remove wet insulation and the damaged part of the wrap.
+3. Dry the deck and joists from below and above, with readings.
+4. Replace bad deck sections.
+5. New insulation, then patch the wrap so animals and damp stay out.
+Skipping step five is the usual reason for a second visit. Exposed pipes also freeze faster on a cold January night.
+## Weigh it before you spend
+Ask for two numbers: the repair for the wet area, and the state of the rest of the plumbing. If several fittings are the same age and type, replacing the run while the belly is open can make sense.
+## Insurance and park rules
+Policies for manufactured homes are different from standard home policies. Ask about the belly, skirting, steps and additions. If you own the home and rent the land, the park may be responsible for lines up to a certain point. Get that in writing.
+? Can I lay plywood over the soft spot? :: It hides the problem and adds weight. The wood below keeps rotting, and the edge becomes a trip hazard.
+source: City-Data (home counts for 85257).
+
+=== white-powder-on-walls-floor-efflorescence-scottsdale | surfaces | rusty-water-stain-ceiling-corner | White powder on your wall or floor: salt, mold or something else?
+title: White Powder on Walls or Floor? Salt vs Mold Test
+desc: White powder on a wall or floor is often mineral salt left by moving moisture. A 30-second test to tell it from mold, and what it says about your leak.
+lead: White powder on a wall, slab or tile joint makes people think of mold first. In Scottsdale it is more often salt: minerals that water carried to the surface and left behind when it dried.
+rel: moldinsp drying residential
+## The 30-second test
+Scrape a little onto a dark plate and add a few drops of water.
+- **It dissolves:** mineral salt, called efflorescence.
+- **It floats, smears or clumps:** could be mold, or old paint.
+- **It fizzes with a drop of vinegar** (test it on the plate, not on stone): lime or hard water scale.
+Then look closely. Salt looks like sugar or frost, and feels gritty. Mold looks fuzzy or like fine dust, and usually smells earthy. Mold can grow on wood, paper, paint and leather. Salt appears only where there is masonry, stucco, concrete, tile or stone.
+## Why it matters even when it is harmless
+Salt is a receipt. It proves that water passed through that spot. It does not say when, or whether it is still happening. **Brush it off, write the date on tape beside it, and wait two weeks.** If it comes back, moisture is still moving.
+## Where it is tells you why
+| Location | Common source
+| Bottom foot of a stucco wall | Sprinklers, soil too high, runoff
+| Block garden wall | Planter or irrigation on the other side. Usually cosmetic
+| Garage slab, middle | Moisture rising through concrete
+| Garage slab, along the house wall | Water heater, softener or a wall leak
+| Tile grout, one line or patch | Slab leak or a wet mortar bed
+| Shower floor or curb | Worn pan, water sitting below
+| Around a pool | Splash-out, or a leak under the deck
+| Fireplace or chimney | Rain entering from the top
+A widespread, faint film on an old slab is usually nothing. A thick crust in one place is worth following.
+## Cleaning it
+1. Dry brush first. Water dissolves the salt and pushes it back in.
+2. Vacuum up the dust.
+3. For stubborn spots on concrete, a masonry cleaner used as the label says.
+4. Never use acid or vinegar on travertine, marble or limestone.
+Do not paint or seal over it. Salt growing behind paint pushes it off in flakes, and a sealer traps moisture inside the wall.
+## When to have it read
+Have it checked if the powder returns, if there is a baseboard nearby that has swollen, or if you are about to lay a new floor. A meter tells you in a few minutes whether the slab or wall is wet now. New wood on a damp slab is an expensive way to find out.
+? Is it dangerous to breathe? :: Mineral salt is a nuisance dust, not a germ. Wear a mask when you brush it, since old concrete dust and paint are not good for you.
+? I see pink or black slime in the shower, not powder. Is that the same? :: No. That is bacteria or mildew living on soap. Scrub it. If it comes back only at one joint, water is standing behind that joint.
+
+=== repairs-after-drying-timeline-scottsdale | hiring | ceiling-repair-kitchen-plastic-sheeting | The machines are gone. What happens next, week by week
+title: Water Damage Repairs After Drying: Week-by-Week Guide
+desc: Water damage repairs after drying take from days to months. A week-by-week order of trades for Scottsdale homes, and the decisions that hold jobs up.
+lead: Water damage repairs begin when the noise stops, and that is when many families feel stuck. The emergency is over, the wall is open and nobody is calling. This is the usual order, and what tends to slow it down.
+rel: rebuild residential commercial
+## Week 0: do not skip the handover
+Before the drying crew leaves, get the final readings, photos of open walls and a list of what was removed, with sizes. The rebuild price will be based on that list. If something is missing, it becomes a "surprise" in week three.
+Look at the open wall yourself. Is the pipe repair finished? Is there anything else you want in there?
+## Week 1: scope and price
+Get a written rebuild scope, separate from the drying bill. If insurance is paying, compare it with the adjuster's estimate room by room. Differences are normal, and it is easier to settle them before work begins. In Arizona, a contract over $1,000 must state price, work, dates, any deposit and the license number.
+**Order long-lead items today:** cabinets, counters, special tile, doors.
+## Weeks 2 to 4: the walls
+| Step | Typical time | Waits for
+| Plumbing and electrical fixes | 1 to 3 days | Inspection, if a permit applies
+| Insulation | 1 day | Wall inspected and dry
+| Drywall hung and taped | 2 to 4 days | Drying of each coat
+| Texture | 1 to 2 days | A sample you approve
+| Primer and paint | 2 to 3 days | Dry texture
+Ask for a texture sample on a scrap board. Scottsdale homes have many textures, from smooth to heavy hand-troweled, and a patch that is close but not right is what you will see every evening when the light comes in low.
+## Weeks 4 to 8: floors and fittings
+Floors go in after dusty work and before final trim. Wood should sit in the house for several days first, because our air is so dry. Then baseboards, doors, cabinets, counters and plumbing fixtures.
+Counters are the classic delay. They are measured after the cabinets are in, and may take a week or two after that.
+## What slows jobs down
+- Waiting to choose materials
+- Approval from an association or lender
+- A second leak, found when water is turned back on
+- One trade that does not show up, with five behind it
+- Changes made in the hallway and never written down
+## Keep control with one page
+A list on the refrigerator: what is next, who does it, what they are waiting for. Update it every Friday. Pay in stages for finished work, not by date, and hold a fair amount back until the last touch-ups are done.
+## The last day
+Turn on every tap. Run the shower. Look at the new wall in the evening with a flashlight held flat against it. Then file the photos, readings and receipts together. The job is finished when the paperwork is.
+? Can I live there during repairs? :: Often, if you have a kitchen and one bathroom. Ask for dust barriers and for texture and paint to be done room by room.
+source: A.R.S. 32-1158.
+
+=== scottsdale-home-water-damage-prevention-calendar | first | tankless-water-heater-copper-pipes | A 12-month water damage prevention calendar for Scottsdale homes
+title: Water Damage Prevention Calendar for Scottsdale Homes
+desc: Water damage prevention for Scottsdale homes, month by month: one small job each month, timed for freezes, heat, monsoon storms and the summer exodus.
+lead: Water damage prevention fails when it is a list of 40 things. So here is one job a month, chosen for Scottsdale's calendar. Most take less than half an hour, and you can start with whichever month you are in.
+rel: residential mitigation storm
+## The calendar
+| Month | One job | Time
+| January | Find and turn both main shut-offs. Tag them | 20 min
+| February | Look at ceilings and closets after a rain. Mark old stains with a date | 15 min
+| March | Date your washer, sink and toilet hoses. Replace the old ones | 30 min
+| April | AC service. Watch the technician clear the drain | 10 min of your time
+| May | Clear scuppers, patio drains and window tracks | 30 min
+| June | Do the summer lock-up, or the storm kit if you stay | 30 min
+| July | Check the AC pan and the backup drain outlet | 5 min
+| August | Walk the house in or after a storm. Look low and look up | 15 min
+| September | Read your policy: deductible, seepage, backup, vacancy | 30 min
+| October | Open up guest rooms and the casita. Run every tap | 25 min
+| November | Meter test: everything off for 30 minutes | 35 min
+| December | Wrap outdoor pipes. Check the water heater's age | 20 min
+## If you only live here in winter
+You will miss half of these, so give May through September to someone else in writing. A trusted neighbor, a home-watch service or your cleaner can do them with this page and a phone camera. Before you leave: close the main if your other systems allow, clear the AC drain, leave the AC on, and set up a leak alert that reaches a person.
+## If you rent
+Do January, March (look, do not replace), July and November. Report what you find in writing. Your landlord should be glad that you did.
+## If your home is from before 1980
+Add two jobs a year: a camera down the main drain, and a slow walk along every baseboard with your hand. Old pipes give small hints for a long time.
+## Why one job works
+Most household water losses are not caused by a big failure. They come from a small part that everyone meant to look at. A $15 hose, a scupper full of leaves, a valve that would not turn. Each one is a five-minute job on a quiet day, and a five-figure one on a bad night.
+Put twelve reminders in your phone now. Name them by the job, not "house stuff," and set them for a Saturday morning.
+## And when something still leaks
+It will, one day. Stop the water, stay safe, take photos, call. Our post on [what to do first](blog:what-to-do-first-water-damage-scottsdale) has it minute by minute. Print it and tape it inside the same cabinet door as this calendar.
+? Which single job matters most? :: Knowing your main shut-off, and being able to turn it. Every other mistake gets smaller if the water stops in the first minute.
+source: City of Scottsdale (meter test, shut-off location, freeze guidance), National Weather Service (monsoon season dates).
