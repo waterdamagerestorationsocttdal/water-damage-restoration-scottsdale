@@ -32,7 +32,7 @@ SIZES = {'about': (640, 800), 'process': (640, 760), 'case-1': (720, 640), 'case
 HERO_PHOTO = '/assets/img/technician-extracting-water-kitchen-floor'
 HERO_ALT = 'Technician extracting water from a wet kitchen and living room floor beside an air mover'
 # Blog schedule: from BLOG_START, PER_DAY posts come out each day, in the order of the files in _build/blog.
-BLOG_START = datetime.date(2026, 12, 27)
+BLOG_START = datetime.date(2026, 12, 26)
 PER_DAY = 3
 # The day in Scottsdale. BLOG_DATE=2027-01-10 shows the site as it will be on that day.
 TODAY = datetime.date.fromisoformat(os.environ.get('BLOG_DATE') or datetime.datetime.now(zoneinfo.ZoneInfo('America/Phoenix')).date().isoformat())
