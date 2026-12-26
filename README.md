@@ -25,7 +25,7 @@ The FAQ answers appear in both the page and the JSON-LD block in `<head>`. Chang
 
 Colors, spacing, corner sizes and fonts are variables at the top of `assets/css/style.css`. `--accent` is the button color. Scroll effects are in `assets/js/main.js`. They are switched off for visitors who ask for reduced motion, and without JavaScript everything is simply visible. After changing the CSS or JS, raise the `?v=` number in `index.html` and run the build.
 
-The before and after slider in the process section uses `assets/img/water-damage-before-scottsdale.webp` and `water-damage-after-scottsdale.webp`, supplied by Haris. Both are cropped to the same frame so the room lines up. They are not confirmed as photos of a real job, so do not caption them as one.
+The before and after slider in the process section uses `assets/img/living-room-with-muddy-water.webp` and `living-room-clean-and-dry.webp`, supplied by Haris. Both are cropped to the same frame so the room lines up. They are not confirmed as photos of a real job, so do not caption them as one.
 
 ## Service pages
 
@@ -43,18 +43,22 @@ In the text files, `[label](mold)` links to another service by its key, `> mold`
 
 ### Adding real photos
 
-Every service page has six photo spots, in the same places as the reference design. Until a photo exists the spot shows an illustration. Save the photo as WebP, under 90 KB, with this name, then run the build:
+Every service page has six photo spots, in the same places as the reference design. Name each photo after what it shows, in plain words, not after the page or its keyword: `technician-measuring-stained-wall-moisture.webp`. Save it as WebP, under 90 KB, in `assets/img/services/`. Then put its name, without `.webp`, at the end of the matching line in the page text and run the build:
 
-`assets/img/services/<page-folder>-<spot>.webp`
+`img: <illustration> :: <alt text> :: <photo name>`
 
-| Spot | Shape | Size |
-| --- | --- | --- |
-| `hero` | Wide | 1400 x 780 |
-| `about` | Portrait | 640 x 800 |
-| `process` | Portrait | 640 x 760 |
-| `case-1`, `case-2`, `case-3` | Landscape | 720 x 640 |
+Until that file exists the spot shows the illustration. The same photo can be used on several pages, so do not save copies.
 
-Example: `assets/img/services/mold-remediation-scottsdale-about.webp`. Update the alt text in the matching `img:` line so it describes the photo. A hero photo needs a `heroalt:` line near the top of its page text, and can have a 900 px wide copy named `<page-folder>-hero-900.webp` for phones. If the service has a card in the homepage services section, use that 900 px copy on the card too.
+| Spot | Shape | Size | Name ends in |
+| --- | --- | --- | --- |
+| Hero | Wide | 1400 x 780 | `-wide` |
+| `about` | Portrait | 640 x 800 | `-tall` |
+| `process` | Portrait | 640 x 760 | `-portrait` |
+| `cases` (three) | Landscape | 720 x 640 | nothing |
+
+A hero photo goes in a `heroimg: <alt text> :: <photo name>` line near the top of the page text, and can have a 900 px wide copy named `<photo name>-900.webp` for phones. If the service has a card in the homepage services section, use that 900 px copy on the card too.
+
+Alt text says what is happening in the photo, in one natural phrase. Do not start it with a keyword, and do not name Scottsdale unless the photo is confirmed to be from there.
 
 The "Common situations" rows describe typical jobs. They are not past customers. Replace them with real projects when there are some.
 
@@ -62,7 +66,7 @@ The "Common situations" rows describe typical jobs. They are not past customers.
 
 Text for the 15 area pages lives in `_build/areas/*.txt`, and the questions on `/areas-we-serve/` in `_build/areas/hub.txt`. The build writes them with the service pages. The map and Scottsdale ZIP codes on `/areas-we-serve/` come from the homepage.
 
-`photos:` lists the six photos in page order (hero, about, process, three situations). They are service photos, named `<service key>/<spot>`, so the alt text comes from that service. `related:` lists nearby areas by key. `place:` overrides the place name in the main heading. The `offer` section is optional.
+`photos:` lists the six photos in page order (hero, about, process, three situations). They are service photos, named `<service key>/<spot>`, so the file and alt text come from that service. `related:` lists nearby areas by key. `place:` overrides the place name in the main heading. The `offer` section is optional.
 
 Keep every area page different: local buildings, water supply, flood history and contacts. City figures and project dates in these pages were checked in December 2026 and need a yearly look.
 

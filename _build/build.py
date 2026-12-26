@@ -27,8 +27,8 @@ PHONE = '<a class="btn" data-phone="Call {}"></a>'
 SCHEMA_PHONE = f'+1-{DIGITS[:3]}-{DIGITS[3:6]}-{DIGITS[6:]}'
 PHONE_LG = PHONE.replace('"btn"', '"btn btn-lg"')
 SIZES = {'about': (640, 800), 'process': (640, 760), 'case-1': (720, 640), 'case-2': (720, 640), 'case-3': (720, 640), 'hero': (1600, 900)}
-HERO_PHOTO = '/assets/img/hero-water-damage-restoration-scottsdale-full'
-HERO_ALT = 'Water damage restoration in a kitchen and living room: a technician extracts water from a wet wood floor beside an air mover'
+HERO_PHOTO = '/assets/img/technician-extracting-water-kitchen-floor'
+HERO_ALT = 'Technician extracting water from a wet kitchen and living room floor beside an air mover'
 GROUPS = [
     ('Water that needs to go now', 'Start here if there is standing water, a fresh leak or a soaked room.', 'extraction removal mitigation'),
     ('Drying the building', 'For walls, wood and slab that are still wet after the puddle is gone.', 'drying dehu'),
@@ -102,9 +102,9 @@ def parse(path):
                 k, _, v = line.partition(':')
                 page[k] = v.strip()
             elif line.startswith('img: '):
-                spec, _, alt = line[5:].partition(' :: ')
+                spec, alt, photo = [x.strip() for x in line[5:].split(' :: ')]
                 slot = f"case-{len(page[sec]['items'])}" if sec == 'cases' else sec
-                page['imgs'][slot] = (spec, alt)
+                page['imgs'][slot] = (spec, alt, photo)
             elif line.startswith('checks: '):
                 page['checks'] = [x.strip() for x in line[8:].split('|')]
             elif sec == 'about':
@@ -273,10 +273,10 @@ def plain(text):
 
 
 def image(page, slot, cls='', lazy=True):
-    """A real photo named <slug>-<slot>.webp replaces the illustration when it exists."""
+    """The photo named in the `img:` line. Until that file exists, the spot shows an illustration."""
     w, h = SIZES[slot]
-    spec, alt = page['imgs'][slot]
-    base = f"assets/img/services/{page['slug']}-{slot}"
+    spec, alt, photo = page['imgs'][slot]
+    base = f'assets/img/services/{photo}'
     if (ROOT / f'{base}.webp').exists():
         src = f'/{base}.webp'
     else:
@@ -289,13 +289,14 @@ def image(page, slot, cls='', lazy=True):
 
 
 def hero_image(page):
-    base = f"/assets/img/services/{page['slug']}-hero"
-    if (ROOT / f'{base[1:]}.webp').exists():
+    if 'heroimg' in page:
+        alt, photo = [x.strip() for x in page['heroimg'].split(' :: ')]
+        base = f'/assets/img/services/{photo}'
         small = f' srcset="{base}-900.webp 900w, {base}.webp 1400w" sizes="100vw"' if (ROOT / f'{base[1:]}-900.webp').exists() else ''
-        return f'<img class="hero-art own" src="{base}.webp"{small} width="1400" height="781" alt="{html.escape(page["heroalt"])}" fetchpriority="high">'
+        return f'<img class="hero-art own" src="{base}.webp"{small} width="1400" height="781" alt="{html.escape(alt)}" fetchpriority="high">'
     if page['hero'] == 'photo':
         return f'<img class="hero-art whole" src="{HERO_PHOTO}-1553.webp" srcset="{HERO_PHOTO}-900.webp 900w, {HERO_PHOTO}-1553.webp 1553w" sizes="100vw" width="1553" height="1013" alt="{HERO_ALT}" fetchpriority="high">'
-    page['imgs']['hero'] = tuple(page['hero'].split(' :: ')) if ' :: ' in page['hero'] else ('plain tile', page['name'])
+    page['imgs']['hero'] = tuple(x.strip() for x in page['hero'].split(' :: '))
     return image(page, 'hero', ' class="hero-art"', lazy=False)
 
 
@@ -314,7 +315,7 @@ def shell():
 
 homepage()
 HEAD_LINKS, TOP, END = shell()
-PROVIDER = {'@type': 'LocalBusiness', '@id': f'{SITE}/#business', 'name': BRAND, 'url': f'{SITE}/', **({'telephone': SCHEMA_PHONE} if NUMBER else {}), 'image': f'{SITE}/assets/img/og-water-damage-restoration-scottsdale.jpg',
+PROVIDER = {'@type': 'LocalBusiness', '@id': f'{SITE}/#business', 'name': BRAND, 'url': f'{SITE}/', **({'telephone': SCHEMA_PHONE} if NUMBER else {}), 'image': f'{SITE}/assets/img/desert-homes-in-rain-social-card.jpg',
             'address': {'@type': 'PostalAddress', 'addressLocality': 'Scottsdale', 'addressRegion': 'AZ', 'addressCountry': 'US'},
             'openingHoursSpecification': {'@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], 'opens': '00:00', 'closes': '23:59'}}
 
@@ -354,7 +355,7 @@ def form(selected, band):
 def document(path, title, desc, graph, main):
     if len(title) > 60 or len(desc) > 155:
         raise SystemExit(f'/{path}/: title is {len(title)} of 60 characters, description {len(desc)} of 155')
-    img = f'{SITE}/assets/img/og-water-damage-restoration-scottsdale.jpg'
+    img = f'{SITE}/assets/img/desert-homes-in-rain-social-card.jpg'
     data = json.dumps({'@context': 'https://schema.org', '@graph': graph}, indent=1, ensure_ascii=False).replace('</', '<\\/')
     q = html.escape
     (ROOT / path).mkdir(exist_ok=True)
@@ -442,7 +443,7 @@ def service_page(p):
         x, _, to = x.rpartition(' > ')
         probs += f'<li><h3>{esc(t)}</h3><p>{rich(x)}</p>' + (f'<a href="{url(to)}">{esc(BY_KEY[to]["name"])}</a>' if to in LIVE else '') + '</li>'
     proofs = ''.join(f'<li><h3>{esc(t)}</h3><p>{rich(x)}</p></li>' for t, x in proof['items'])
-    qa = ''.join(f'<details{" open" if i == 0 else ""}><summary>{esc(q)}</summary><p>{rich(x)}</p></details>' for i, (q, x) in enumerate(faq['items']))
+    qa = ''.join(f'<details{" open" if i == 0 else ""}><summary><h3>{esc(q)}</h3></summary><p>{rich(x)}</p></details>' for i, (q, x) in enumerate(faq['items']))
     get = pro['items'][0]
     main = f'''{hero(hero_image(p), f'<li><a href="/">Home</a></li><li><a href="{HUB}">Services</a></li><li aria-current="page">{esc(name)}</li>', p['eyebrow'], f'{name} in Scottsdale, AZ', p['lead'])}
 
@@ -594,7 +595,7 @@ def area_cards(keys):
 
 
 def faq_html(items):
-    return ''.join(f'<details{" open" if i == 0 else ""}><summary>{esc(q)}</summary><p>{rich(x)}</p></details>' for i, (q, x) in enumerate(items))
+    return ''.join(f'<details{" open" if i == 0 else ""}><summary><h3>{esc(q)}</h3></summary><p>{rich(x)}</p></details>' for i, (q, x) in enumerate(items))
 
 
 def faq_schema(path, items):
