@@ -274,11 +274,16 @@ input[name=zip]{max-width:12ch}
 .svc:hover .ico{background:var(--accent);border-color:var(--accent);color:var(--ink)}
 .ico svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
 .ico .f{fill:currentColor;stroke:none}
-.svc .txt{position:absolute;inset:auto 22px 22px;display:flex;flex-direction:column;gap:8px}
+.svc .txt{position:absolute;inset:0;padding:22px;justify-content:flex-end;display:flex;flex-direction:column;gap:8px}
 .svc h3{font-size:clamp(1.4rem,1.9vw,1.75rem);letter-spacing:-.02em;line-height:1.08}
+.svc .more{align-self:flex-start;display:block}
+.svc .more::after{display:inline-block;margin-left:8px}
 .svc p{max-width:46ch;color:rgba(246,249,252,.88);font-size:15px;line-height:1.45}
 .more{display:inline-flex;align-items:center;gap:8px;margin-top:6px;color:var(--accent);font-size:15px;font-weight:620;text-decoration:none}
 .more::after{content:"→";transition:transform .4s var(--out)}
+.svc .more::before{content:"";position:absolute;inset:0}
+.svc .more:focus-visible{outline:0}
+.svc:has(.more:focus-visible){outline:3px solid var(--accent);outline-offset:3px}
 .svc:hover .more::after,.more:hover::after{transform:translateX(5px)}
 @media (min-width:720px){
   .services{grid-template-columns:1fr 1fr}

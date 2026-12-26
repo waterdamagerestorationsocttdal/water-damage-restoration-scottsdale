@@ -4,13 +4,13 @@ desc: Basement water damage repair in Scottsdale for window wells, wall seepage,
 eyebrow: For the homes that have one
 lead: Basement water damage repair in Scottsdale is its own kind of job: few homes here have a basement, so few people know what a wet one needs. We remove the water, find how it got in, dry the walls and repair the finished space.
 hero: photo
-heroalt: Basement after a water loss: the bottom of the drywall is cut away along the wall and the concrete floor is bare beside the stairs
+heroimg: Basement with a bare concrete floor and the lower drywall cut away along the wall :: room-with-lower-drywall-cut-away-wide
 card: Window wells, sump failures and wet finished basements.
 -- about: Why basement water is different in Scottsdale
 Basement water damage repair means pumping out water, drying below-grade walls and floor, and rebuilding what was finished. Water below ground has nowhere to drain, humid air sinks and stays, and concrete walls hold moisture for a long time.
 Most Arizona homes have no basement. Footings here can be shallow, and caliche, a cement-like soil layer, makes digging slow and costly. The ones we do have are often in newer custom homes and are finished as theaters, gyms, guest suites or wine rooms. The same hard soil that made the hole difficult to dig also drains poorly, so storm water can collect against the walls.
 checks: Pump-out and drying | Window wells and drains checked | Finished walls and floors | Concrete dried before rebuild
-img: plain concrete+water | stairs@66*1.1 pump@24*1.2 :: Dehumidifier and air movers running on the concrete floor of an unfinished basement
+img: plain concrete+water | stairs@66*1.1 pump@24*1.2 :: Dehumidifier and air movers running on the concrete floor of an unfinished basement :: dehumidifier-air-movers-cluttered-basement-tall
 -- included: What basement repair includes | Four parts, whichever way the water came in.
 Pump-out :: Water is lowered steadily and sent well away from the foundation, so it does not simply come back.
 Entry point :: Window well, wall crack, door at the bottom of outside steps, sump, or a pipe upstairs. Each one leaves a different trail.
@@ -22,7 +22,7 @@ Lower the water :: Pumps run in the deepest area. If the ground outside is satur
 Open finished walls :: Drywall over furring strips hides wet concrete. We open the bottom section where readings are high. :: Air behind the finish
 Dry walls and slab :: Dehumidifiers run on a continuous drain while concrete is measured over several days. :: Steady readings, not one good day
 Fix, then finish :: The way in is repaired or handed to the right trade first. Then come drywall, flooring and trim. :: A finish that lasts
-img: studs concrete | dehu@30*1.6 stairs@80*.8 :: Basement drying after a water loss, with a dehumidifier, air movers and the lower drywall removed
+img: studs concrete | dehu@30*1.6 stairs@80*.8 :: Basement drying after a water loss, with a dehumidifier, air movers and the lower drywall removed :: dehumidifier-bare-basement-floor-portrait
 -- tools: Below-grade equipment
 Submersible pump with long hose :: Lifts water up a full story and out to a safe point in the yard or street drain where allowed.
 Desiccant dehumidifier :: Keeps working in cool basements where ordinary units ice up or slow down.
@@ -30,11 +30,11 @@ Concrete moisture test :: A covered patch test or probe shows moisture inside th
 Battery-backed sump pump :: Worth considering, since storms that fill the sump are the same ones that cut the power.
 -- cases: How Scottsdale basements get wet | Typical causes, and what each one calls for.
 A window well fills up :: Hard rain pours into an egress window well with a clogged drain and pushes past the frame. :: The carpet and the wall under the window take the damage. The well drain is cleared before drying, or the next storm repeats it.
-img: plain carpet+water | stormwindow@36*1.4 sofa@72 :: Muddy water across the floor of a furnished room with stained walls
+img: plain carpet+water | stormwindow@36*1.4 sofa@72 :: Muddy water across the floor of a furnished room with stained walls :: muddy-water-living-room-floor
 A pipe above breaks :: A supply line on the main floor runs into the ceiling of the theater room. :: Clean water, wet from the top down. Ceiling, insulation and seating are first, and the water collects under the raised platform where nobody looks.
-img: plain carpet+water | stain@50*1.4 sofa@34 readings@84*.7 :: Water pouring through a damaged ceiling onto sofas and a wood floor
+img: plain carpet+water | stain@50*1.4 sofa@34 readings@84*.7 :: Water pouring through a damaged ceiling onto sofas and a wood floor :: water-pouring-through-living-room-ceiling
 Seepage along the wall :: A damp line and white, powdery deposits appear at the base of a wall after irrigation or rain. :: Drying alone will not hold. Outside grading, irrigation and wall drainage need attention first.
-img: moist concrete | meter@30*1.2 outlet@72 :: Hand holding a testing meter against a moldy wall near the floor
+img: moist concrete | meter@30*1.2 outlet@72 :: Hand holding a testing meter against a moldy wall near the floor :: moisture-meter-against-moldy-wall
 -- problems: What a wet basement can turn into | Below ground, small problems have more time to grow.
 Mold with no one to notice :: Guest suites and storage rooms can go weeks without a visitor. > moldinsp
 Ruined media and gym equipment :: Electronics at floor level rarely survive standing water, but nearby items may. > contents
@@ -59,13 +59,13 @@ desc: Residential water damage restoration in Scottsdale for houses, condos and 
 eyebrow: Houses, condos and second homes
 lead: Residential water damage restoration in Scottsdale happens in your home, not on a job site. We dry and repair it while keeping your family, pets and routine in mind, and we explain each step in plain words before it happens.
 hero: photo
-heroalt: Residential water damage restoration: a technician extracts water from a rug on a wet hardwood living room floor beside air movers and a dehumidifier
+heroimg: Technician kneeling to extract water from a soaked rug on a hardwood living room floor :: technician-extracting-water-from-rug-wide
 card: Whole-home help for houses, condos and second homes.
 -- about: Water damage in the place you live
 Residential water damage restoration takes a home from the first leak to finished rooms: inspection, extraction, drying, cleaning and repair. The technical steps are the same as in any building. What changes is everything around them, such as where the dog goes, whether the children can sleep in their rooms and which bathroom still works.
 Scottsdale homes vary a lot. Ranch houses from the 1960s and 70s near Old Town have older pipes and decades of past repairs. Tile-roofed homes in the north have long plumbing runs under large slabs. Condos share walls and water. And many homes stand empty for part of the year, when a small leak has months to work.
 checks: One plan for the whole home | Clean rooms sealed from work areas | Condo and HOA situations | Help with claim documents
-img: plain wood | window@28 sofa@32*1.1 airmover@80*1.2 :: Technician checking a wet floor with a moisture meter beside opened walls, an air mover and a dehumidifier
+img: plain wood | window@28 sofa@32*1.1 airmover@80*1.2 :: Technician checking a wet floor with a moisture meter beside opened walls, an air mover and a dehumidifier :: technician-checking-wet-floor-opened-walls-tall
 -- included: What homeowners get | Four things that make a hard week easier.
 A plan in plain words :: What is wet, what we will do, how long it is likely to take and how loud it will be.
 Rooms you can still use :: Work areas are sealed with plastic and a zipper door. Walkways are covered.
@@ -77,7 +77,7 @@ Quick relief :: Water comes out, ruined material goes, and dangerous spots are c
 Drying days :: Equipment hums around the clock. Someone checks readings daily and tells you the numbers. :: No guessing about progress
 Decisions :: Flooring, paint and cabinets: match the old or change it. Your insurer covers like for like, and upgrades are your cost. :: Clear choices, no pressure
 Finish and walk through :: Repairs are done, dust is cleaned up, and you check each room with a list before the job closes. :: A home, not a project
-img: plain wood | frames@28 paint@62*1.3 plant@86 :: Technician checking a water-stained wall with a moisture meter, with a dehumidifier and an air mover in the room
+img: plain wood | frames@28 paint@62*1.3 plant@86 :: Technician measuring moisture in a water-stained wall beside a rainy window :: technician-measuring-stained-wall-moisture-portrait
 -- tools: Used with your home in mind
 Zipper barriers :: Keep dust and noise on one side and your family on the other.
 Air scrubbers :: Filter fine dust during tear-out, which helps in homes with allergies.
@@ -85,11 +85,11 @@ Floor and corner protection :: Runners and guards along the route from the door 
 Smart leak sensors :: Inexpensive alarms for under sinks and behind the washer. A good habit after your first leak.
 -- cases: Homes like yours | Typical situations by type of home.
 Older ranch house :: Copper pipes in a slab from decades ago, and a warm spot in the hallway. :: After the plumber reroutes the line, the hall floor and two walls are dried. If walls must be cut in a home this age, older materials are tested for asbestos first.
-img: moist tile | camera@30*1.1 plant@78 outlet@60 :: Two air movers drying a hallway floor after a water loss
+img: moist tile | camera@30*1.1 plant@78 outlet@60 :: Two air movers drying a hallway floor after a water loss :: air-movers-drying-hallway-floor
 Condo with shared walls :: Water from the unit above shows up on your ceiling. :: Tell the HOA and the neighbor the same day. Who pays depends on the condo documents and the cause, so photos and readings from both units help.
-img: plain carpet | stain@50*1.3 bedframe@54 :: Rusty brown water stain along the corner of a white ceiling and wall
+img: plain carpet | stain@50*1.3 bedframe@54 :: Rusty brown water stain along the corner of a white ceiling and wall :: rusty-water-stain-ceiling-corner
 Second home, found late :: You land in October and the kitchen floor is soft. :: Mold is likely, so the area is contained before anything is opened. If you live elsewhere, updates come by photo and phone.
-img: plain wood | opencabinet@44*1.1 moldpatch@80 boxes@84*.6 :: Mold spreading up both walls from the corner of a room above the baseboard
+img: plain wood | opencabinet@44*1.1 moldpatch@80 boxes@84*.6 :: Mold spreading up both walls from the corner of a room above the baseboard :: mold-in-corner-above-baseboard
 -- problems: Where Scottsdale homes leak | The usual suspects, and what to look for.
 Hard-water wear on valves and hoses :: City figures list 16 to 25 grains per gallon depending on area. Scale stiffens valves and wears out seals. > extraction
 Slab leaks :: Warm tile, running-water sounds and a jump in the bill. > drying
@@ -114,13 +114,13 @@ desc: Commercial water damage restoration in Scottsdale for offices, shops, rest
 eyebrow: Offices, shops, restaurants and HOAs
 lead: Commercial water damage restoration in Scottsdale has to save more than the building, because every closed day costs you too. We plan extraction and drying around your hours, keep safe areas open and give each party the records they need.
 hero: photo
-heroalt: Commercial water damage restoration in an office lobby: one technician sets up a dehumidifier and air mover while another extracts water beside a damaged reception desk
+heroimg: Technicians setting up a dehumidifier and extracting water beside a damaged office reception desk :: technicians-drying-flooded-office-lobby-wide
 card: Drying for offices, shops, restaurants and HOA buildings.
 -- about: What makes a commercial loss different
 Commercial water damage restoration covers extraction, drying, cleaning and repair in buildings where people work, shop, eat or stay. The physics are the same as at home, but there are more people to answer to: tenants, landlord, property manager, insurer, sometimes the health department.
 Scottsdale adds its own calendar. Hotels, restaurants and galleries around Old Town earn much of their year between January and April, with spring training and the Phoenix Open drawing crowds. A leak in February is a different emergency from the same leak in August, and the plan should reflect that.
 checks: Night and weekend phases | Areas kept open where safe | Tenant and landlord records | Large open spaces and multi-floor leaks
-img: plain carpet | desk@50*1.25 airmover@16*1.1 dehu@88*1.1 :: Air movers drying the carpet in an office break room
+img: plain carpet | desk@50*1.25 airmover@16*1.1 dehu@88*1.1 :: Air movers drying the carpet in an office break room :: air-mover-office-break-room-tall
 -- included: Built around keeping you open | Same technical care, different priorities.
 A phased plan :: The rooms that earn money come first. Work moves through the building in stages, with clear dates.
 Separation from the public :: Barriers, signs and filtered air keep customers and staff away from the work.
@@ -132,7 +132,7 @@ Set the priorities :: Which areas must open tomorrow, and which can wait? You de
 Extract and protect :: Water comes out, stock is lifted, and clean areas are sealed off. :: Damage held where it is
 Dry in the background :: Equipment runs overnight where possible, and cords, hoses and noise are managed during hours. :: Trading alongside drying
 Hand back in stages :: Each zone is measured, cleaned and signed over as soon as it is ready. :: Rooms returned one by one
-img: plain tile | shelves@34*1.25 zip@76 :: Blue air movers and yellow hoses in an empty room with large windows
+img: plain tile | shelves@34*1.25 zip@76 :: Blue air movers and yellow hoses in an empty room with large windows :: air-movers-yellow-hoses-empty-room-portrait
 -- tools: Scaled for bigger buildings
 Truck-mounted extraction :: Handles large carpeted floors in a single evening.
 Large desiccant dryers :: Feed dry air to whole floors through ducting from outside.
@@ -140,11 +140,11 @@ Ride-on and wide extractors :: Cover open-plan offices and ballrooms far quicker
 Remote monitoring :: Sensors report humidity and temperature between visits, useful in buildings that lock at night.
 -- cases: Typical commercial calls | By type of property.
 Restaurant kitchen drain backs up :: Water rises through a floor drain during prep. :: Drain water is contaminated. Food service stops in that area, food that was touched is thrown out, and the kitchen is cleaned and disinfected. Speak to Maricopa County’s environmental health staff about reopening.
-img: tiled tile+sewage | cabinets@44*1.15 floordrain@80^90 :: Workers in orange safety gear lowering a suction hose into a sewer manhole
+img: tiled tile+sewage | cabinets@44*1.15 floordrain@80^90 :: Workers in orange safety gear lowering a suction hose into a sewer manhole :: workers-lowering-hose-into-manhole
 Office leak over a weekend :: A water cooler line splits on Friday. By Monday three suites are wet. :: Carpet tiles are lifted and often reused. Wall bases are checked in every suite, because water runs beneath partition walls.
-img: moistl carpet+water | desk@60*1.15 :: Low-profile air movers drying a long carpeted hallway
+img: moistl carpet+water | desk@60*1.15 :: Low-profile air movers drying a long carpeted hallway :: air-movers-carpeted-hallway
 HOA building, stacked units :: A riser leak runs down four floors of condos. :: The association handles shared structure and owners handle interiors, as the governing documents set out. Each unit is recorded separately.
-img: sky desert | building@50*1.25 saguaro@92*.6 :: Water spraying from a burst fitting on a row of grey pipes
+img: sky desert | building@50*1.25 saguaro@92*.6 :: Water spraying from a burst fitting on a row of grey pipes :: water-spraying-from-burst-pipe-fitting
 -- problems: What a slow response costs a business | Beyond wet carpet.
 Lost trading days :: Drying hidden areas properly once is quicker than closing twice. > drying
 Air-quality complaints :: Staff notice a musty smell before managers do. > moldinsp
@@ -169,13 +169,13 @@ desc: Sewage cleanup in Scottsdale for toilet overflows, drain backups and sewer
 eyebrow: Contaminated water, handled safely
 lead: Sewage cleanup starts with two rules: keep people and pets out, and stop using the drains. We remove the sewage, take out what it soaked, wash and disinfect what stays, then dry the area so it is safe to use again.
 hero: photo
-heroalt: Two workers in orange safety gear lower a suction hose into an open sewer manhole
+heroimg: Two workers in orange safety gear lowering a suction hose into an open sewer manhole :: workers-lowering-hose-into-manhole-wide
 card: Contaminated material out, hard surfaces sanitized.
 -- about: Why sewage is never just a mess
 Sewage cleanup is the removal of waste water and everything porous it touched, followed by washing, disinfecting and drying. The restoration trade calls it Category 3, or black water: the most contaminated class. It can carry bacteria, viruses and parasites, and it keeps being a hazard after it dries.
 That is why it is not a job for a mop and bleach. The EPA advises calling a professional with experience in this type of damage when water is contaminated by sewage. Disinfectant also fails on dirty surfaces, so washing always has to come first.
 checks: Waste and water removed | Porous material taken out | Cleaned, then disinfected | Dried and measured
-img: tiled tile+sewage | toilet@66*1.6 suit@28*1.3 :: Person in a white protective suit, goggles and respirator checking a moldy ceiling
+img: tiled tile+sewage | toilet@66*1.6 suit@28*1.3 :: Person in a white protective suit, goggles and respirator checking a moldy ceiling :: person-in-protective-suit-moldy-ceiling-tall
 -- included: What sewage cleanup covers | Every step protects the next one.
 Containment :: The area is closed off, shoes and tools stay inside, and air is filtered so nothing spreads through the house.
 Removal :: Sewage is extracted. Carpet, pad, soaked drywall, insulation and vanity bases are bagged and removed.
@@ -187,7 +187,7 @@ Close it off :: Barriers go up and the air conditioner is kept from pulling air 
 Remove and bag :: Liquids first, then porous materials cut out in small sections so nothing is dragged through clean rooms. :: Only cleanable surfaces left
 Clean twice :: A detergent wash lifts soil. A disinfectant follows. Corners, pipe gaps and the toilet flange get the most attention. :: Surfaces ready for skin contact
 Dry and check :: Readings and a close visual check come before new material goes in. :: A room safe to rebuild
-img: studs concrete | suit@36*1.35 bags@78*1.1 :: Worker in a protective suit, mask and gloves cleaning a stained wall
+img: studs concrete | suit@36*1.35 bags@78*1.1 :: Worker in a protective suit, mask and gloves cleaning a stained wall :: worker-scraping-mold-off-wall-portrait
 -- tools: Protection before pumps
 Full protective gear :: Waterproof suit, boots, two layers of gloves, eye protection and a respirator.
 Dedicated extraction tools :: Used on contaminated water only and cleaned before they leave the site.
@@ -195,11 +195,11 @@ EPA-registered disinfectant :: Chosen for the surface and the germs involved, an
 Negative air machine :: Pulls air through a filter and out, so odor and particles do not drift into bedrooms.
 -- cases: Three kinds of backup | What came up, and where from, shapes the job.
 Toilet overflow, caught fast :: A blocked toilet spills onto bathroom tile, and the door is shut quickly. :: If it stayed on tile and carried waste, the floor, baseboard and vanity toe-kick are cleaned or removed. The hallway carpet edge is always checked.
-img: tiled tile | toilet@50*1.7 dirtypuddle@46*1.3 :: Technician extracting water from a wet wood floor between a kitchen and a living room
+img: tiled tile | toilet@50*1.7 dirtypuddle@46*1.3 :: Technician extracting water from a wet wood floor between a kitchen and a living room :: technician-extracting-water-wood-floor
 Main line blockage :: Every drain gurgles, then the lowest shower fills with dark water. :: Several rooms may be involved. A plumber clears or repairs the line, and cleanup starts at the lowest fixture and works outward.
-img: tiled tile+sewage | floordrain@50*1.5^88 pump@76*1.2 :: Muddy water across the floor of a furnished room with stained walls
+img: tiled tile+sewage | floordrain@50*1.5^88 pump@76*1.2 :: Muddy water across the floor of a furnished room with stained walls :: muddy-water-living-room-floor
 Roots in an old lateral :: An older home has slow drains for months, then a backup on a holiday weekend. :: Cleanup solves today. A camera inspection of the line solves the next one, so ask for the video.
-img: sky desert | house@42 tree@84*.5 floordrain@72*1.3^90 :: Two people digging around a sewer pipe beside a brick wall
+img: sky desert | house@42 tree@84*.5 floordrain@72*1.3^90 :: Two people digging around a sewer pipe beside a brick wall :: two-people-digging-around-sewer-pipe
 -- problems: What sewage does if it is left | The risk grows quietly.
 Germs in porous material :: Carpet pad and drywall cannot be disinfected all the way through. > biohazard
 Odor that returns with heat :: Residue under a vanity or toilet flange smells again each summer. > dehu
